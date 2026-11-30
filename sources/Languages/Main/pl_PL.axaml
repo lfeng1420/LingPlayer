@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">Dostępne</x:String>
     <x:String x:Key="SelectAll">Zaznacz wszystko</x:String>
     <x:String x:Key="SelectReverse">Odwróć zaznaczenie</x:String>
+    <x:String x:Key="SelectRange">Zaznacz zakres</x:String>
     <x:String x:Key="SelectNone">Usuń zaznaczenie</x:String>
+    <x:String x:Key="Add">Dodaj</x:String>
     <x:String x:Key="Delete">Usuń</x:String>
     <x:String x:Key="Remove">Usuń</x:String>
     <x:String x:Key="Rename">Zmień nazwę</x:String>
     <x:String x:Key="Reset">Resetuj</x:String>
     <x:String x:Key="FollowSystem">Zgodnie z systemem</x:String>
     <x:String x:Key="Colons">:</x:String>
+    <x:String x:Key="Sort">Sortuj</x:String>
     <x:String x:Key="SortBy">Sortuj według</x:String>
     <x:String x:Key="UnknownError">Nieznany błąd</x:String>
     <x:String x:Key="Fast">Szybko</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">Utworzono: {0}</x:String>
     <x:String x:Key="ModifyDate">Zmodyfikowano: {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">Czas dodania do playlisty</x:String>
+    <x:String x:Key="More">Więcej opcji</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">Tryb wielokrotnego zaznaczania: włączony</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">Tryb wielokrotnego zaznaczania: wyłączony</x:String>
+    <x:String x:Key="ViewTypeList">Widok listy</x:String>
+    <x:String x:Key="ViewTypeGrid">Widok siatki</x:String>
+    <x:String x:Key="ViewTypeCover">Widok okładek</x:String>
+    <x:String x:Key="ViewTypeLyrics">Widok tekstu</x:String>
+    <x:String x:Key="ViewTypeSpectrum">Widok widma</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Płaski</x:String>
@@ -523,6 +534,7 @@
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">Mini okno</x:String>
+    <x:String x:Key="MiniWindowBackToMain">Wróć do okna głównego</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">Pokaż okno</x:String>
@@ -572,6 +584,10 @@
     <x:String x:Key="LyricApiTimeout">Limit czasu</x:String>
     <x:String x:Key="LyricApiFinalPath">Ścieżka wyjściowa</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">Określa położenie tekstu piosenki w odpowiedzi ostatniego żądania, np. lrc.lyric, data.content, songs[0].lyric&#xA;Jeśli puste, cała odpowiedź jest traktowana jako tekst piosenki</x:String>
+    <x:String x:Key="LyricPre">Poprzedni</x:String>
+    <x:String x:Key="LyricNext">Następny</x:String>
+    <x:String x:Key="LyricBackward">Wstecz 10 s</x:String>
+    <x:String x:Key="LyricForward">Do przodu 10 s</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">{0} min temu</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">{0} godz. temu</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">{0} dn. temu</x:String>
+    <x:String x:Key="PlayingRepeatMode">Tryb odtwarzania: {0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">Powtórz wszystko</x:String>
+    <x:String x:Key="PlayingRepeatOne">Powtórz jeden</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">Losowo</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">Losowo według albumu</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">Losowo według wykonawcy</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">Losowo według folderu</x:String>
+    <x:String x:Key="PlayingRepeatOff">Kolejno</x:String>
+    <x:String x:Key="PlayingVolume">Głośność: {0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">W ulubionych</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">Poza ulubionymi</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">Chiński (uproszczony)</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">Synchronizacja anulowana</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">Przywracanie anulowane</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">Usuwanie anulowane</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">Utwór {0} nie istnieje lokalnie, mógł zostać usunięty</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">Album {0} nie istnieje lokalnie, mógł zostać usunięty</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">Wykonawca {0} nie istnieje lokalnie</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">Inicjalizacja...</x:String>

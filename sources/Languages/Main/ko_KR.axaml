@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">선택 가능</x:String>
     <x:String x:Key="SelectAll">전체 선택</x:String>
     <x:String x:Key="SelectReverse">반전 선택</x:String>
+    <x:String x:Key="SelectRange">구간 선택</x:String>
     <x:String x:Key="SelectNone">선택 해제</x:String>
+    <x:String x:Key="Add">추가</x:String>
     <x:String x:Key="Delete">삭제</x:String>
     <x:String x:Key="Remove">제거</x:String>
     <x:String x:Key="Rename">이름 변경</x:String>
     <x:String x:Key="Reset">재설정</x:String>
     <x:String x:Key="FollowSystem">시스템 따르기</x:String>
     <x:String x:Key="Colons">:</x:String>
+    <x:String x:Key="Sort">정렬</x:String>
     <x:String x:Key="SortBy">정렬 기준</x:String>
     <x:String x:Key="UnknownError">알 수 없는 오류</x:String>
     <x:String x:Key="Fast">빠르게</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">생성일: {0}</x:String>
     <x:String x:Key="ModifyDate">수정일: {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">재생목록 추가 시간</x:String>
+    <x:String x:Key="More">추가 옵션</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">다중 선택 모드: 켜짐</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">다중 선택 모드: 꺼짐</x:String>
+    <x:String x:Key="ViewTypeList">목록 보기</x:String>
+    <x:String x:Key="ViewTypeGrid">격자 보기</x:String>
+    <x:String x:Key="ViewTypeCover">커버 보기</x:String>
+    <x:String x:Key="ViewTypeLyrics">가사 보기</x:String>
+    <x:String x:Key="ViewTypeSpectrum">스펙트럼 보기</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">플랫</x:String>
@@ -523,6 +534,7 @@
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">미니 창</x:String>
+    <x:String x:Key="MiniWindowBackToMain">메인 창으로 돌아가기</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">창 표시</x:String>
@@ -572,6 +584,10 @@
     <x:String x:Key="LyricApiTimeout">시간 초과</x:String>
     <x:String x:Key="LyricApiFinalPath">출력 경로</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">마지막 요청의 응답에서 가사 텍스트의 위치를 지정합니다. 예: lrc.lyric, data.content, songs[0].lyric&#xA;비어 있으면 응답 전체를 가사로 간주합니다</x:String>
+    <x:String x:Key="LyricPre">이전</x:String>
+    <x:String x:Key="LyricNext">다음</x:String>
+    <x:String x:Key="LyricBackward">10초 뒤로</x:String>
+    <x:String x:Key="LyricForward">10초 앞으로</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">{0}분 전</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">{0}시간 전</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">{0}일 전</x:String>
+    <x:String x:Key="PlayingRepeatMode">재생 모드: {0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">전체 반복</x:String>
+    <x:String x:Key="PlayingRepeatOne">한 곡 반복</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">무작위 재생</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">앨범별 무작위</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">아티스트별 무작위</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">폴더별 무작위</x:String>
+    <x:String x:Key="PlayingRepeatOff">순차 재생</x:String>
+    <x:String x:Key="PlayingVolume">볼륨: {0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">즐겨찾기 됨</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">즐겨찾기 안 됨</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">중국어 간체</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">동기화 작업이 취소되었습니다</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">복원 작업이 취소되었습니다</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">삭제 작업이 취소되었습니다</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">곡 {0}이(가) 로컬에 존재하지 않습니다. 제거되었을 수 있습니다</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">앨범 {0}이(가) 로컬에 존재하지 않습니다. 제거되었을 수 있습니다</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">아티스트 {0}이(가) 로컬에 존재하지 않습니다</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">초기화 중</x:String>

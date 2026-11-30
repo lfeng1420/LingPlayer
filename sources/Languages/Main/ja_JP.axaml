@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">選択可</x:String>
     <x:String x:Key="SelectAll">すべて選択</x:String>
     <x:String x:Key="SelectReverse">選択反転</x:String>
+    <x:String x:Key="SelectRange">範囲選択</x:String>
     <x:String x:Key="SelectNone">選択解除</x:String>
+    <x:String x:Key="Add">追加</x:String>
     <x:String x:Key="Delete">削除</x:String>
     <x:String x:Key="Remove">除去</x:String>
     <x:String x:Key="Rename">名前変更</x:String>
     <x:String x:Key="Reset">リセット</x:String>
     <x:String x:Key="FollowSystem">システムに従う</x:String>
     <x:String x:Key="Colons">：</x:String>
+    <x:String x:Key="Sort">並べ替え</x:String>
     <x:String x:Key="SortBy">並べ替え</x:String>
     <x:String x:Key="UnknownError">不明なエラー</x:String>
     <x:String x:Key="Fast">高速</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">作成日: {0}</x:String>
     <x:String x:Key="ModifyDate">更新日: {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">プレイリストへの追加日時</x:String>
+    <x:String x:Key="More">その他のオプション</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">複数選択モード：有効</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">複数選択モード：無効</x:String>
+    <x:String x:Key="ViewTypeList">リスト表示</x:String>
+    <x:String x:Key="ViewTypeGrid">グリッド表示</x:String>
+    <x:String x:Key="ViewTypeCover">カバー表示</x:String>
+    <x:String x:Key="ViewTypeLyrics">歌詞表示</x:String>
+    <x:String x:Key="ViewTypeSpectrum">スペクトラム表示</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">フラット</x:String>
@@ -523,6 +534,7 @@
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">ミニウィンドウ</x:String>
+    <x:String x:Key="MiniWindowBackToMain">メインウィンドウに戻る</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">ウィンドウを表示</x:String>
@@ -568,10 +580,14 @@
     <x:String x:Key="LyricApiDecoderType">デコーダーの種類</x:String>
     <x:String x:Key="LyricApiDecryptorType">復号方式の種類</x:String>
     <x:String x:Key="LyricApiDecryptorKrc">Krc（KuGou）</x:String>
-    <x:String x:Key="LyricApiDecryptorQrc">Qrc（QQ）</x:String>
+    <x:String x:Key="LyricApiDecryptorQrc">Qrc (QQ)</x:String>
     <x:String x:Key="LyricApiTimeout">タイムアウト</x:String>
     <x:String x:Key="LyricApiFinalPath">出力パス</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">最後のリクエストのレスポンス内で歌詞テキストの位置を指定します。例: lrc.lyric、data.content、songs[0].lyric&#xA;空の場合、レスポンス全体が歌詞として扱われます</x:String>
+    <x:String x:Key="LyricPre">前へ</x:String>
+    <x:String x:Key="LyricNext">次へ</x:String>
+    <x:String x:Key="LyricBackward">10秒戻る</x:String>
+    <x:String x:Key="LyricForward">10秒進む</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">{0}分前</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">{0}時間前</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">{0}日前</x:String>
+    <x:String x:Key="PlayingRepeatMode">再生モード：{0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">全曲リピート</x:String>
+    <x:String x:Key="PlayingRepeatOne">1曲リピート</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">シャッフル</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">アルバムごとにシャッフル</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">アーティストごとにシャッフル</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">フォルダごとにシャッフル</x:String>
+    <x:String x:Key="PlayingRepeatOff">順番に再生</x:String>
+    <x:String x:Key="PlayingVolume">音量：{0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">お気に入り済み</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">お気に入り未登録</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">簡体字中国語</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">同期はキャンセルされました</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">復元はキャンセルされました</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">削除はキャンセルされました</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">曲 {0} はローカルに存在しません。削除された可能性があります</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">アルバム {0} はローカルに存在しません。削除された可能性があります</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">アーティスト {0} はローカルに存在しません</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">初期化中</x:String>

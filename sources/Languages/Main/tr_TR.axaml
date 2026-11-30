@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">Kullanılabilir</x:String>
     <x:String x:Key="SelectAll">Tümünü seç</x:String>
     <x:String x:Key="SelectReverse">Seçimi ters çevir</x:String>
+    <x:String x:Key="SelectRange">Aralık seçimi</x:String>
     <x:String x:Key="SelectNone">Seçimi temizle</x:String>
+    <x:String x:Key="Add">Ekle</x:String>
     <x:String x:Key="Delete">Sil</x:String>
     <x:String x:Key="Remove">Kaldır</x:String>
     <x:String x:Key="Rename">Yeniden adlandır</x:String>
     <x:String x:Key="Reset">Sıfırla</x:String>
     <x:String x:Key="FollowSystem">Sistemi takip et</x:String>
     <x:String x:Key="Colons">:</x:String>
+    <x:String x:Key="Sort">Sırala</x:String>
     <x:String x:Key="SortBy">Sıralama ölçütü</x:String>
     <x:String x:Key="UnknownError">Bilinmeyen hata</x:String>
     <x:String x:Key="Fast">Hızlı</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">Oluşturulma: {0}</x:String>
     <x:String x:Key="ModifyDate">Değiştirilme: {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">Çalma listesine eklenme zamanı</x:String>
+    <x:String x:Key="More">Diğer seçenekler</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">Çoklu seçim modu: açık</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">Çoklu seçim modu: kapalı</x:String>
+    <x:String x:Key="ViewTypeList">Liste görünümü</x:String>
+    <x:String x:Key="ViewTypeGrid">Izgara görünümü</x:String>
+    <x:String x:Key="ViewTypeCover">Kapak görünümü</x:String>
+    <x:String x:Key="ViewTypeLyrics">Söz görünümü</x:String>
+    <x:String x:Key="ViewTypeSpectrum">Spektrum görünümü</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Düz</x:String>
@@ -523,6 +534,7 @@
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">Mini pencere</x:String>
+    <x:String x:Key="MiniWindowBackToMain">Ana pencereye dön</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">Pencereyi göster</x:String>
@@ -572,6 +584,10 @@
     <x:String x:Key="LyricApiTimeout">Zaman aşımı</x:String>
     <x:String x:Key="LyricApiFinalPath">Çıktı yolu</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">Şarkı sözü metninin son isteğin yanıtındaki konumunu belirtir, örn. lrc.lyric, data.content, songs[0].lyric&#xA;Boşsa, tüm yanıt şarkı sözü olarak kabul edilir</x:String>
+    <x:String x:Key="LyricPre">Önceki</x:String>
+    <x:String x:Key="LyricNext">Sonraki</x:String>
+    <x:String x:Key="LyricBackward">10 sn geri</x:String>
+    <x:String x:Key="LyricForward">10 sn ileri</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">{0} dk önce</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">{0} sa önce</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">{0} gün önce</x:String>
+    <x:String x:Key="PlayingRepeatMode">Oynatma modu: {0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">Tümünü tekrarla</x:String>
+    <x:String x:Key="PlayingRepeatOne">Teki tekrarla</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">Karışık</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">Albüme göre karışık</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">Sanatçıya göre karışık</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">Klasöre göre karışık</x:String>
+    <x:String x:Key="PlayingRepeatOff">Sırayla</x:String>
+    <x:String x:Key="PlayingVolume">Ses düzeyi: {0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">Favorilerde</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">Favorilerde değil</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">Basitleştirilmiş Çince</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">Eşitleme iptal edildi</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">Geri yükleme iptal edildi</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">Silme iptal edildi</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">{0} parçası yerel olarak mevcut değil, kaldırılmış olabilir</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">{0} albümü yerel olarak mevcut değil, kaldırılmış olabilir</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">{0} sanatçısı yerel olarak mevcut değil</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">Başlatılıyor...</x:String>

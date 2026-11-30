@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">Доступно</x:String>
     <x:String x:Key="SelectAll">Выбрать всё</x:String>
     <x:String x:Key="SelectReverse">Инвертировать</x:String>
+    <x:String x:Key="SelectRange">Выбор диапазона</x:String>
     <x:String x:Key="SelectNone">Снять выбор</x:String>
+    <x:String x:Key="Add">Добавить</x:String>
     <x:String x:Key="Delete">Удалить</x:String>
     <x:String x:Key="Remove">Убрать</x:String>
     <x:String x:Key="Rename">Переименовать</x:String>
     <x:String x:Key="Reset">Сбросить</x:String>
     <x:String x:Key="FollowSystem">Как в системе</x:String>
     <x:String x:Key="Colons">:</x:String>
+    <x:String x:Key="Sort">Сортировка</x:String>
     <x:String x:Key="SortBy">Сортировка</x:String>
     <x:String x:Key="UnknownError">Неизвестная ошибка</x:String>
     <x:String x:Key="Fast">Быстро</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">Создан: {0}</x:String>
     <x:String x:Key="ModifyDate">Изменён: {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">Время добавления в плейлист</x:String>
+    <x:String x:Key="More">Дополнительно</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">Режим множественного выбора: включен</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">Режим множественного выбора: выключен</x:String>
+    <x:String x:Key="ViewTypeList">Вид списка</x:String>
+    <x:String x:Key="ViewTypeGrid">Вид сетки</x:String>
+    <x:String x:Key="ViewTypeCover">Вид обложки</x:String>
+    <x:String x:Key="ViewTypeLyrics">Вид текста песни</x:String>
+    <x:String x:Key="ViewTypeSpectrum">Вид спектра</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Линейный</x:String>
@@ -523,6 +534,7 @@
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">Мини-окно</x:String>
+    <x:String x:Key="MiniWindowBackToMain">Вернуться в главное окно</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">Показать окно</x:String>
@@ -572,6 +584,10 @@
     <x:String x:Key="LyricApiTimeout">Тайм-аут</x:String>
     <x:String x:Key="LyricApiFinalPath">Путь вывода</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">Указывает расположение текста песни в ответе последнего запроса, например lrc.lyric, data.content, songs[0].lyric&#xA;Если пусто, весь ответ считается текстом песни</x:String>
+    <x:String x:Key="LyricPre">Предыдущий</x:String>
+    <x:String x:Key="LyricNext">Следующий</x:String>
+    <x:String x:Key="LyricBackward">Назад 10 с</x:String>
+    <x:String x:Key="LyricForward">Вперед 10 с</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">{0} мин назад</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">{0} ч назад</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">{0} дн назад</x:String>
+    <x:String x:Key="PlayingRepeatMode">Режим воспроизведения: {0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">Повтор всех</x:String>
+    <x:String x:Key="PlayingRepeatOne">Повтор трека</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">Случайно</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">Случайно по альбому</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">Случайно по исполнителю</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">Случайно по папке</x:String>
+    <x:String x:Key="PlayingRepeatOff">По порядку</x:String>
+    <x:String x:Key="PlayingVolume">Громкость: {0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">В избранном</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">Не в избранном</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">Китайский (упр.)</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">Синхронизация отменена</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">Восстановление отменено</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">Удаление отменено</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">Трек {0} отсутствует локально, возможно, он был удален</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">Альбом {0} отсутствует локально, возможно, он был удален</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">Исполнитель {0} отсутствует локально</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">Инициализация...</x:String>

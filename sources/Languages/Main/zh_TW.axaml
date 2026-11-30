@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">可選</x:String>
     <x:String x:Key="SelectAll">全選</x:String>
     <x:String x:Key="SelectReverse">反選</x:String>
+    <x:String x:Key="SelectRange">區間選擇</x:String>
     <x:String x:Key="SelectNone">重置選擇</x:String>
+    <x:String x:Key="Add">新增</x:String>
     <x:String x:Key="Delete">刪除</x:String>
     <x:String x:Key="Remove">移除</x:String>
     <x:String x:Key="Rename">重新命名</x:String>
     <x:String x:Key="Reset">重設</x:String>
     <x:String x:Key="FollowSystem">跟隨系統</x:String>
     <x:String x:Key="Colons">：</x:String>
+    <x:String x:Key="Sort">排序</x:String>
     <x:String x:Key="SortBy">排序依據</x:String>
     <x:String x:Key="UnknownError">未知錯誤</x:String>
     <x:String x:Key="Fast">快速</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">建立於 {0}</x:String>
     <x:String x:Key="ModifyDate">修改於 {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">新增到播放清單時間</x:String>
+    <x:String x:Key="More">更多選項</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">多選模式：已啟用</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">多選模式：已停用</x:String>
+    <x:String x:Key="ViewTypeList">清單檢視</x:String>
+    <x:String x:Key="ViewTypeGrid">網格檢視</x:String>
+    <x:String x:Key="ViewTypeCover">封面檢視</x:String>
+    <x:String x:Key="ViewTypeLyrics">歌詞檢視</x:String>
+    <x:String x:Key="ViewTypeSpectrum">頻譜檢視</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">平直</x:String>
@@ -523,6 +534,7 @@
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">Mini視窗</x:String>
+    <x:String x:Key="MiniWindowBackToMain">返回主視窗</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">顯示視窗</x:String>
@@ -568,10 +580,14 @@
     <x:String x:Key="LyricApiDecoderType">解碼類型</x:String>
     <x:String x:Key="LyricApiDecryptorType">解密類型</x:String>
     <x:String x:Key="LyricApiDecryptorKrc">Krc（酷狗）</x:String>
-    <x:String x:Key="LyricApiDecryptorQrc">Qrc（QQ）</x:String>
+    <x:String x:Key="LyricApiDecryptorQrc">Qrc (QQ)</x:String>
     <x:String x:Key="LyricApiTimeout">時限</x:String>
     <x:String x:Key="LyricApiFinalPath">輸出路徑</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">指定歌詞文字在最後一個請求傳回內容中的位置，例如 lrc.lyric、data.content、songs[0].lyric&#xA;留空則將整個傳回內容當作歌詞</x:String>
+    <x:String x:Key="LyricPre">上一個</x:String>
+    <x:String x:Key="LyricNext">下一個</x:String>
+    <x:String x:Key="LyricBackward">後退10秒</x:String>
+    <x:String x:Key="LyricForward">前進10秒</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">{0} 分前</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">{0} 時前</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">{0} 天前</x:String>
+    <x:String x:Key="PlayingRepeatMode">播放模式：{0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">循環播放</x:String>
+    <x:String x:Key="PlayingRepeatOne">單曲循環</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">隨機播放</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">按專輯隨機</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">按藝術家隨機</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">按資料夾隨機</x:String>
+    <x:String x:Key="PlayingRepeatOff">順序播放</x:String>
+    <x:String x:Key="PlayingVolume">音量：{0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">已收藏</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">未收藏</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">簡體中文</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">已取消同步作業</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">已取消復原作業</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">已取消刪除作業</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">本機不存在歌曲 {0}，可能已被移除</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">本機不存在專輯 {0}，可能已被移除</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">本機不存在藝術家 {0}</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">正在初始化</x:String>

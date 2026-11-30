@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">Disponible</x:String>
     <x:String x:Key="SelectAll">Seleccionar todo</x:String>
     <x:String x:Key="SelectReverse">Invertir selección</x:String>
+    <x:String x:Key="SelectRange">Selección por rango</x:String>
     <x:String x:Key="SelectNone">Quitar selección</x:String>
+    <x:String x:Key="Add">Añadir</x:String>
     <x:String x:Key="Delete">Eliminar</x:String>
     <x:String x:Key="Remove">Quitar</x:String>
     <x:String x:Key="Rename">Renombrar</x:String>
     <x:String x:Key="Reset">Restablecer</x:String>
     <x:String x:Key="FollowSystem">Seguir sistema</x:String>
     <x:String x:Key="Colons">:</x:String>
+    <x:String x:Key="Sort">Ordenar</x:String>
     <x:String x:Key="SortBy">Ordenar por</x:String>
     <x:String x:Key="UnknownError">Error desconocido</x:String>
     <x:String x:Key="Fast">Rápido</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">Creado el {0}</x:String>
     <x:String x:Key="ModifyDate">Modificado el {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">Fecha de adición a la lista</x:String>
+    <x:String x:Key="More">Más opciones</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">Modo de selección múltiple: activado</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">Modo de selección múltiple: desactivado</x:String>
+    <x:String x:Key="ViewTypeList">Vista de lista</x:String>
+    <x:String x:Key="ViewTypeGrid">Vista de cuadrícula</x:String>
+    <x:String x:Key="ViewTypeCover">Vista de portada</x:String>
+    <x:String x:Key="ViewTypeLyrics">Vista de letra</x:String>
+    <x:String x:Key="ViewTypeSpectrum">Vista de espectro</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Plano</x:String>
@@ -523,6 +534,7 @@
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">Mini ventana</x:String>
+    <x:String x:Key="MiniWindowBackToMain">Volver a la ventana principal</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">Mostrar ventana</x:String>
@@ -572,6 +584,10 @@
     <x:String x:Key="LyricApiTimeout">Tiempo de espera</x:String>
     <x:String x:Key="LyricApiFinalPath">Ruta de salida</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">Especifica la ubicación del texto de la letra en la respuesta de la última solicitud, p. ej. lrc.lyric, data.content, songs[0].lyric&#xA;Si está vacío, toda la respuesta se trata como letra</x:String>
+    <x:String x:Key="LyricPre">Anterior</x:String>
+    <x:String x:Key="LyricNext">Siguiente</x:String>
+    <x:String x:Key="LyricBackward">Retroceder 10 s</x:String>
+    <x:String x:Key="LyricForward">Avanzar 10 s</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">hace {0} min</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">hace {0} h</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">hace {0} d</x:String>
+    <x:String x:Key="PlayingRepeatMode">Modo de reproducción: {0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">Repetir todo</x:String>
+    <x:String x:Key="PlayingRepeatOne">Repetir pista</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">Aleatorio</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">Aleatorio por álbum</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">Aleatorio por artista</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">Aleatorio por carpeta</x:String>
+    <x:String x:Key="PlayingRepeatOff">Secuencial</x:String>
+    <x:String x:Key="PlayingVolume">Volumen: {0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">En favoritos</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">No está en favoritos</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">Chino simplificado</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">Operación de sincronización cancelada</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">Operación de restauración cancelada</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">Operación de eliminación cancelada</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">La canción {0} no existe localmente, puede que haya sido eliminada</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">El álbum {0} no existe localmente, puede que haya sido eliminado</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">El artista {0} no existe localmente</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">Inicializando...</x:String>

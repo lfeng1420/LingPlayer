@@ -35,13 +35,16 @@
     <x:String x:Key="Choices">Choices</x:String>
     <x:String x:Key="SelectAll">Select all</x:String>
     <x:String x:Key="SelectReverse">Reverse selection</x:String>
+    <x:String x:Key="SelectRange">Range selection</x:String>
     <x:String x:Key="SelectNone">Clear selection</x:String>
+    <x:String x:Key="Add">Add</x:String>
     <x:String x:Key="Delete">Delete</x:String>
     <x:String x:Key="Remove">Remove</x:String>
     <x:String x:Key="Rename">Rename</x:String>
     <x:String x:Key="Reset">Reset</x:String>
     <x:String x:Key="FollowSystem">Follow system</x:String>
     <x:String x:Key="Colons">:</x:String>
+    <x:String x:Key="Sort">Sort</x:String>
     <x:String x:Key="SortBy">Sort by</x:String>
     <x:String x:Key="UnknownError">Unknown error</x:String>
     <x:String x:Key="Fast">Fast</x:String>
@@ -112,6 +115,14 @@
     <x:String x:Key="CreateDate">Created on {0}</x:String>
     <x:String x:Key="ModifyDate">Modified on {0}</x:String>
     <x:String x:Key="AddToPlaylistTime">Time added to playlist</x:String>
+    <x:String x:Key="More">More options</x:String>
+    <x:String x:Key="MultiSelectModeEnabled">Multi-select mode: enabled</x:String>
+    <x:String x:Key="MultiSelectModeDisabled">Multi-select mode: disabled</x:String>
+    <x:String x:Key="ViewTypeList">List view</x:String>
+    <x:String x:Key="ViewTypeGrid">Grid view</x:String>
+    <x:String x:Key="ViewTypeCover">Cover view</x:String>
+    <x:String x:Key="ViewTypeLyrics">Lyrics view</x:String>
+    <x:String x:Key="ViewTypeSpectrum">Spectrum view</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Flat</x:String>
@@ -518,11 +529,12 @@
     <x:String x:Key="AlbumEditTitle">Edit album metadata</x:String>
     <x:String x:Key="NoticeTitle">📢 Breaking changes</x:String>
     <x:String x:Key="TaskDialogTitle">Tasks</x:String>
-    <x:String x:Key="PlayingQueueDialogTitle">Playing Queue</x:String>
+    <x:String x:Key="PlayingQueueDialogTitle">Playing queue</x:String>
     <x:String x:Key="ViewArtistsTitle">View artists</x:String>
 
     <!--  MiniWindow  -->
     <x:String x:Key="MiniWindow">Mini Window</x:String>
+    <x:String x:Key="MiniWindowBackToMain">Back to main window</x:String>
 
     <!--  Tray menu  -->
     <x:String x:Key="ShowWindow">Show window</x:String>
@@ -572,6 +584,10 @@
     <x:String x:Key="LyricApiTimeout">Timeout</x:String>
     <x:String x:Key="LyricApiFinalPath">Output path</x:String>
     <x:String x:Key="LyricApiFinalPathDesc">Specifies the location of the lyric text within the last request's response, e.g. lrc.lyric, data.content, songs[0].lyric&#xA;If empty, the entire response is treated as lyrics</x:String>
+    <x:String x:Key="LyricPre">Previous</x:String>
+    <x:String x:Key="LyricNext">Next</x:String>
+    <x:String x:Key="LyricBackward">Back 10s</x:String>
+    <x:String x:Key="LyricForward">Forward 10s</x:String>
 
     <!--  Playing  -->
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
@@ -586,6 +602,17 @@
     <x:String x:Key="PlayingStatisticTimeMinute">{0}m ago</x:String>
     <x:String x:Key="PlayingStatisticTimeHour">{0}h ago</x:String>
     <x:String x:Key="PlayingStatisticTimeDay">{0}d ago</x:String>
+    <x:String x:Key="PlayingRepeatMode">Play mode: {0}</x:String>
+    <x:String x:Key="PlayingRepeatAll">Repeat all</x:String>
+    <x:String x:Key="PlayingRepeatOne">Repeat one</x:String>
+    <x:String x:Key="PlayingRepeatShuffle">Shuffle</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByAlbum">Shuffle by album</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByArtist">Shuffle by artist</x:String>
+    <x:String x:Key="PlayingRepeatShuffleByFolder">Shuffle by folder</x:String>
+    <x:String x:Key="PlayingRepeatOff">Sequential</x:String>
+    <x:String x:Key="PlayingVolume">Volume: {0}</x:String>
+    <x:String x:Key="PlayingFavoriteEnabled">Favorited</x:String>
+    <x:String x:Key="PlayingFavoriteDisabled">Not favorited</x:String>
 
     <!--  Language  -->
     <x:String x:Key="zh-CN">Simplified Chinese</x:String>
@@ -668,6 +695,9 @@
     <x:String x:Key="ToastCloudSyncCanceled">Sync operation canceled</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">Restore operation canceled</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">Delete operation canceled</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">Track {0} does not exist locally, it may have been removed</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedAlbum">Album {0} does not exist locally, it may have been removed</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedArtist">Artist {0} does not exist locally</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">Initialising...</x:String>
