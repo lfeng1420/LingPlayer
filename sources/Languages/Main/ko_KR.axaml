@@ -123,6 +123,8 @@
     <x:String x:Key="ViewTypeCover">커버 보기</x:String>
     <x:String x:Key="ViewTypeLyrics">가사 보기</x:String>
     <x:String x:Key="ViewTypeSpectrum">스펙트럼 보기</x:String>
+    <x:String x:Key="Login">로그인</x:String>
+    <x:String x:Key="Logout">로그아웃</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">플랫</x:String>

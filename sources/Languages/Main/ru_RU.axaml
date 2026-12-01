@@ -123,6 +123,8 @@
     <x:String x:Key="ViewTypeCover">Вид обложки</x:String>
     <x:String x:Key="ViewTypeLyrics">Вид текста песни</x:String>
     <x:String x:Key="ViewTypeSpectrum">Вид спектра</x:String>
+    <x:String x:Key="Login">Войти</x:String>
+    <x:String x:Key="Logout">Выйти</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Линейный</x:String>

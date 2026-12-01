@@ -2,6 +2,4 @@
     <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
     <x:String x:Key="OneDrivePluginDesc">Synchronizuj dane aplikacji między urządzeniami za pomocą OneDrive</x:String>
     <x:String x:Key="OneDriveSettingPage">Ustawienia OneDrive</x:String>
-    <x:String x:Key="OneDriveLogin">Zaloguj się</x:String>
-    <x:String x:Key="OneDriveLogout">Wyloguj się</x:String>
 </ResourceDictionary>

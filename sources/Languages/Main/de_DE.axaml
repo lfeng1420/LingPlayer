@@ -123,6 +123,8 @@
     <x:String x:Key="ViewTypeCover">Coveransicht</x:String>
     <x:String x:Key="ViewTypeLyrics">Liedtextansicht</x:String>
     <x:String x:Key="ViewTypeSpectrum">Spektrumansicht</x:String>
+    <x:String x:Key="Login">Anmelden</x:String>
+    <x:String x:Key="Logout">Abmelden</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Linear</x:String>

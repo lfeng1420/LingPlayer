@@ -123,6 +123,8 @@
     <x:String x:Key="ViewTypeCover">封面视图</x:String>
     <x:String x:Key="ViewTypeLyrics">歌词视图</x:String>
     <x:String x:Key="ViewTypeSpectrum">频谱视图</x:String>
+    <x:String x:Key="Login">登录</x:String>
+    <x:String x:Key="Logout">登出</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">平直</x:String>

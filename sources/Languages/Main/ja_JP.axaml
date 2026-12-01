@@ -123,6 +123,8 @@
     <x:String x:Key="ViewTypeCover">カバー表示</x:String>
     <x:String x:Key="ViewTypeLyrics">歌詞表示</x:String>
     <x:String x:Key="ViewTypeSpectrum">スペクトラム表示</x:String>
+    <x:String x:Key="Login">ログイン</x:String>
+    <x:String x:Key="Logout">ログアウト</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">フラット</x:String>

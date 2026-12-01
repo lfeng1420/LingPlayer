@@ -123,6 +123,8 @@
     <x:String x:Key="ViewTypeCover">Kapak görünümü</x:String>
     <x:String x:Key="ViewTypeLyrics">Söz görünümü</x:String>
     <x:String x:Key="ViewTypeSpectrum">Spektrum görünümü</x:String>
+    <x:String x:Key="Login">Giriş</x:String>
+    <x:String x:Key="Logout">Çıkış</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Düz</x:String>

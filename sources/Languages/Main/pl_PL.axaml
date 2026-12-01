@@ -123,6 +123,8 @@
     <x:String x:Key="ViewTypeCover">Widok okładek</x:String>
     <x:String x:Key="ViewTypeLyrics">Widok tekstu</x:String>
     <x:String x:Key="ViewTypeSpectrum">Widok widma</x:String>
+    <x:String x:Key="Login">Zaloguj się</x:String>
+    <x:String x:Key="Logout">Wyloguj się</x:String>
 
     <!--  EQ  -->
     <x:String x:Key="Flat">Płaski</x:String>
