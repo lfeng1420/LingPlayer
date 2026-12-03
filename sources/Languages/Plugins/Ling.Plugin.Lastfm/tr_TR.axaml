@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.tr_TR">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">Dinleme geçmişini Last.fm'e kaydeder</x:String>
+    <x:String x:Key="LastfmSettingPage">Last.fm Ayarları</x:String>
+    <x:String x:Key="LastfmWaitingAuth">Yetkilendirme bekleniyor</x:String>
+    <x:String x:Key="LastfmAuthFinished">Yetkilendirme tamamlandı</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">{0} parça kaydedildi</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: Oturum açılamadı</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: Oturum açıldı</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: Oturum kapatıldı</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: Hesap yok</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">Last.fm API kısıtlamaları nedeniyle, birden fazla sanatçısı olan parçalar senkronize edilirken yalnızca ilk sanatçı kaydedilir</x:String>
+</ResourceDictionary>

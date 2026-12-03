@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.en_US">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Integrate Discord rich presence (Discord client installation required)</x:String>
+    <x:String x:Key="DiscordSettingPage">Discord Settings</x:String>
+    <x:String x:Key="DiscordDetailFormat">Detail Format</x:String>
+    <x:String x:Key="DiscordStateFormat">State Format</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Rich Presence Preview:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Placeholders</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Enter a format string. Placeholders will be automatically replaced with corresponding information when a track is playing</x:String>
+    <x:String x:Key="DiscordStateWaiting">Waiting</x:String>
+    <x:String x:Key="DiscordStatePlaying">Playing</x:String>
+    <x:String x:Key="DiscordStatePaused">Paused</x:String>
+    <x:String x:Key="DiscordStateStopped">Stopped</x:String>
+</ResourceDictionary>

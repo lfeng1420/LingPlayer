@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.ru_RU">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Интеграция расширенного статуса Discord (требуется установка клиента Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">Настройки Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">Формат деталей</x:String>
+    <x:String x:Key="DiscordStateFormat">Формат состояния</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Предпросмотр расширенного статуса:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Список заполнителей</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Введите строку форматирования. При воспроизведении трека заполнители автоматически заменяются соответствующей информацией</x:String>
+    <x:String x:Key="DiscordStateWaiting">Ожидание</x:String>
+    <x:String x:Key="DiscordStatePlaying">Воспроизведение</x:String>
+    <x:String x:Key="DiscordStatePaused">Пауза</x:String>
+    <x:String x:Key="DiscordStateStopped">Остановлено</x:String>
+</ResourceDictionary>

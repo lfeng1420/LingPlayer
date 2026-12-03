@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.ja_JP">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">再生履歴を Last.fm にスクロブルします</x:String>
+    <x:String x:Key="LastfmSettingPage">Last.fm 設定</x:String>
+    <x:String x:Key="LastfmWaitingAuth">認証を待っています</x:String>
+    <x:String x:Key="LastfmAuthFinished">認証が完了しました</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">{0} 曲を記録しました</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm：ログインに失敗しました</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm：ログインに成功しました</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm：ログアウトしました</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm：ログインしていません</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">Last.fm API の制限により、複数のアーティストを含む曲の同期時には、最初のアーティストのみでスクロブルします</x:String>
+</ResourceDictionary>

@@ -668,10 +668,6 @@
     <x:String x:Key="ToastOperationCanceled">작업이 취소되었습니다</x:String>
     <x:String x:Key="ToastShuffleFailed">{0} 모드: 곡 목록 무작위화 실패</x:String>
     <x:String x:Key="ToastOpenFolderFail">폴더 {0} 열기 실패, 자세한 내용은 로그 파일을 확인하세요</x:String>
-    <x:String x:Key="ToastOneDriveLoginFail">OneDrive 로그인 실패</x:String>
-    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive 로그인 성공</x:String>
-    <x:String x:Key="ToastOneDriveLogout">OneDrive 계정 {0} 로그아웃됨</x:String>
-    <x:String x:Key="ToastOneDriveNoAccount">OneDrive에 로그인하지 않았습니다</x:String>
     <x:String x:Key="ToastForceGCResult">강제 가비지 컬렉션 완료, {0} 메모리 해제됨</x:String>
     <x:String x:Key="ToastArtistExists">아티스트 {0}이(가) 이미 존재합니다</x:String>
     <x:String x:Key="ToastAlbumArtistExists">앨범 아티스트 {0}이(가) 이미 존재합니다</x:String>

@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.ru_RU">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">Записывает историю прослушивания в Last.fm</x:String>
+    <x:String x:Key="LastfmSettingPage">Настройки Last.fm</x:String>
+    <x:String x:Key="LastfmWaitingAuth">Ожидание авторизации</x:String>
+    <x:String x:Key="LastfmAuthFinished">Авторизация завершена</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">{0} треков записано</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: Ошибка входа</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: Вход выполнен</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: Выход выполнен</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: Выполните вход</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">Из-за ограничений API Last.fm при синхронизации треков с несколькими исполнителями используется только первый исполнитель</x:String>
+</ResourceDictionary>

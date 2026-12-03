@@ -668,10 +668,6 @@
     <x:String x:Key="ToastOperationCanceled">操作がキャンセルされました</x:String>
     <x:String x:Key="ToastShuffleFailed">{0}モード：曲リストのシャッフルに失敗しました</x:String>
     <x:String x:Key="ToastOpenFolderFail">フォルダー {0} を開けませんでした。詳細はログファイルをご確認ください</x:String>
-    <x:String x:Key="ToastOneDriveLoginFail">OneDrive ログインに失敗しました</x:String>
-    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive ログインに成功しました</x:String>
-    <x:String x:Key="ToastOneDriveLogout">OneDrive アカウント {0} がログアウトしました</x:String>
-    <x:String x:Key="ToastOneDriveNoAccount">OneDrive にログインしていません</x:String>
     <x:String x:Key="ToastForceGCResult">強制ガベージコレクションが完了し、{0} のメモリを解放しました</x:String>
     <x:String x:Key="ToastArtistExists">アーティスト {0} は既に存在します</x:String>
     <x:String x:Key="ToastAlbumArtistExists">アルバムアーティスト {0} は既に存在します</x:String>

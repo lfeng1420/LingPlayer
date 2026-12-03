@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.fr_FR">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Intégrer la présence riche de Discord (nécessite l'installation du client Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">Paramètres Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">Format des détails</x:String>
+    <x:String x:Key="DiscordStateFormat">Format de l'état</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Aperçu de la présence riche :</x:String>
+    <x:String x:Key="DiscordPlaceholders">Liste des espaces réservés</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Saisissez une chaîne de formatage. Les espaces réservés seront automatiquement remplacés par les informations correspondantes lors de la lecture d'un titre</x:String>
+    <x:String x:Key="DiscordStateWaiting">En attente</x:String>
+    <x:String x:Key="DiscordStatePlaying">Lecture</x:String>
+    <x:String x:Key="DiscordStatePaused">En pause</x:String>
+    <x:String x:Key="DiscordStateStopped">Arrêté</x:String>
+</ResourceDictionary>

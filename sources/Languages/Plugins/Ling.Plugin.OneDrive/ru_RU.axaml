@@ -2,4 +2,8 @@
     <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
     <x:String x:Key="OneDrivePluginDesc">Синхронизация данных приложения между устройствами через OneDrive</x:String>
     <x:String x:Key="OneDriveSettingPage">Настройки OneDrive</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: Ошибка входа</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: Вход выполнен</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: Выход выполнен</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: Выполните вход</x:String>
 </ResourceDictionary>

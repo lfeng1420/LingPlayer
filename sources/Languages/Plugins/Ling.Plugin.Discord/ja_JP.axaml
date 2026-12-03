@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.ja_JP">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Discord のリッチプレゼンスを統合（Discord クライアントのインストールが必要）</x:String>
+    <x:String x:Key="DiscordSettingPage">Discord 設定</x:String>
+    <x:String x:Key="DiscordDetailFormat">詳細形式</x:String>
+    <x:String x:Key="DiscordStateFormat">ステータス形式</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">リッチプレゼンス プレビュー：</x:String>
+    <x:String x:Key="DiscordPlaceholders">プレースホルダー一覧</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">フォーマット文字列を入力してください。トラック再生時にプレースホルダーが自動的に対応する情報に置き換えられます</x:String>
+    <x:String x:Key="DiscordStateWaiting">待機中</x:String>
+    <x:String x:Key="DiscordStatePlaying">再生中</x:String>
+    <x:String x:Key="DiscordStatePaused">一時停止中</x:String>
+    <x:String x:Key="DiscordStateStopped">停止中</x:String>
+</ResourceDictionary>

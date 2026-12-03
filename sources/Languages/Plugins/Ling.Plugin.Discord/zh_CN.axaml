@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.zh_CN">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">接入 Discord 丰富状态（需要安装 Discord 客户端）</x:String>
+    <x:String x:Key="DiscordSettingPage">Discord 设置</x:String>
+    <x:String x:Key="DiscordDetailFormat">详情格式</x:String>
+    <x:String x:Key="DiscordStateFormat">状态格式</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">丰富状态预览：</x:String>
+    <x:String x:Key="DiscordPlaceholders">占位符列表</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">输入格式化字符串，播放歌曲时占位符自动替换为对应信息</x:String>
+    <x:String x:Key="DiscordStateWaiting">等待中</x:String>
+    <x:String x:Key="DiscordStatePlaying">播放中</x:String>
+    <x:String x:Key="DiscordStatePaused">已暂停</x:String>
+    <x:String x:Key="DiscordStateStopped">已停止</x:String>
+</ResourceDictionary>

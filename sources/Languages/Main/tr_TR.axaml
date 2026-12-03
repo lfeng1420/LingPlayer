@@ -668,10 +668,6 @@
     <x:String x:Key="ToastOperationCanceled">İşlem iptal edildi</x:String>
     <x:String x:Key="ToastShuffleFailed">{0} modu: karıştırma başarısız</x:String>
     <x:String x:Key="ToastOpenFolderFail">{0} klasörü açılamadı, günlük dosyasını kontrol edin</x:String>
-    <x:String x:Key="ToastOneDriveLoginFail">OneDrive oturumu açılamadı</x:String>
-    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive oturumu açıldı</x:String>
-    <x:String x:Key="ToastOneDriveLogout">{0} OneDrive oturumu kapatıldı</x:String>
-    <x:String x:Key="ToastOneDriveNoAccount">OneDrive hesabı yok</x:String>
     <x:String x:Key="ToastForceGCResult">Zorunlu GC tamamlandı, {0} bellek serbest bırakıldı</x:String>
     <x:String x:Key="ToastArtistExists">{0} sanatçısı zaten var</x:String>
     <x:String x:Key="ToastAlbumArtistExists">{0} albüm sanatçısı zaten var</x:String>

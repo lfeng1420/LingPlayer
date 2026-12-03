@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.ko_KR">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">청취 기록을 Last.fm에 기록합니다</x:String>
+    <x:String x:Key="LastfmSettingPage">Last.fm 설정</x:String>
+    <x:String x:Key="LastfmWaitingAuth">인증을 기다리는 중</x:String>
+    <x:String x:Key="LastfmAuthFinished">인증 완료</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">{0}곡을 기록했습니다</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: 로그인 실패</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: 로그인 성공</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: 로그아웃됨</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: 로그인하지 않았습니다</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">Last.fm API 제한으로 여러 아티스트가 포함된 곡을 동기화할 때 첫 번째 아티스트만 기록합니다</x:String>
+</ResourceDictionary>

@@ -668,10 +668,6 @@
     <x:String x:Key="ToastOperationCanceled">Vorgang abgebrochen</x:String>
     <x:String x:Key="ToastShuffleFailed">{0}-Modus: Mischen fehlgeschlagen</x:String>
     <x:String x:Key="ToastOpenFolderFail">{0} konnte nicht geöffnet werden, siehe Log</x:String>
-    <x:String x:Key="ToastOneDriveLoginFail">OneDrive-Anmeldung fehlgeschlagen</x:String>
-    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive-Anmeldung erfolgreich</x:String>
-    <x:String x:Key="ToastOneDriveLogout">OneDrive-Konto {0} abgemeldet</x:String>
-    <x:String x:Key="ToastOneDriveNoAccount">Nicht bei OneDrive angemeldet</x:String>
     <x:String x:Key="ToastForceGCResult">GC abgeschlossen, {0} Speicher freigegeben</x:String>
     <x:String x:Key="ToastArtistExists">Künstler {0} existiert bereits</x:String>
     <x:String x:Key="ToastAlbumArtistExists">Albumkünstler {0} existiert bereits</x:String>

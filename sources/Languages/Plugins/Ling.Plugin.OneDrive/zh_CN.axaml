@@ -2,4 +2,8 @@
     <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
     <x:String x:Key="OneDrivePluginDesc">跨端同步应用数据</x:String>
     <x:String x:Key="OneDriveSettingPage">OneDrive 设置</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive：登录失败</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive：登录成功</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive：已退出登录</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive：尚未登录</x:String>
 </ResourceDictionary>

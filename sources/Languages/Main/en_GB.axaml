@@ -668,10 +668,6 @@
     <x:String x:Key="ToastOperationCanceled">Operation cancelled</x:String>
     <x:String x:Key="ToastShuffleFailed">{0} mode: failed to shuffle</x:String>
     <x:String x:Key="ToastOpenFolderFail">Failed to open folder {0}, please check the log file for more information</x:String>
-    <x:String x:Key="ToastOneDriveLoginFail">Failed to log in to OneDrive</x:String>
-    <x:String x:Key="ToastOneDriveLoginSucc">Successfully logged in to OneDrive</x:String>
-    <x:String x:Key="ToastOneDriveLogout">Successfully logged out OneDrive account {0}</x:String>
-    <x:String x:Key="ToastOneDriveNoAccount">Not signed in to OneDrive</x:String>
     <x:String x:Key="ToastForceGCResult">Force garbage collection completed, released {0} memory</x:String>
     <x:String x:Key="ToastArtistExists">Artist {0} already exists</x:String>
     <x:String x:Key="ToastAlbumArtistExists">Album artist {0} already exists</x:String>

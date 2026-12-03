@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.pl_PL">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Integracja rozszerzonego statusu Discord (wymaga zainstalowania klienta Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">Ustawienia Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">Format szczegółów</x:String>
+    <x:String x:Key="DiscordStateFormat">Format statusu</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Podgląd rozszerzonego statusu:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Lista symboli zastępczych</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Wprowadź ciąg formatujący. Podczas odtwarzania utworu symbole zastępcze zostaną automatycznie zastąpione odpowiednimi informacjami</x:String>
+    <x:String x:Key="DiscordStateWaiting">Oczekiwanie</x:String>
+    <x:String x:Key="DiscordStatePlaying">Odtwarzanie</x:String>
+    <x:String x:Key="DiscordStatePaused">Wstrzymano</x:String>
+    <x:String x:Key="DiscordStateStopped">Zatrzymano</x:String>
+</ResourceDictionary>

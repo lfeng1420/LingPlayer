@@ -2,4 +2,8 @@
     <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
     <x:String x:Key="OneDrivePluginDesc">OneDrive でデバイス間のアプリデータを同期</x:String>
     <x:String x:Key="OneDriveSettingPage">OneDrive 設定</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive：ログインに失敗しました</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive：ログインに成功しました</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive：ログアウトしました</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive：ログインしていません</x:String>
 </ResourceDictionary>

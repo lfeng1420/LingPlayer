@@ -2,4 +2,8 @@
     <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
     <x:String x:Key="OneDrivePluginDesc">OneDrive ile uygulama verilerini cihazlar arasında senkronize et</x:String>
     <x:String x:Key="OneDriveSettingPage">OneDrive Ayarları</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: Oturum açılamadı</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: Oturum açıldı</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: Oturum kapatıldı</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: Hesap yok</x:String>
 </ResourceDictionary>

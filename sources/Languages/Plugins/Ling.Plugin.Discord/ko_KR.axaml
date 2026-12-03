@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.ko_KR">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Discord 리치 프레즌스 통합 (Discord 클라이언트 설치 필요)</x:String>
+    <x:String x:Key="DiscordSettingPage">Discord 설정</x:String>
+    <x:String x:Key="DiscordDetailFormat">세부 정보 형식</x:String>
+    <x:String x:Key="DiscordStateFormat">상태 형식</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">리치 프레즌스 미리보기:</x:String>
+    <x:String x:Key="DiscordPlaceholders">자리 표시자 목록</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">형식 문자열을 입력하세요. 트랙 재생 시 자리 표시자가 자동으로 해당 정보로 대체됩니다</x:String>
+    <x:String x:Key="DiscordStateWaiting">대기 중</x:String>
+    <x:String x:Key="DiscordStatePlaying">재생 중</x:String>
+    <x:String x:Key="DiscordStatePaused">일시정지</x:String>
+    <x:String x:Key="DiscordStateStopped">중지됨</x:String>
+</ResourceDictionary>

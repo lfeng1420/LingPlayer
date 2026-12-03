@@ -668,10 +668,6 @@
     <x:String x:Key="ToastOperationCanceled">Операция отменена</x:String>
     <x:String x:Key="ToastShuffleFailed">{0}: ошибка перемешивания</x:String>
     <x:String x:Key="ToastOpenFolderFail">Не удалось открыть {0}, см. лог</x:String>
-    <x:String x:Key="ToastOneDriveLoginFail">Ошибка входа OneDrive</x:String>
-    <x:String x:Key="ToastOneDriveLoginSucc">Вход в OneDrive выполнен</x:String>
-    <x:String x:Key="ToastOneDriveLogout">Выход из аккаунта OneDrive {0} выполнен</x:String>
-    <x:String x:Key="ToastOneDriveNoAccount">Выполните вход в OneDrive</x:String>
     <x:String x:Key="ToastForceGCResult">Принудительный сбор мусора завершен, освобождено {0}</x:String>
     <x:String x:Key="ToastArtistExists">Исполнитель {0} уже существует</x:String>
     <x:String x:Key="ToastAlbumArtistExists">Исполнитель альбома {0} уже существует</x:String>

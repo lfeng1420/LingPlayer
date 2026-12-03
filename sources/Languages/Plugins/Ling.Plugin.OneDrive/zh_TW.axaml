@@ -2,4 +2,8 @@
     <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
     <x:String x:Key="OneDrivePluginDesc">透過 OneDrive 跨裝置同步應用程式資料</x:String>
     <x:String x:Key="OneDriveSettingPage">OneDrive 設定</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive：登入失敗</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive：登入成功</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive：已登出</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive：尚未登入</x:String>
 </ResourceDictionary>

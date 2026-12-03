@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.de_DE">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">Scrobbelt den Hörverlauf zu Last.fm</x:String>
+    <x:String x:Key="LastfmSettingPage">Last.fm-Einstellungen</x:String>
+    <x:String x:Key="LastfmWaitingAuth">Warte auf Autorisierung</x:String>
+    <x:String x:Key="LastfmAuthFinished">Autorisierung abgeschlossen</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">{0} Titel aufgezeichnet</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: Anmeldung fehlgeschlagen</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: Anmeldung erfolgreich</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: Abgemeldet</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: Nicht angemeldet</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">Aufgrund von Einschränkungen der Last.fm API werden Titel mit mehreren Künstlern nur mit dem ersten Künstler gescrobbelt</x:String>
+</ResourceDictionary>

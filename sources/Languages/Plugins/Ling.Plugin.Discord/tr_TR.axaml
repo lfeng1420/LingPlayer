@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.tr_TR">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Discord zengin durumunu entegre et (Discord istemcisi kurulumu gerekir)</x:String>
+    <x:String x:Key="DiscordSettingPage">Discord Ayarları</x:String>
+    <x:String x:Key="DiscordDetailFormat">Ayrıntı Formatı</x:String>
+    <x:String x:Key="DiscordStateFormat">Durum Formatı</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Zengin Durum Önizlemesi:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Yer Tutucu Listesi</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Bir biçim dizesi girin. Parça çalarken yer tutucular otomatik olarak ilgili bilgilerle değiştirilir</x:String>
+    <x:String x:Key="DiscordStateWaiting">Bekleniyor</x:String>
+    <x:String x:Key="DiscordStatePlaying">Oynatılıyor</x:String>
+    <x:String x:Key="DiscordStatePaused">Duraklatıldı</x:String>
+    <x:String x:Key="DiscordStateStopped">Durduruldu</x:String>
+</ResourceDictionary>

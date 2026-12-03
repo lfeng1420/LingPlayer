@@ -2,4 +2,8 @@
     <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
     <x:String x:Key="OneDrivePluginDesc">Anwendungsdaten mit OneDrive geräteübergreifend synchronisieren</x:String>
     <x:String x:Key="OneDriveSettingPage">OneDrive-Einstellungen</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: Anmeldung fehlgeschlagen</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: Anmeldung erfolgreich</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: Abgemeldet</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: Nicht angemeldet</x:String>
 </ResourceDictionary>

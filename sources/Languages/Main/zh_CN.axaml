@@ -668,10 +668,6 @@
     <x:String x:Key="ToastOperationCanceled">操作已取消</x:String>
     <x:String x:Key="ToastShuffleFailed">{0} 模式：歌曲列表随机失败</x:String>
     <x:String x:Key="ToastOpenFolderFail">打开所在文件夹 {0} 失败，查阅日志文件以获取更多信息</x:String>
-    <x:String x:Key="ToastOneDriveLoginFail">OneDrive 登录失败</x:String>
-    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive 登录成功</x:String>
-    <x:String x:Key="ToastOneDriveLogout">OneDrive 账号 {0} 已退出登录</x:String>
-    <x:String x:Key="ToastOneDriveNoAccount">OneDrive 尚未登录</x:String>
     <x:String x:Key="ToastForceGCResult">强制垃圾回收完成，释放了 {0} 内存</x:String>
     <x:String x:Key="ToastArtistExists">艺术家 {0} 已存在</x:String>
     <x:String x:Key="ToastAlbumArtistExists">专辑艺术家 {0} 已存在</x:String>

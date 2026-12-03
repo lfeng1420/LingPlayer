@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.zh_TW">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">將聽歌歷史記錄到 Last.fm</x:String>
+    <x:String x:Key="LastfmSettingPage">Last.fm 設定</x:String>
+    <x:String x:Key="LastfmWaitingAuth">正在等待授權</x:String>
+    <x:String x:Key="LastfmAuthFinished">已完成授權</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">已記錄 {0} 首歌曲</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm：登入失敗</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm：登入成功</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm：已登出</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm：尚未登入</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">受限於 Last.fm API，包含多位藝人的歌曲在同步時，將僅使用第一順位藝人進行記錄</x:String>
+</ResourceDictionary>
