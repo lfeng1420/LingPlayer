@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">状态格式</x:String>
     <x:String x:Key="DiscordRichPresencePreview">丰富状态预览：</x:String>
     <x:String x:Key="DiscordPlaceholders">占位符列表</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">输入格式化字符串，播放歌曲时占位符自动替换为对应信息</x:String>
     <x:String x:Key="DiscordStateWaiting">等待中</x:String>
     <x:String x:Key="DiscordStatePlaying">播放中</x:String>
     <x:String x:Key="DiscordStatePaused">已暂停</x:String>
     <x:String x:Key="DiscordStateStopped">已停止</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">启用图床服务</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">启用后，歌曲封面将上传至图床以获取图片链接，用于在丰富状态中显示封面；因需等待图片链接返回，丰富状态可能延迟刷新&#xA;禁用后，丰富状态中将不再显示封面</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">图床接口</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">添加图床接口</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">编辑图床接口</x:String>
+    <x:String x:Key="DiscordApiFileField">文件字段</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">输入格式化字符串，播放歌曲时占位符自动替换为对应信息</x:String>
+    <x:String x:Key="TipsDiscordApiList">拖拽以调整调用顺序，上传歌曲封面时按列表顺序依次尝试，直至成功获取图片链接</x:String>
 </ResourceDictionary>

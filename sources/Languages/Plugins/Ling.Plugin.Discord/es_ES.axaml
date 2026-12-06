@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">Formato de estado</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Vista previa de presencia enriquecida:</x:String>
     <x:String x:Key="DiscordPlaceholders">Lista de marcadores</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Introduzca una cadena de formato. Los marcadores se reemplazarán automáticamente con la información correspondiente al reproducir una pista</x:String>
     <x:String x:Key="DiscordStateWaiting">Esperando</x:String>
     <x:String x:Key="DiscordStatePlaying">Reproduciendo</x:String>
     <x:String x:Key="DiscordStatePaused">En pausa</x:String>
     <x:String x:Key="DiscordStateStopped">Detenido</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Habilitar el servicio de alojamiento de imágenes</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Cuando está activado, las portadas de las canciones se cargan en un host de imágenes para obtener enlaces de imagen que muestren las portadas en el estado enriquecido; como debe esperar a que se devuelvan los enlaces, el estado enriquecido puede actualizarse con retraso&#xA;Cuando está desactivado, las portadas de las canciones ya no se muestran en el estado enriquecido</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API de alojamiento de imágenes</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Añadir API de alojamiento de imágenes</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Editar API de alojamiento de imágenes</x:String>
+    <x:String x:Key="DiscordApiFileField">Campo de archivo</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Introduzca una cadena de formato. Los marcadores se reemplazarán automáticamente con la información correspondiente al reproducir una canción</x:String>
+    <x:String x:Key="TipsDiscordApiList">Arrastra para reordenar; al cargar portadas de canciones, las API de alojamiento de imágenes se prueban en el orden de la lista hasta obtener un enlace de imagen exitoso</x:String>
 </ResourceDictionary>

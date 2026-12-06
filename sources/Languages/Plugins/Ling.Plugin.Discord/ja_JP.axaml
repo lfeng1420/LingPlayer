@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">ステータス形式</x:String>
     <x:String x:Key="DiscordRichPresencePreview">リッチプレゼンス プレビュー：</x:String>
     <x:String x:Key="DiscordPlaceholders">プレースホルダー一覧</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">フォーマット文字列を入力してください。トラック再生時にプレースホルダーが自動的に対応する情報に置き換えられます</x:String>
     <x:String x:Key="DiscordStateWaiting">待機中</x:String>
     <x:String x:Key="DiscordStatePlaying">再生中</x:String>
     <x:String x:Key="DiscordStatePaused">一時停止中</x:String>
     <x:String x:Key="DiscordStateStopped">停止中</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">画像ホスティングサービスを有効にする</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">有効にすると、曲のジャケット画像が画像ホストにアップロードされ、リッチプレゼンスでジャケットを表示するための画像リンクを取得します。画像リンクの取得を待つ必要があるため、リッチプレゼンスの更新が遅れる場合があります&#xA;無効にすると、曲のジャケットはリッチプレゼンスに表示されなくなります</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">画像ホスティング API</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">画像ホスティング API を追加</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">画像ホスティング API を編集</x:String>
+    <x:String x:Key="DiscordApiFileField">ファイルフィールド</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">フォーマット文字列を入力してください。曲の再生時にプレースホルダーが自動的に対応する情報に置き換えられます</x:String>
+    <x:String x:Key="TipsDiscordApiList">ドラッグで呼び出し順を調整します。曲のジャケットをアップロードする際、画像リンクの取得に成功するまで画像ホスティング API をリストの順番で試行します</x:String>
 </ResourceDictionary>

@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">State Format</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Rich Presence Preview:</x:String>
     <x:String x:Key="DiscordPlaceholders">Placeholders</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Enter a format string. Placeholders will be automatically replaced with corresponding information when a track is playing</x:String>
     <x:String x:Key="DiscordStateWaiting">Waiting</x:String>
     <x:String x:Key="DiscordStatePlaying">Playing</x:String>
     <x:String x:Key="DiscordStatePaused">Paused</x:String>
     <x:String x:Key="DiscordStateStopped">Stopped</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Enable image hosting service</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">When enabled, track covers are uploaded to an image host to obtain image links for displaying covers in rich presence; as it must wait for the image links to return, rich presence may refresh with a delay&#xA;When disabled, track covers are no longer displayed in rich presence</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">Image Hosting API</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Add image hosting API</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Edit image hosting API</x:String>
+    <x:String x:Key="DiscordApiFileField">File field</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Enter a format string. Placeholders will be automatically replaced with corresponding information when a track is playing</x:String>
+    <x:String x:Key="TipsDiscordApiList">Drag to reorder; when uploading track covers, image hosting APIs are tried in the listed order until an image link is successfully obtained</x:String>
 </ResourceDictionary>

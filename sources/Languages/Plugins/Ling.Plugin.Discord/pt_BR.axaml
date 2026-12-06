@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">Formato de status</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Pré-visualização do Rich Presence:</x:String>
     <x:String x:Key="DiscordPlaceholders">Lista de marcadores</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Insira uma string de formatação. Os marcadores serão substituídos automaticamente pelas informações correspondentes ao reproduzir uma faixa</x:String>
     <x:String x:Key="DiscordStateWaiting">Aguardando</x:String>
     <x:String x:Key="DiscordStatePlaying">Reproduzindo</x:String>
     <x:String x:Key="DiscordStatePaused">Pausado</x:String>
     <x:String x:Key="DiscordStateStopped">Parado</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Ativar o serviço de hospedagem de imagens</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Quando ativado, as capas das músicas são enviadas para um host de imagens para obter links de imagem a fim de exibir as capas na presença enriquecida; como é necessário aguardar o retorno dos links de imagem, a presença enriquecida pode atualizar com atraso&#xA;Quando desativado, as capas das músicas não são mais exibidas na presença enriquecida</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API de hospedagem de imagens</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Adicionar API de hospedagem de imagens</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Editar API de hospedagem de imagens</x:String>
+    <x:String x:Key="DiscordApiFileField">Campo do arquivo</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Insira uma string de formatação. Os marcadores serão substituídos automaticamente pelas informações correspondentes ao reproduzir uma música</x:String>
+    <x:String x:Key="TipsDiscordApiList">Arraste para reordenar; ao enviar capas de músicas, as APIs de hospedagem de imagens são testadas na ordem da lista até que um link de imagem seja obtido com sucesso</x:String>
 </ResourceDictionary>

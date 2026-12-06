@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">Формат состояния</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Предпросмотр расширенного статуса:</x:String>
     <x:String x:Key="DiscordPlaceholders">Список заполнителей</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Введите строку форматирования. При воспроизведении трека заполнители автоматически заменяются соответствующей информацией</x:String>
     <x:String x:Key="DiscordStateWaiting">Ожидание</x:String>
     <x:String x:Key="DiscordStatePlaying">Воспроизведение</x:String>
     <x:String x:Key="DiscordStatePaused">Пауза</x:String>
     <x:String x:Key="DiscordStateStopped">Остановлено</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Включить хостинг изображений</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Если включено, обложки песен загружаются на хостинг изображений для получения ссылок на изображения, которые отображают обложки в расширенном статусе; поскольку нужно дождаться возврата ссылок на изображения, расширенный статус может обновляться с задержкой&#xA;Если выключено, обложки песен больше не будут отображаться в расширенном статусе</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API хостинга изображений</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Добавить API хостинга изображений</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Изменить API хостинга изображений</x:String>
+    <x:String x:Key="DiscordApiFileField">Поле файла</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Введите строку форматирования. При воспроизведении песни заполнители автоматически заменяются соответствующей информацией</x:String>
+    <x:String x:Key="TipsDiscordApiList">Перетаскивайте для изменения порядка вызова; при загрузке обложек песен API хостинга изображений пробуются в порядке списка, пока не будет успешно получена ссылка на изображение</x:String>
 </ResourceDictionary>

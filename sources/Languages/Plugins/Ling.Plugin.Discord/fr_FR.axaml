@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">Format de l'état</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Aperçu de la présence riche :</x:String>
     <x:String x:Key="DiscordPlaceholders">Liste des espaces réservés</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Saisissez une chaîne de formatage. Les espaces réservés seront automatiquement remplacés par les informations correspondantes lors de la lecture d'un titre</x:String>
     <x:String x:Key="DiscordStateWaiting">En attente</x:String>
     <x:String x:Key="DiscordStatePlaying">Lecture</x:String>
     <x:String x:Key="DiscordStatePaused">En pause</x:String>
     <x:String x:Key="DiscordStateStopped">Arrêté</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Activer le service d'hébergement d'images</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Lorsqu'elle est activée, les couvertures des chansons sont téléversées vers un hôte d'images afin d'obtenir des liens d'image pour afficher les couvertures dans la présence riche ; comme il faut attendre le retour des liens d'image, la présence riche peut se rafraîchir avec un délai&#xA;Lorsqu'elle est désactivée, les couvertures des chansons ne sont plus affichées dans la présence riche</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API d'hébergement d'images</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Ajouter une API d'hébergement d'images</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Modifier l'API d'hébergement d'images</x:String>
+    <x:String x:Key="DiscordApiFileField">Champ de fichier</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Saisissez une chaîne de formatage. Les espaces réservés seront automatiquement remplacés par les informations correspondantes lors de la lecture d'une chanson</x:String>
+    <x:String x:Key="TipsDiscordApiList">Glissez pour réorganiser ; lors du téléversement des couvertures des chansons, les API d'hébergement d'images sont essayées dans l'ordre de la liste, jusqu'à ce qu'un lien d'image soit obtenu avec succès</x:String>
 </ResourceDictionary>

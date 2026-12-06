@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">Format statusu</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Podgląd rozszerzonego statusu:</x:String>
     <x:String x:Key="DiscordPlaceholders">Lista symboli zastępczych</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Wprowadź ciąg formatujący. Podczas odtwarzania utworu symbole zastępcze zostaną automatycznie zastąpione odpowiednimi informacjami</x:String>
     <x:String x:Key="DiscordStateWaiting">Oczekiwanie</x:String>
     <x:String x:Key="DiscordStatePlaying">Odtwarzanie</x:String>
     <x:String x:Key="DiscordStatePaused">Wstrzymano</x:String>
     <x:String x:Key="DiscordStateStopped">Zatrzymano</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Włącz usługę hostingu obrazów</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Jeśli włączono, okładki utworów są przesyłane do hosta obrazów w celu uzyskania linków do obrazów do wyświetlania okładek w rozszerzonym statusie; ponieważ należy poczekać na zwrócenie linków do obrazów, rozszerzony status może odświeżać się z opóźnieniem&#xA;Jeśli wyłączono, okładki utworów nie będą już wyświetlane w rozszerzonym statusie</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">Interfejs API hostingu obrazów</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Dodaj interfejs API hostingu obrazów</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Edytuj interfejs API hostingu obrazów</x:String>
+    <x:String x:Key="DiscordApiFileField">Pole pliku</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Wprowadź ciąg formatujący. Podczas odtwarzania utworu symbole zastępcze zostaną automatycznie zastąpione odpowiednimi informacjami</x:String>
+    <x:String x:Key="TipsDiscordApiList">Przeciągnij, aby zmienić kolejność; podczas przesyłania okładek utworów interfejsy API hostingu obrazów są wypróbowywane w kolejności z listy, aż do pomyślnego uzyskania linku do obrazu</x:String>
 </ResourceDictionary>

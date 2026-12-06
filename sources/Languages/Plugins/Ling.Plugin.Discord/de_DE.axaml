@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">Statusformat</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Rich-Presence-Vorschau:</x:String>
     <x:String x:Key="DiscordPlaceholders">Platzhalterliste</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Geben Sie eine Formatzeichenfolge ein. Platzhalter werden bei der Titelwiedergabe automatisch durch die entsprechenden Informationen ersetzt</x:String>
     <x:String x:Key="DiscordStateWaiting">Warten</x:String>
     <x:String x:Key="DiscordStatePlaying">Wiedergabe</x:String>
     <x:String x:Key="DiscordStatePaused">Pausiert</x:String>
     <x:String x:Key="DiscordStateStopped">Gestoppt</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Bildhosting-Dienst aktivieren</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Wenn aktiviert, werden Track-Cover in einen Bild-Host hochgeladen, um Bildlinks zum Anzeigen der Cover im Rich Presence zu erhalten; da auf die Rückgabe der Bildlinks gewartet werden muss, kann sich das Rich Presence verzögert aktualisieren&#xA;Wenn deaktiviert, werden Track-Cover nicht mehr im Rich Presence angezeigt</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">Bildhosting-API</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Bildhosting-API hinzufügen</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Bildhosting-API bearbeiten</x:String>
+    <x:String x:Key="DiscordApiFileField">Dateifeld</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Geben Sie eine Formatzeichenfolge ein. Platzhalter werden bei der Titelwiedergabe automatisch durch die entsprechenden Informationen ersetzt</x:String>
+    <x:String x:Key="TipsDiscordApiList">Ziehen zum Neuanordnen; beim Hochladen von Track-Covern werden Bild-Hosting-APIs in der Reihenfolge der Liste ausprobiert, bis ein Bildlink erfolgreich abgerufen wurde</x:String>
 </ResourceDictionary>

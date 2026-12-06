@@ -20,16 +20,16 @@
     <x:String x:Key="Name">Nombre</x:String>
     <x:String x:Key="Artist">Artista</x:String>
     <x:String x:Key="Album">Álbum</x:String>
-    <x:String x:Key="Track">Pista</x:String>
+    <x:String x:Key="Track">Canción</x:String>
     <x:String x:Key="DiscNo">N.º disco</x:String>
-    <x:String x:Key="TrackNo">N.º pista</x:String>
+    <x:String x:Key="TrackNo">N.º canción</x:String>
     <x:String x:Key="Size">Tamaño</x:String>
     <x:String x:Key="Duration">Duración</x:String>
     <x:String x:Key="Year">Año</x:String>
     <x:String x:Key="Genre">Género</x:String>
     <x:String x:Key="AddTime">Añadido</x:String>
     <x:String x:Key="ModifyTime">Modificado</x:String>
-    <x:String x:Key="TrackNum">N.º pistas</x:String>
+    <x:String x:Key="TrackNum">N.º canciones</x:String>
     <x:String x:Key="AlbumNum">N.º álbumes</x:String>
     <x:String x:Key="Current">Actual</x:String>
     <x:String x:Key="Choices">Disponible</x:String>
@@ -68,7 +68,7 @@
     <x:String x:Key="Heavy">Pesado</x:String>
     <x:String x:Key="LineSpacing">Interlineado</x:String>
     <x:String x:Key="Edit">Editar</x:String>
-    <x:String x:Key="TrackId">ID de pista</x:String>
+    <x:String x:Key="TrackId">ID de canción</x:String>
     <x:String x:Key="Path">Ruta</x:String>
     <x:String x:Key="MimeType">Formato</x:String>
     <x:String x:Key="FileSize">Tamaño de archivo</x:String>
@@ -170,7 +170,7 @@
     <x:String x:Key="FolderPage">Carpetas</x:String>
     <x:String x:Key="PlaylistPage">Listas</x:String>
     <x:String x:Key="PlaylistDetailPage">Lista</x:String>
-    <x:String x:Key="TrackPage">Pistas</x:String>
+    <x:String x:Key="TrackPage">Canciones</x:String>
     <x:String x:Key="TrackFavoritePage">Favoritos</x:String>
     <x:String x:Key="TrackRecentPage">Reproducidos recientemente</x:String>
     <x:String x:Key="GenrePage">Géneros</x:String>
@@ -187,7 +187,7 @@
     <x:String x:Key="AdvancedSettingPage">Avanzado</x:String>
     <x:String x:Key="AboutSettingPage">Acerca de</x:String>
     <x:String x:Key="AboutSettingLicensePage">Licencias de código abierto</x:String>
-    <x:String x:Key="StatTrackPage">Ranking de pistas</x:String>
+    <x:String x:Key="StatTrackPage">Ranking de canciones</x:String>
     <x:String x:Key="StatAlbumPage">Ranking de álbumes</x:String>
     <x:String x:Key="StatArtistPage">Ranking de artistas</x:String>
     <x:String x:Key="ImageCornerSettingPage">Redondeo de imágenes</x:String>
@@ -195,8 +195,8 @@
     <x:String x:Key="CloudSettingPage">Sincronización y restauración</x:String>
 
     <!--  Track  -->
-    <x:String x:Key="TrackInfo">Info de pista</x:String>
-    <x:String x:Key="TrackNumDesc">{0} pista(s)</x:String>
+    <x:String x:Key="TrackInfo">Info de canción</x:String>
+    <x:String x:Key="TrackNumDesc">{0} canción(es)</x:String>
     <x:String x:Key="TrackRevealInExplorer">Mostrar en el Explorador</x:String>
     <x:String x:Key="TrackPlaySelection">Reproducir selección</x:String>
     <x:String x:Key="TrackAddToPlaylist">Añadir a la lista</x:String>
@@ -220,27 +220,27 @@
     <x:String x:Key="AlbumArtists">Artistas del álbum</x:String>
     <x:String x:Key="AlbumPerformers">Artistas colaboradores</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
-    <x:String x:Key="AlbumUseFirstTrackThumbnail">Usar portada de la primera pista como portada del álbum</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Reemplazar portadas de todas las pistas con la portada del álbum</x:String>
-    <x:String x:Key="AlbumSyncMetadata">Sincronizar metadatos del álbum con todas las pistas</x:String>
+    <x:String x:Key="AlbumUseFirstTrackThumbnail">Usar portada de la primera canción como portada del álbum</x:String>
+    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Reemplazar portadas de todas las canciones con la portada del álbum</x:String>
+    <x:String x:Key="AlbumSyncMetadata">Sincronizar metadatos del álbum con todas las canciones</x:String>
 
     <!--  Artist  -->
     <x:String x:Key="ArtistUnknown">Artista desconocido</x:String>
     <x:String x:Key="ArtistEditTitle">Editar artista</x:String>
     <x:String x:Key="ArtistIntro">Sobre el artista</x:String>
     <x:String x:Key="ArtistIntroEmpty">Sin descripción disponible.</x:String>
-    <x:String x:Key="ArtistPlayAlbums">Reproducir todas las pistas de los álbumes de este artista</x:String>
-    <x:String x:Key="ArtistAddAlbumsToQueue">Añadir todas las pistas de los álbumes de este artista a la cola</x:String>
-    <x:String x:Key="ArtistAddAlbumsToPlaylist">Añadir todas las pistas de los álbumes de este artista a la lista</x:String>
-    <x:String x:Key="ArtistPlayTracks">Reproducir todas las pistas de este artista</x:String>
-    <x:String x:Key="ArtistAddTracksToQueue">Añadir todas las pistas de este artista a la cola</x:String>
-    <x:String x:Key="ArtistAddTracksToPlaylist">Añadir todas las pistas de este artista a la lista</x:String>
-    <x:String x:Key="ArtistPlaySelectedAlbums">Reproducir pistas de álbumes de artistas seleccionados</x:String>
-    <x:String x:Key="ArtistAddSelectedAlbumsToQueue">Añadir pistas de álbumes de artistas seleccionados a la cola</x:String>
-    <x:String x:Key="ArtistAddSelectedAlbumsToPlaylist">Añadir pistas de álbumes de artistas seleccionados a la lista</x:String>
-    <x:String x:Key="ArtistPlaySelectedTracks">Reproducir todas las pistas de los artistas seleccionados</x:String>
-    <x:String x:Key="ArtistAddSelectedTracksToQueue">Añadir todas las pistas de artistas seleccionados a la cola</x:String>
-    <x:String x:Key="ArtistAddSelectedTracksToPlaylist">Añadir todas las pistas de artistas seleccionados a la lista</x:String>
+    <x:String x:Key="ArtistPlayAlbums">Reproducir todas las canciones de los álbumes de este artista</x:String>
+    <x:String x:Key="ArtistAddAlbumsToQueue">Añadir todas las canciones de los álbumes de este artista a la cola</x:String>
+    <x:String x:Key="ArtistAddAlbumsToPlaylist">Añadir todas las canciones de los álbumes de este artista a la lista</x:String>
+    <x:String x:Key="ArtistPlayTracks">Reproducir todas las canciones de este artista</x:String>
+    <x:String x:Key="ArtistAddTracksToQueue">Añadir todas las canciones de este artista a la cola</x:String>
+    <x:String x:Key="ArtistAddTracksToPlaylist">Añadir todas las canciones de este artista a la lista</x:String>
+    <x:String x:Key="ArtistPlaySelectedAlbums">Reproducir canciones de álbumes de artistas seleccionados</x:String>
+    <x:String x:Key="ArtistAddSelectedAlbumsToQueue">Añadir canciones de álbumes de artistas seleccionados a la cola</x:String>
+    <x:String x:Key="ArtistAddSelectedAlbumsToPlaylist">Añadir canciones de álbumes de artistas seleccionados a la lista</x:String>
+    <x:String x:Key="ArtistPlaySelectedTracks">Reproducir todas las canciones de los artistas seleccionados</x:String>
+    <x:String x:Key="ArtistAddSelectedTracksToQueue">Añadir todas las canciones de artistas seleccionados a la cola</x:String>
+    <x:String x:Key="ArtistAddSelectedTracksToPlaylist">Añadir todas las canciones de artistas seleccionados a la lista</x:String>
 
     <!--  Genre  -->
     <x:String x:Key="GenreUnknown">Género desconocido</x:String>
@@ -253,23 +253,23 @@
     <x:String x:Key="PlaylistExport">Exportar lista</x:String>
     <x:String x:Key="PlaylistsExportPath">Ruta de exportación: {0}</x:String>
     <x:String x:Key="PlaylistExportSummary">Resumen de exportación</x:String>
-    <x:String x:Key="PlaylistExportFile">Exportar lista de pistas</x:String>
-    <x:String x:Key="PlaylistExportTrackFiles">Exportar archivos de pistas</x:String>
-    <x:String x:Key="PlaylistExportTrackFilesStageGathering">Recopilando pistas de la lista</x:String>
-    <x:String x:Key="PlaylistExportTrackFilesStageCopying">Copiando archivos de pistas</x:String>
-    <x:String x:Key="PlaylistExportTrackFilesStageDone">Exportación de archivos de pistas completada</x:String>
+    <x:String x:Key="PlaylistExportFile">Exportar lista de canciones</x:String>
+    <x:String x:Key="PlaylistExportTrackFiles">Exportar archivos de canciones</x:String>
+    <x:String x:Key="PlaylistExportTrackFilesStageGathering">Recopilando canciones de la lista</x:String>
+    <x:String x:Key="PlaylistExportTrackFilesStageCopying">Copiando archivos de canciones</x:String>
+    <x:String x:Key="PlaylistExportTrackFilesStageDone">Exportación de archivos de canciones completada</x:String>
     <x:String x:Key="PlaylistAutoGenThumbnail">Generar portada automáticamente</x:String>
-    <x:String x:Key="PlaylistAutoGenThumbnailDesc">Al activarlo, la portada de la lista se genera a partir de las portadas de las cuatro primeras pistas y se actualiza automáticamente cuando estas cambian</x:String>
+    <x:String x:Key="PlaylistAutoGenThumbnailDesc">Al activarlo, la portada de la lista se genera a partir de las portadas de las cuatro primeras canciones y se actualiza automáticamente cuando estas cambian</x:String>
 
     <!--  Folder  -->
     <x:String x:Key="FolderNumDesc">{0}</x:String>
-    <x:String x:Key="FolderInCurrentTracks">Pistas en la carpeta actual</x:String>
+    <x:String x:Key="FolderInCurrentTracks">Canciones en la carpeta actual</x:String>
     <x:String x:Key="FolderAddToExcludeList">Añadir a lista de exclusión</x:String>
 
     <!--  Statistics  -->
     <x:String x:Key="StatPlayTime">Tiempo de reproducción</x:String>
-    <x:String x:Key="StatPlayTrackNum">Pistas reproducidas</x:String>
-    <x:String x:Key="StatSkipTrackNum">Pistas saltadas</x:String>
+    <x:String x:Key="StatPlayTrackNum">Canciones reproducidas</x:String>
+    <x:String x:Key="StatSkipTrackNum">Canciones saltadas</x:String>
     <x:String x:Key="StatTimePeriod">Estadísticas por período</x:String>
     <x:String x:Key="StatLibrary">Estadísticas de biblioteca</x:String>
     <x:String x:Key="StatNoData">Sin datos</x:String>
@@ -302,7 +302,7 @@
     <x:String x:Key="CloudSettingDesc">Sincronización automática, número máximo de archivos, restauración automática</x:String>
     <x:String x:Key="AdvancedSettingDesc">Recolección de basura</x:String>
     <x:String x:Key="AboutSettingDesc">Versión, reportar errores, caché de logs</x:String>
-    <x:String x:Key="LibraryExcludeBelowDurationTracks">Excluir pistas por debajo de la duración establecida</x:String>
+    <x:String x:Key="LibraryExcludeBelowDurationTracks">Excluir canciones por debajo de la duración establecida</x:String>
     <x:String x:Key="LibraryScanNow">Escanear ahora</x:String>
     <x:String x:Key="LibraryFullScan">Escaneo completo</x:String>
     <x:String x:Key="LibraryFullScanDesc">Al activarlo, el escaneo omite la comprobación de cambios en los archivos y vuelve a leer forzosamente todos los archivos de música&#xA;Adecuado cuando los metadatos han cambiado pero no se detectaron cambios en los archivos</x:String>
@@ -310,13 +310,13 @@
     <x:String x:Key="LibraryExcludedFolders">Carpetas excluidas</x:String>
     <x:String x:Key="LibraryScanOptions">Opciones de escaneo</x:String>
     <x:String x:Key="LibrarySeparators">Separadores</x:String>
-    <x:String x:Key="LibrarySeparatorsDesc">Usado para analizar varios artistas y géneros en la información de las pistas</x:String>
+    <x:String x:Key="LibrarySeparatorsDesc">Usado para analizar varios artistas y géneros en la información de las canciones</x:String>
     <x:String x:Key="LibraryUseArtistsAsAlbumArtists">Usar el artista cuando falte el artista del álbum</x:String>
-    <x:String x:Key="LibraryUseArtistsAsAlbumArtistsDesc">Al activarlo, si una pista no tiene artista del álbum, se usa automáticamente su artista como artista del álbum</x:String>
+    <x:String x:Key="LibraryUseArtistsAsAlbumArtistsDesc">Al activarlo, si una canción no tiene artista del álbum, se usa automáticamente su artista como artista del álbum</x:String>
     <x:String x:Key="LibraryPickArtistAsAlbumArtistNum">Número de artistas del álbum a seleccionar</x:String>
-    <x:String x:Key="LibraryPickArtistAsAlbumArtistNumDesc">Cuando falta el artista del álbum, los artistas se ordenan por su frecuencia de aparición en las pistas del álbum, de mayor a menor, y se selecciona el número indicado como artistas del álbum&#xA;Si se establece en 0, se seleccionan todos los artistas</x:String>
-    <x:String x:Key="LibraryAlbumTracksRequireSameYear">Generar varios álbumes cuando las pistas tengan años distintos</x:String>
-    <x:String x:Key="LibraryAlbumTracksRequireSameYearDesc">Al activarlo, si las pistas de un álbum tienen años distintos, se dividen en varios álbumes con el mismo nombre según el año</x:String>
+    <x:String x:Key="LibraryPickArtistAsAlbumArtistNumDesc">Cuando falta el artista del álbum, los artistas se ordenan por su frecuencia de aparición en las canciones del álbum, de mayor a menor, y se selecciona el número indicado como artistas del álbum&#xA;Si se establece en 0, se seleccionan todos los artistas</x:String>
+    <x:String x:Key="LibraryAlbumTracksRequireSameYear">Generar varios álbumes cuando las canciones tengan años distintos</x:String>
+    <x:String x:Key="LibraryAlbumTracksRequireSameYearDesc">Al activarlo, si las canciones de un álbum tienen años distintos, se dividen en varios álbumes con el mismo nombre según el año</x:String>
     <x:String x:Key="LibraryScanThreads">Hilos de escaneo</x:String>
     <x:String x:Key="LibraryScanThreadsDesc">Número de hilos usados al escanear archivos de música&#xA;Valores más altos escanean más rápido pero consumen más CPU</x:String>
     <x:String x:Key="Theme">Tema</x:String>
@@ -348,13 +348,13 @@
     <x:String x:Key="TitleBarButtonsDesc">Tema, Pantalla completa, Mini ventana</x:String>
     <x:String x:Key="TrayMenu">Minimizar a la bandeja al cerrar</x:String>
     <x:String x:Key="TrayMenuDesc">Si se desactiva, la aplicación se cerrará completamente</x:String>
-    <x:String x:Key="TaskbarTitle">Mostrar pista actual en la barra de tareas</x:String>
+    <x:String x:Key="TaskbarTitle">Mostrar canción actual en la barra de tareas</x:String>
     <x:String x:Key="TaskbarTitleDesc">Formato predeterminado: Título - Artista(s)</x:String>
     <x:String x:Key="ImageCornerStrength">Redondeo de imágenes</x:String>
     <x:String x:Key="ImageCornerStrengthDesc">Personaliza el redondeo de portadas</x:String>
     <x:String x:Key="ImageCornerStrengthTips">Valores más bajos = más nítido, más altos = más redondo</x:String>
     <x:String x:Key="ImageCornerStrengthSmall">Redondeo imágenes pequeñas</x:String>
-    <x:String x:Key="ImageCornerStrengthSmallDesc">Pistas, álbumes (vista lista), control de reproducción</x:String>
+    <x:String x:Key="ImageCornerStrengthSmallDesc">Canciones, álbumes (vista lista), control de reproducción</x:String>
     <x:String x:Key="ImageCornerStrengthMedium">Redondeo imágenes medianas</x:String>
     <x:String x:Key="ImageCornerStrengthMediumDesc">Álbumes (vista cuadrícula), edición de álbum/artista</x:String>
     <x:String x:Key="ImageCornerStrengthLarge">Redondeo imágenes grandes</x:String>
@@ -370,7 +370,7 @@
     <x:String x:Key="MainNavOpenPaneLength">Ancho del menú de navegación</x:String>
     <x:String x:Key="MainNavOpenPaneLengthDesc">Ancho del panel de navegación cuando está abierto</x:String>
     <x:String x:Key="PlayingPage">Página de reproducción</x:String>
-    <x:String x:Key="TrackCover">Portada de pista</x:String>
+    <x:String x:Key="TrackCover">Portada de canción</x:String>
     <x:String x:Key="GradientFlow">Degradado dinámico</x:String>
     <x:String x:Key="MainWallpaper">Fondo de pantalla principal</x:String>
     <x:String x:Key="WallpaperOpacity">Opacidad del fondo</x:String>
@@ -394,8 +394,8 @@
     <x:String x:Key="EffectFadingOutTime">Tiempo de fundido de salida</x:String>
     <x:String x:Key="EffectFadingPlayPause">Reproducir / Pausar</x:String>
     <x:String x:Key="EffectFadingSeek">Desplazamiento</x:String>
-    <x:String x:Key="EffectFadingManualTrackChange">Cambio manual de pista</x:String>
-    <x:String x:Key="EffectFadingNaturalSwitch">Transición natural</x:String>
+    <x:String x:Key="EffectFadingManualTrackChange">Cambio manual de canción</x:String>
+    <x:String x:Key="EffectFadingCrossfade">Fundido cruzado</x:String>
     <x:String x:Key="EffectReplayGain">Replay Gain</x:String>
     <x:String x:Key="EffectReplayGainDesc">Al activarlo, ajusta automáticamente el volumen de reproducción según las etiquetas Replay Gain incrustadas en los archivos de audio&#xA;Se requieren etiquetas Replay Gain en los archivos de audio</x:String>
     <x:String x:Key="EffectReplayGainMode">Modo de ganancia</x:String>
@@ -428,17 +428,19 @@
     <x:String x:Key="AndroidMediaButtonEventDesc">Controlar reproducción mediante botones multimedia (ej.: auriculares)</x:String>
     <x:String x:Key="AndroidAudioFocus">Enfoque de audio exclusivo</x:String>
     <x:String x:Key="AndroidAudioFocusDesc">No reproducir junto con otras apps. Puede no funcionar por restricciones del sistema</x:String>
-    <x:String x:Key="TrackClickAction">Acción al hacer clic en pista</x:String>
-    <x:String x:Key="TrackClickActionDesc">Acción adicional al hacer clic en pistas de la lista</x:String>
-    <x:String x:Key="TrackClickActionAddToNext">Añadir a continuación</x:String>
-    <x:String x:Key="TrackClickActionReplaceQueue">Reemplazar cola</x:String>
-    <x:String x:Key="ShufflePlayExtension">Reproducción aleatoria avanzada</x:String>
-    <x:String x:Key="ShuffleByAlbum">Aleatorio por álbum</x:String>
-    <x:String x:Key="ShuffleByAlbumDesc">Agrupar por álbum y mezclar los grupos. Ordenado por disco y pista dentro del grupo</x:String>
-    <x:String x:Key="ShuffleByArtist">Aleatorio por artista</x:String>
-    <x:String x:Key="ShuffleByArtistDesc">Agrupar por artista y mezclar los grupos. Ordenado por álbum, disco y pista</x:String>
-    <x:String x:Key="ShuffleByFolder">Aleatorio por carpeta</x:String>
-    <x:String x:Key="ShuffleByFolderDesc">Agrupar por carpeta y mezclar los grupos</x:String>
+    <x:String x:Key="PlaybackTrackClickAction">Acción al hacer clic en canción</x:String>
+    <x:String x:Key="PlaybackTrackClickActionDesc">Acción adicional al hacer clic en canciones de la lista</x:String>
+    <x:String x:Key="PlaybackTrackClickActionAddToNext">Añadir a continuación</x:String>
+    <x:String x:Key="PlaybackTrackClickActionReplaceQueue">Reemplazar cola</x:String>
+    <x:String x:Key="PlaybackShuffleExtension">Reproducción aleatoria avanzada</x:String>
+    <x:String x:Key="PlaybackShuffleByAlbum">Aleatorio por álbum</x:String>
+    <x:String x:Key="PlaybackShuffleByAlbumDesc">Agrupar por álbum y mezclar los grupos. Ordenado por disco y canción dentro del grupo</x:String>
+    <x:String x:Key="PlaybackShuffleByArtist">Aleatorio por artista</x:String>
+    <x:String x:Key="PlaybackShuffleByArtistDesc">Agrupar por artista y mezclar los grupos. Ordenado por álbum, disco y canción</x:String>
+    <x:String x:Key="PlaybackShuffleByFolder">Aleatorio por carpeta</x:String>
+    <x:String x:Key="PlaybackShuffleByFolderDesc">Agrupar por carpeta y mezclar los grupos</x:String>
+    <x:String x:Key="PlaybackPreTrackThreshold">Umbral para volver al inicio de la canción al hacer clic en Anterior</x:String>
+    <x:String x:Key="PlaybackPreTrackThresholdDesc">Cuando la reproducción supera la duración establecida, al hacer clic en «Anterior» se vuelve a la posición inicial de la canción (es decir, 00:00)&#xA;De lo contrario, o cuando la duración establecida es 0, se cambia a la canción anterior</x:String>
     <x:String x:Key="CloudSync">Sincronizar</x:String>
     <x:String x:Key="CloudSyncNow">Sincronizar ahora</x:String>
     <x:String x:Key="CloudSyncAutoInterval">Intervalo de sincronización automática</x:String>
@@ -454,7 +456,7 @@
     <x:String x:Key="CloudFiles">Lista de archivos</x:String>
     <x:String x:Key="CloudFilesDesc">Consulte los archivos de nube, o descargue archivos de la nube y restáurelos localmente</x:String>
     <x:String x:Key="CloudFileNum">{0} archivo(s)</x:String>
-    <x:String x:Key="CloudFileDesc">Álbumes: {0} / Artistas: {1} / Listas: {2} / Favoritos: {3} / Cola de reproducción: {4} / Reproducciones recientes: {5} / Tiempo total de reproducción: {6} / Pistas reproducidas: {7} / Ajustes: {8} / Configuración de ecualizador: {9} / Configuración de reverberación: {10}</x:String>
+    <x:String x:Key="CloudFileDesc">Álbumes: {0} / Artistas: {1} / Listas: {2} / Favoritos: {3} / Cola de reproducción: {4} / Reproducciones recientes: {5} / Tiempo total de reproducción: {6} / Canciones reproducidas: {7} / Ajustes: {8} / Configuración de ecualizador: {9} / Configuración de reverberación: {10}</x:String>
     <x:String x:Key="CloudFileNameCheckAvailable">Verificar disponibilidad</x:String>
     <x:String x:Key="AdvancedTriggerGCAfterSwitchPage">Ejecutar GC al cambiar de página&#xA;Al establecerlo en 0, no se limita el número de archivos que se conservan en la nube</x:String>
     <x:String x:Key="AdvancedTriggerGCAfterSwitchPageDesc">Al activarlo, ejecuta la recolección de basura al cambiar de página para liberar memoria&#xA;Dado que el GC pausa los hilos, desactive esta opción si experimenta tartamudeo en la reproducción</x:String>
@@ -499,8 +501,8 @@
     <x:String x:Key="MiniWindowOverlayOpacityDesc">Para mejorar la legibilidad del texto</x:String>
     <x:String x:Key="MiniWindowShowInTaskbar">Mostrar en barra de tareas</x:String>
     <x:String x:Key="SleepTimer">Temporizador de apagado</x:String>
-    <x:String x:Key="SleepTimerExtendToTrackEnd">Ampliar el temporizador hasta que termine la pista actual</x:String>
-    <x:String x:Key="SleepTimerExtendToTrackEndDesc">Al activarse la ampliación, aparecerá el signo «+» antes de la cuenta atrás, por ejemplo: +01:50&#xA;Si el temporizador ya está ampliado, cambiar de pista lo ampliará automáticamente hasta que termine esa pista</x:String>
+    <x:String x:Key="SleepTimerExtendToTrackEnd">Ampliar el temporizador hasta que termine la canción actual</x:String>
+    <x:String x:Key="SleepTimerExtendToTrackEndDesc">Al activarse la ampliación, aparecerá el signo «+» antes de la cuenta atrás, por ejemplo: +01:50&#xA;Si el temporizador ya está ampliado, cambiar de canción lo ampliará automáticamente hasta que termine esa canción</x:String>
     <x:String x:Key="SleepTimerStart">Iniciar temporizador</x:String>
     <x:String x:Key="SleepTimerStop">Detener temporizador</x:String>
 
@@ -511,23 +513,23 @@
     <x:String x:Key="OpenFileDialogTitle">Elegir un archivo</x:String>
     <x:String x:Key="OpenSaveFileDialogTitle">Elegir ubicación para guardar</x:String>
     <x:String x:Key="FolderExcludeConfirmTitle">Añadir a lista de exclusión</x:String>
-    <x:String x:Key="FolderExcludeConfirmContent">¿Añadir esta carpeta a la lista de exclusión? Las pistas se eliminarán de la biblioteca. Los archivos no se borrarán.&#xA;{0}</x:String>
+    <x:String x:Key="FolderExcludeConfirmContent">¿Añadir esta carpeta a la lista de exclusión? Las canciones se eliminarán de la biblioteca. Los archivos no se borrarán.&#xA;{0}</x:String>
     <x:String x:Key="PlaylistDeleteTitle">Eliminar lista</x:String>
     <x:String x:Key="PlaylistDeleteContent">¿Eliminar permanentemente esta lista? Esta acción no se puede deshacer.&#xA;{0}</x:String>
-    <x:String x:Key="PlaylistTrackRemoveTitle">Quitar pista</x:String>
-    <x:String x:Key="PlaylistTrackRemoveContent">¿Quitar la pista {1} de la lista {0}?</x:String>
-    <x:String x:Key="PlaylistTracksRemoveTitle">Quitar varias pistas</x:String>
-    <x:String x:Key="PlaylistTracksRemoveContent">¿Quitar las pistas seleccionadas de la lista {0}?</x:String>
-    <x:String x:Key="TrackRemoveTitle">Quitar pista</x:String>
-    <x:String x:Key="TrackRemoveContent">¿Quitar la pista {0} de la biblioteca? El archivo no se eliminará.</x:String>
-    <x:String x:Key="TracksRemoveTitle">Quitar varias pistas</x:String>
-    <x:String x:Key="TracksRemoveContent">¿Quitar las pistas seleccionadas de la biblioteca? Los archivos no se eliminarán.</x:String>
+    <x:String x:Key="PlaylistTrackRemoveTitle">Quitar canción</x:String>
+    <x:String x:Key="PlaylistTrackRemoveContent">¿Quitar la canción {1} de la lista {0}?</x:String>
+    <x:String x:Key="PlaylistTracksRemoveTitle">Quitar varias canciones</x:String>
+    <x:String x:Key="PlaylistTracksRemoveContent">¿Quitar las canciones seleccionadas de la lista {0}?</x:String>
+    <x:String x:Key="TrackRemoveTitle">Quitar canción</x:String>
+    <x:String x:Key="TrackRemoveContent">¿Quitar la canción {0} de la biblioteca? El archivo no se eliminará.</x:String>
+    <x:String x:Key="TracksRemoveTitle">Quitar varias canciones</x:String>
+    <x:String x:Key="TracksRemoveContent">¿Quitar las canciones seleccionadas de la biblioteca? Los archivos no se eliminarán.</x:String>
     <x:String x:Key="AlbumRemoveTitle">Eliminar álbum</x:String>
     <x:String x:Key="AlbumRemoveContent">¿Eliminar permanentemente el álbum {0}? Todas las ediciones se perderán.</x:String>
     <x:String x:Key="ArtistRemoveTitle">Eliminar artista</x:String>
     <x:String x:Key="ArtistRemoveContent">¿Eliminar permanentemente el artista {0}? Todas las ediciones se perderán.</x:String>
-    <x:String x:Key="TrackScanTitle">Escanear pistas</x:String>
-    <x:String x:Key="TrackEditTitle">Editar metadatos de pista</x:String>
+    <x:String x:Key="TrackScanTitle">Escanear canciones</x:String>
+    <x:String x:Key="TrackEditTitle">Editar metadatos de canción</x:String>
     <x:String x:Key="AlbumEditTitle">Editar metadatos del álbum</x:String>
     <x:String x:Key="NoticeTitle">📢 Cambios importantes</x:String>
     <x:String x:Key="TaskDialogTitle">Tareas</x:String>
@@ -543,8 +545,8 @@
     <x:String x:Key="Exit">Salir</x:String>
     <x:String x:Key="Play">Reproducir</x:String>
     <x:String x:Key="Pause">Pausa</x:String>
-    <x:String x:Key="PreTrack">Pista anterior</x:String>
-    <x:String x:Key="NextTrack">Pista siguiente</x:String>
+    <x:String x:Key="PreTrack">Canción anterior</x:String>
+    <x:String x:Key="NextTrack">Canción siguiente</x:String>
 
     <!--  Lyric  -->
     <x:String x:Key="DesktopLyric">Letras en el escritorio</x:String>
@@ -564,7 +566,7 @@
     <x:String x:Key="LyricApiRequestList">Lista de solicitudes</x:String>
     <x:String x:Key="LyricApiTest">Prueba de API</x:String>
     <x:String x:Key="LyricApiTestInputParams">Parámetros de entrada</x:String>
-    <x:String x:Key="LyricApiTestUsePlayingTrackParams">Usar pista en reproducción</x:String>
+    <x:String x:Key="LyricApiTestUsePlayingTrackParams">Usar canción en reproducción</x:String>
     <x:String x:Key="LyricApiTestRun">Ejecutar prueba</x:String>
     <x:String x:Key="LyricApiTestResult">Resultado de la prueba</x:String>
     <x:String x:Key="LyricApiTestSucc">Prueba exitosa</x:String>
@@ -585,7 +587,7 @@
     <x:String x:Key="LyricApiDecryptorQrc">Qrc (QQ)</x:String>
     <x:String x:Key="LyricApiTimeout">Tiempo de espera</x:String>
     <x:String x:Key="LyricApiFinalPath">Ruta de salida</x:String>
-    <x:String x:Key="LyricApiFinalPathDesc">Especifica la ubicación del texto de la letra en la respuesta de la última solicitud, p. ej. lrc.lyric, data.content, songs[0].lyric&#xA;Si está vacío, toda la respuesta se trata como letra</x:String>
+    <x:String x:Key="LyricApiFinalPathDesc">Especifica la ubicación del texto de la letra en la respuesta de la última solicitud, p. ej. lrc.lyric, data.content, tracks[0].lyric&#xA;Si está vacío, toda la respuesta se trata como letra</x:String>
     <x:String x:Key="LyricPre">Anterior</x:String>
     <x:String x:Key="LyricNext">Siguiente</x:String>
     <x:String x:Key="LyricBackward">Retroceder 10 s</x:String>
@@ -595,7 +597,7 @@
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
     <x:String x:Key="PlayingTrackSampleRate">{0} kHz</x:String>
     <x:String x:Key="PlayingTrackBitsPerSample">{0} bit</x:String>
-    <x:String x:Key="PlayingNextTrackTitle">Siguiente pista: {0}</x:String>
+    <x:String x:Key="PlayingNextTrackTitle">Siguiente canción: {0}</x:String>
     <x:String x:Key="PlayingKeepScreenOn">Pantalla siempre encendida</x:String>
     <x:String x:Key="PlayingImmersiveMode">Modo inmersivo</x:String>
     <x:String x:Key="PlayingStatisticTime">Última reproducción</x:String>
@@ -606,11 +608,8 @@
     <x:String x:Key="PlayingStatisticTimeDay">hace {0} d</x:String>
     <x:String x:Key="PlayingRepeatMode">Modo de reproducción: {0}</x:String>
     <x:String x:Key="PlayingRepeatAll">Repetir todo</x:String>
-    <x:String x:Key="PlayingRepeatOne">Repetir pista</x:String>
+    <x:String x:Key="PlayingRepeatOne">Repetir canción</x:String>
     <x:String x:Key="PlayingRepeatShuffle">Aleatorio</x:String>
-    <x:String x:Key="PlayingRepeatShuffleByAlbum">Aleatorio por álbum</x:String>
-    <x:String x:Key="PlayingRepeatShuffleByArtist">Aleatorio por artista</x:String>
-    <x:String x:Key="PlayingRepeatShuffleByFolder">Aleatorio por carpeta</x:String>
     <x:String x:Key="PlayingRepeatOff">Secuencial</x:String>
     <x:String x:Key="PlayingVolume">Volumen: {0}</x:String>
     <x:String x:Key="PlayingFavoriteEnabled">En favoritos</x:String>
@@ -633,20 +632,20 @@
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">Error al guardar la portada, el archivo de imagen seleccionado puede no ser compatible</x:String>
-    <x:String x:Key="ToastTrackFileNotFound">Archivo de pista no encontrado: {0}</x:String>
+    <x:String x:Key="ToastTrackFileNotFound">Archivo de canción no encontrado: {0}</x:String>
     <x:String x:Key="ToastTrackLoadFailed">Error al cargar: {0}, el formato puede no ser compatible</x:String>
-    <x:String x:Key="ToastTrackPlaying">La pista ya está en reproducción</x:String>
+    <x:String x:Key="ToastTrackPlaying">La canción ya está en reproducción</x:String>
     <x:String x:Key="ToastAlbumSaveSucc">Información del álbum guardada</x:String>
     <x:String x:Key="ToastArtistSaveSucc">Información del artista guardada</x:String>
     <x:String x:Key="ToastPlaylistEditSucc">Lista modificada</x:String>
     <x:String x:Key="ToastPlaylistNewSucc">Nueva lista {0} creada</x:String>
     <x:String x:Key="ToastPlaylistDelete">Lista eliminada</x:String>
-    <x:String x:Key="ToastPlaylistImportSucc">Lista {1} importada desde {0}, {2} pista(s) añadida(s)</x:String>
+    <x:String x:Key="ToastPlaylistImportSucc">Lista {1} importada desde {0}, {2} canción(es) añadida(s)</x:String>
     <x:String x:Key="ToastPlaylistImportFail">Error al importar {1} desde {0}</x:String>
     <x:String x:Key="ToastPlaylistExportSucc">Lista {0} exportada a {1}</x:String>
     <x:String x:Key="ToastPlaylistExportFail">Error al exportar {0} a {1}</x:String>
-    <x:String x:Key="ToastPlaylistExportTrackFilesSucc">Se ha añadido la tarea de exportación de archivos de pistas. Haga clic en el botón de tareas en la esquina superior derecha para ver el progreso</x:String>
-    <x:String x:Key="ToastPlaylistExportTrackFilesFail">Error al exportar los archivos de pistas de la lista. Compruebe el archivo de registro</x:String>
+    <x:String x:Key="ToastPlaylistExportTrackFilesSucc">Se ha añadido la tarea de exportación de archivos de canciones. Haga clic en el botón de tareas en la esquina superior derecha para ver el progreso</x:String>
+    <x:String x:Key="ToastPlaylistExportTrackFilesFail">Error al exportar los archivos de canciones de la lista. Compruebe el archivo de registro</x:String>
     <x:String x:Key="ToastPlaylistInvalid">Lista inválida</x:String>
     <x:String x:Key="ToastPlaylistEmpty">Lista vacía</x:String>
     <x:String x:Key="ToastPlaylistNameExists">Ya existe una lista con este nombre</x:String>
@@ -654,14 +653,14 @@
     <x:String x:Key="ToastFolderExists">La carpeta {0} ya existe en {1}</x:String>
     <x:String x:Key="ToastFolderAddFail">Error al añadir la carpeta {0}</x:String>
     <x:String x:Key="ToastTrackAddToQueueNext">{0} añadido a continuación</x:String>
-    <x:String x:Key="ToastTracksAddToQueue">{0} pista(s) añadida(s) a la cola</x:String>
+    <x:String x:Key="ToastTracksAddToQueue">{0} canción(es) añadida(s) a la cola</x:String>
     <x:String x:Key="ToastTrackAddToQueueFail">Error al añadir a la cola</x:String>
-    <x:String x:Key="ToastTracksReplaceToQueue">Cola reemplazada, {0} pista(s)</x:String>
+    <x:String x:Key="ToastTracksReplaceToQueue">Cola reemplazada, {0} canción(es)</x:String>
     <x:String x:Key="ToastTrackAddToPlaylist">{0} añadido a {1}</x:String>
-    <x:String x:Key="ToastTracksAddToPlaylist">{0} pista(s) añadida(s) a {1}</x:String>
-    <x:String x:Key="ToastTracksAddToPlaylists">{0} pista(s) añadida(s) a {1} lista(s)</x:String>
+    <x:String x:Key="ToastTracksAddToPlaylist">{0} canción(es) añadida(s) a {1}</x:String>
+    <x:String x:Key="ToastTracksAddToPlaylists">{0} canción(es) añadida(s) a {1} lista(s)</x:String>
     <x:String x:Key="ToastTrackAddToPlaylistFail">Error al añadir a la lista</x:String>
-    <x:String x:Key="ToastTrackRemove">{0} pista(s) eliminada(s)</x:String>
+    <x:String x:Key="ToastTrackRemove">{0} canción(es) eliminada(s)</x:String>
     <x:String x:Key="ToastPluginEnableFail">Error al activar el plugin {0}, vea el log</x:String>
     <x:String x:Key="ToastPluginEnableSucc">Plugin {0} activado</x:String>
     <x:String x:Key="ToastPluginDisable">Plugin {0} desactivado</x:String>
@@ -672,9 +671,9 @@
     <x:String x:Key="ToastArtistExists">El artista {0} ya existe</x:String>
     <x:String x:Key="ToastAlbumArtistExists">El artista del álbum {0} ya existe</x:String>
     <x:String x:Key="ToastGenreExists">El género {0} ya existe</x:String>
-    <x:String x:Key="ToastTrackMetadataUpdateFail">Error al actualizar metadatos de pista, vea el log</x:String>
-    <x:String x:Key="ToastTrackMetadataUpdateSucc">Metadatos de pista actualizados</x:String>
-    <x:String x:Key="ToastAlbumTrackMetadataUpdateFail">Error al actualizar metadatos de pistas del álbum, vea el log</x:String>
+    <x:String x:Key="ToastTrackMetadataUpdateFail">Error al actualizar metadatos de canción, vea el log</x:String>
+    <x:String x:Key="ToastTrackMetadataUpdateSucc">Metadatos de canción actualizados</x:String>
+    <x:String x:Key="ToastAlbumTrackMetadataUpdateFail">Error al actualizar metadatos de canciones del álbum, vea el log</x:String>
     <x:String x:Key="ToastAlbumMetadataUpdateFail">Error al actualizar metadatos del álbum, vea el log</x:String>
     <x:String x:Key="ToastAlbumMetadataUpdateSucc">Metadatos del álbum actualizados</x:String>
     <x:String x:Key="ToastEffectRenameExists">El nombre ya existe</x:String>
@@ -700,19 +699,19 @@
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">Inicializando...</x:String>
     <x:String x:Key="TipsEnablePlugins">Activando plugins</x:String>
-    <x:String x:Key="TipsScanStage">Escaneando pistas {0}</x:String>
-    <x:String x:Key="TipsParseStage">Analizando pistas {0}/{1}</x:String>
+    <x:String x:Key="TipsScanStage">Escaneando canciones {0}</x:String>
+    <x:String x:Key="TipsParseStage">Analizando canciones {0}/{1}</x:String>
     <x:String x:Key="TipsAlbumStage">Analizando {0} grupo(s) de álbumes: Álbum {1} / Artista {2}</x:String>
-    <x:String x:Key="TipsDoneStage">Se actualizaron {0} pista(s), {1} álbum(es) y {2} artista(s)</x:String>
+    <x:String x:Key="TipsDoneStage">Se actualizaron {0} canción(es), {1} álbum(es) y {2} artista(s)</x:String>
     <x:String x:Key="TipsFailStage">Error de escaneo, vea el log</x:String>
-    <x:String x:Key="TipsTrackEmpty0">Sin pistas. Arrastre archivos o carpetas aquí para escanear</x:String>
+    <x:String x:Key="TipsTrackEmpty0">Sin canciones. Arrastre archivos o carpetas aquí para escanear</x:String>
     <x:String x:Key="TipsTrackEmpty1">O vaya a</x:String>
     <x:String x:Key="TipsTrackEmpty2">para añadir carpetas</x:String>
-    <x:String x:Key="TipsAndroidTrackEmpty1">Sin pistas. Vaya a</x:String>
+    <x:String x:Key="TipsAndroidTrackEmpty1">Sin canciones. Vaya a</x:String>
     <x:String x:Key="TipsAndroidTrackEmpty2">para añadir carpetas</x:String>
-    <x:String x:Key="TipsPlaylistTrackEmpty">Sin pistas. Arrastre archivos o carpetas aquí para añadir pistas</x:String>
+    <x:String x:Key="TipsPlaylistTrackEmpty">Sin canciones. Arrastre archivos o carpetas aquí para añadir canciones</x:String>
     <x:String x:Key="TipsDragFolderOrFiles">Suelte para escanear</x:String>
-    <x:String x:Key="TipsAddTracksResult">{0} pista(s) añadida(s)</x:String>
+    <x:String x:Key="TipsAddTracksResult">{0} canción(es) añadida(s)</x:String>
     <x:String x:Key="TipsAlbumIntroInput">Escriba la descripción del álbum</x:String>
     <x:String x:Key="TipsArtistInput">Escriba el nombre del artista</x:String>
     <x:String x:Key="TipsAlbumArtistInput">Escriba el artista del álbum</x:String>
@@ -720,13 +719,13 @@
     <x:String x:Key="TipsArtistIntroInput">Escriba la descripción del artista</x:String>
     <x:String x:Key="TipsPlaylistNameInput">Escriba el nombre de la lista</x:String>
     <x:String x:Key="TipsGenreInput">Escriba el género</x:String>
-    <x:String x:Key="TipsSearch">Buscar pistas, álbumes, artistas, listas</x:String>
+    <x:String x:Key="TipsSearch">Buscar canciones, álbumes, artistas, listas</x:String>
     <x:String x:Key="TipsNavMenuItem">Arrastre para reordenar los elementos del menú</x:String>
     <x:String x:Key="TipsSeparatorInput">Escriba el separador</x:String>
     <x:String x:Key="TipsSeparator">Los separadores analizan varios artistas/géneros.&#xA;Seleccione uno para personalizar la visualización.</x:String>
     <x:String x:Key="TipsWallpaper">Un fondo personalizado puede reducir la legibilidad.&#xA;Ajuste la opacidad o cambie de tema.</x:String>
-    <x:String x:Key="TipsCueTrackEdit">Pista de archivo CUE, los metadatos no se pueden modificar. Edite el archivo CUE directamente.</x:String>
-    <x:String x:Key="TipsCueAlbumEdit">Álbum con pistas CUE, los metadatos no se pueden modificar. Edite el archivo CUE directamente.</x:String>
+    <x:String x:Key="TipsCueTrackEdit">Canción de archivo CUE, los metadatos no se pueden modificar. Edite el archivo CUE directamente.</x:String>
+    <x:String x:Key="TipsCueAlbumEdit">Álbum con canciones CUE, los metadatos no se pueden modificar. Edite el archivo CUE directamente.</x:String>
     <x:String x:Key="TipsEffectNameInput">Introduzca un nuevo nombre</x:String>
     <x:String x:Key="TipsLyricSourceDragSort">Arrastre para ajustar el orden de búsqueda</x:String>
     <x:String x:Key="TipsLyricApiDragSort">Arrastre para ajustar el orden de llamada</x:String>
@@ -751,10 +750,10 @@
     <x:String x:Key="TipsCloudRoutineApplying">Aplicando datos</x:String>
 
     <!--  Notice  -->
-    <x:String x:Key="NoticePart1">La versión 0.10.0.0 corrige el problema de truncamiento prematuro al final de las pistas (generalmente menos de 1 segundo). La precisión de la duración en caché se ha actualizado de segundos a milisegundos.</x:String>
+    <x:String x:Key="NoticePart1">La versión 0.10.0.0 corrige el problema de truncamiento prematuro al final de las canciones (generalmente menos de 1 segundo). La precisión de la duración en caché se ha actualizado de segundos a milisegundos.</x:String>
     <x:String x:Key="NoticePart2Prefix">Para que la corrección surta efecto, se requiere un "</x:String>
     <x:String x:Key="NoticePart2Bold">Escaneo completo</x:String>
-    <x:String x:Key="NoticePart2Suffix">" para actualizar los registros de duración de todas las pistas.</x:String>
+    <x:String x:Key="NoticePart2Suffix">" para actualizar los registros de duración de todas las canciones.</x:String>
     <x:String x:Key="NoticePart3Text1">Haga clic en el botón de abajo para iniciar el escaneo completo, o vaya a </x:String>
     <x:String x:Key="NoticePart3Bold1">Ajustes -> Biblioteca</x:String>
     <x:String x:Key="NoticePart3Text2">, active </x:String>

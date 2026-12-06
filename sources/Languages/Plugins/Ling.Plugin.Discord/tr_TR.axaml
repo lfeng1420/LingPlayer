@@ -6,9 +6,16 @@
     <x:String x:Key="DiscordStateFormat">Durum Formatı</x:String>
     <x:String x:Key="DiscordRichPresencePreview">Zengin Durum Önizlemesi:</x:String>
     <x:String x:Key="DiscordPlaceholders">Yer Tutucu Listesi</x:String>
-    <x:String x:Key="TipsDiscordRichPresenceFormat">Bir biçim dizesi girin. Parça çalarken yer tutucular otomatik olarak ilgili bilgilerle değiştirilir</x:String>
     <x:String x:Key="DiscordStateWaiting">Bekleniyor</x:String>
     <x:String x:Key="DiscordStatePlaying">Oynatılıyor</x:String>
     <x:String x:Key="DiscordStatePaused">Duraklatıldı</x:String>
     <x:String x:Key="DiscordStateStopped">Durduruldu</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Görsel barındırma hizmetini etkinleştir</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Etkinleştirildiğinde, parça kapakları bir görsel ana bilgisayara yüklenir ve zengin durumda kapakları görüntülemek için görsel bağlantıları elde edilir; görsel bağlantılarının dönmesi beklenmesi gerektiğinden zengin durum gecikmeli yenilenebilir&#xA;Devre dışı bırakıldığında, parça kapakları artık zengin durumda görüntülenmez</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">Görsel Barındırma API'si</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Görsel barındırma API'si ekle</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Görsel barındırma API'sini düzenle</x:String>
+    <x:String x:Key="DiscordApiFileField">Dosya alanı</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Bir biçim dizesi girin. Parça çalarken yer tutucular otomatik olarak ilgili bilgilerle değiştirilir</x:String>
+    <x:String x:Key="TipsDiscordApiList">Sırayı değiştirmek için sürükleyin; parça kapakları yüklenirken, bir görsel bağlantısı başarıyla alınana kadar görsel barındırma API'leri liste sırasına göre denenir</x:String>
 </ResourceDictionary>
