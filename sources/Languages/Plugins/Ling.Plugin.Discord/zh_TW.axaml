@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">新增圖床介面</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">編輯圖床介面</x:String>
     <x:String x:Key="DiscordApiFileField">檔案欄位</x:String>
+    <x:String x:Key="DiscordApiResultPath">連結路徑</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">輸入格式化字串，播放歌曲時佔位符自動替換為對應資訊</x:String>
     <x:String x:Key="TipsDiscordApiList">拖曳以調整呼叫順序，上傳歌曲封面時按列表順序依次嘗試，直至成功取得圖片連結</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">輸入上傳檔案對應的表單欄位名稱</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">圖片連結欄位路徑，多層用「.」連接，如 image.url</x:String>
 </ResourceDictionary>

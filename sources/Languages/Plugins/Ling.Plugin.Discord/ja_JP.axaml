@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">画像ホスティング API を追加</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">画像ホスティング API を編集</x:String>
     <x:String x:Key="DiscordApiFileField">ファイルフィールド</x:String>
+    <x:String x:Key="DiscordApiResultPath">結果パス</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">フォーマット文字列を入力してください。曲の再生時にプレースホルダーが自動的に対応する情報に置き換えられます</x:String>
     <x:String x:Key="TipsDiscordApiList">ドラッグで呼び出し順を調整します。曲のジャケットをアップロードする際、画像リンクの取得に成功するまで画像ホスティング API をリストの順番で試行します</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">アップロードするファイルに対応するフォームフィールド名を入力してください</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">画像リンクのフィールドパス（階層は . 区切り、例：image.url）</x:String>
 </ResourceDictionary>

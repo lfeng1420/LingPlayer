@@ -2,6 +2,8 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Steam Rich Presence, Statistiken und Erfolge integrieren</x:String>
     <x:String x:Key="SteamSettingPage">Steam-Einstellungen</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Informationen zum aktuellen Titel in Rich Presence anzeigen</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Wenn aktiviert, werden Titelinformationen gemäß dem Rich-Presence-Format erzeugt und in Rich Presence angezeigt</x:String>
     <x:String x:Key="SteamRichPresenceFormat">Rich-Presence-Format</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">Legen Sie das Format der Rich Presence fest, die in der Freundesliste angezeigt wird</x:String>
     <x:String x:Key="TipsSteamRichPresenceFormat">Geben Sie eine Formatzeichenfolge ein. Platzhalter werden bei der Titelwiedergabe automatisch durch die entsprechenden Informationen ersetzt</x:String>

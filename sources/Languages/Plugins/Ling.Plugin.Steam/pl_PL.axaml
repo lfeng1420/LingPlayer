@@ -2,6 +2,8 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Integracja rozszerzonego statusu, statystyk i osiągnięć Steam</x:String>
     <x:String x:Key="SteamSettingPage">Ustawienia Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Pokaż informacje o bieżącym utworze w rozszerzonym statusie</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Po włączeniu informacje o utworze są generowane zgodnie z ustawieniem „Format rozszerzonego statusu” i wyświetlane w rozszerzonym statusie</x:String>
     <x:String x:Key="SteamRichPresenceFormat">Format rozszerzonego statusu</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">Ustaw format rozszerzonego statusu wyświetlanego na liście znajomych</x:String>
     <x:String x:Key="TipsSteamRichPresenceFormat">Wprowadź ciąg formatujący. Podczas odtwarzania utworu symbole zastępcze zostaną automatycznie zastąpione odpowiednimi informacjami</x:String>

@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">Ajouter une API d'hébergement d'images</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">Modifier l'API d'hébergement d'images</x:String>
     <x:String x:Key="DiscordApiFileField">Champ de fichier</x:String>
+    <x:String x:Key="DiscordApiResultPath">Chemin du résultat</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">Saisissez une chaîne de formatage. Les espaces réservés seront automatiquement remplacés par les informations correspondantes lors de la lecture d'une chanson</x:String>
     <x:String x:Key="TipsDiscordApiList">Glissez pour réorganiser ; lors du téléversement des couvertures des chansons, les API d'hébergement d'images sont essayées dans l'ordre de la liste, jusqu'à ce qu'un lien d'image soit obtenu avec succès</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Saisissez le nom du champ de formulaire correspondant au fichier téléversé</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Chemin du champ du lien image ; niveaux séparés par ., ex. image.url</x:String>
 </ResourceDictionary>

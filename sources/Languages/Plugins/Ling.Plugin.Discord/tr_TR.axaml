@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">Görsel barındırma API'si ekle</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">Görsel barındırma API'sini düzenle</x:String>
     <x:String x:Key="DiscordApiFileField">Dosya alanı</x:String>
+    <x:String x:Key="DiscordApiResultPath">Sonuç yolu</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">Bir biçim dizesi girin. Parça çalarken yer tutucular otomatik olarak ilgili bilgilerle değiştirilir</x:String>
     <x:String x:Key="TipsDiscordApiList">Sırayı değiştirmek için sürükleyin; parça kapakları yüklenirken, bir görsel bağlantısı başarıyla alınana kadar görsel barındırma API'leri liste sırasına göre denenir</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Yüklenecek dosyaya karşılık gelen form alanı adını girin</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Görsel bağlantısı alan yolu; düzeyleri . ile ayırın, örn. image.url</x:String>
 </ResourceDictionary>

@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">Adicionar API de hospedagem de imagens</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">Editar API de hospedagem de imagens</x:String>
     <x:String x:Key="DiscordApiFileField">Campo do arquivo</x:String>
+    <x:String x:Key="DiscordApiResultPath">Caminho do resultado</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">Insira uma string de formatação. Os marcadores serão substituídos automaticamente pelas informações correspondentes ao reproduzir uma música</x:String>
     <x:String x:Key="TipsDiscordApiList">Arraste para reordenar; ao enviar capas de músicas, as APIs de hospedagem de imagens são testadas na ordem da lista até que um link de imagem seja obtido com sucesso</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Insira o nome do campo de formulário correspondente ao arquivo enviado</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Caminho do campo do link de imagem; níveis com ., ex. image.url</x:String>
 </ResourceDictionary>

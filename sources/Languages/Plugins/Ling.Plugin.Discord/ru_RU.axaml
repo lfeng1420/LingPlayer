@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">Добавить API хостинга изображений</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">Изменить API хостинга изображений</x:String>
     <x:String x:Key="DiscordApiFileField">Поле файла</x:String>
+    <x:String x:Key="DiscordApiResultPath">Путь к результату</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">Введите строку форматирования. При воспроизведении песни заполнители автоматически заменяются соответствующей информацией</x:String>
     <x:String x:Key="TipsDiscordApiList">Перетаскивайте для изменения порядка вызова; при загрузке обложек песен API хостинга изображений пробуются в порядке списка, пока не будет успешно получена ссылка на изображение</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Введите имя поля формы, соответствующего загружаемому файлу</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Путь к полю со ссылкой на изображение; уровни через ., напр. image.url</x:String>
 </ResourceDictionary>

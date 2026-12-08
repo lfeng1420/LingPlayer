@@ -2,9 +2,11 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Integrar presencia enriquecida, estadísticas y logros de Steam</x:String>
     <x:String x:Key="SteamSettingPage">Configuración de Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Mostrar la información de la canción actual en la presencia enriquecida</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Cuando está activado, la información de la canción se genera según el Formato de presencia enriquecida y se muestra en la presencia enriquecida</x:String>
     <x:String x:Key="SteamRichPresenceFormat">Formato de presencia enriquecida</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">Establecer el formato de la presencia enriquecida mostrada en la lista de amigos</x:String>
-    <x:String x:Key="TipsSteamRichPresenceFormat">Introduzca una cadena de formato. Los marcadores se reemplazarán automáticamente con la información correspondiente al reproducir una pista</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Introduzca una cadena de formato. Los marcadores se reemplazarán automáticamente con la información correspondiente al reproducir una canción</x:String>
     <x:String x:Key="SteamRichPresencePreview">Vista previa de presencia enriquecida:</x:String>
     <x:String x:Key="SteamPlaceholders">Lista de marcadores</x:String>
     <x:String x:Key="SteamSyncStatistics">Sincronizar estadísticas con Steam</x:String>

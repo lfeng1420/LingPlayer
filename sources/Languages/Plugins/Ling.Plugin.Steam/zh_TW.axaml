@@ -2,6 +2,8 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">接入 Steam 豐富狀態、統計與成就</x:String>
     <x:String x:Key="SteamSettingPage">Steam 設定</x:String>
+    <x:String x:Key="SteamShowInRichPresence">在豐富狀態中顯示目前播放歌曲資訊</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">開啟後，將按豐富狀態格式產生歌曲資訊，並顯示在豐富狀態中</x:String>
     <x:String x:Key="SteamRichPresenceFormat">豐富狀態格式</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">設定好友列表中顯示的豐富狀態格式</x:String>
     <x:String x:Key="TipsSteamRichPresenceFormat">輸入格式化字串，播放歌曲時佔位符自動替換為對應資訊</x:String>

@@ -2,9 +2,11 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Интеграция расширенного статуса, статистики и достижений Steam</x:String>
     <x:String x:Key="SteamSettingPage">Настройки Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Показывать информацию о текущей песне в расширенном статусе</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Если включено, информация о песне формируется согласно настройке «Формат расширенного статуса» и отображается в расширенном статусе</x:String>
     <x:String x:Key="SteamRichPresenceFormat">Формат расширенного статуса</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">Задайте формат расширенного статуса, отображаемого в списке друзей</x:String>
-    <x:String x:Key="TipsSteamRichPresenceFormat">Введите строку форматирования. При воспроизведении трека заполнители автоматически заменяются соответствующей информацией</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Введите строку форматирования. При воспроизведении песни заполнители автоматически заменяются соответствующей информацией</x:String>
     <x:String x:Key="SteamRichPresencePreview">Предпросмотр расширенного статуса:</x:String>
     <x:String x:Key="SteamPlaceholders">Список заполнителей</x:String>
     <x:String x:Key="SteamSyncStatistics">Синхронизировать статистику со Steam</x:String>

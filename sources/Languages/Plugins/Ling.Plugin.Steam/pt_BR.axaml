@@ -2,9 +2,11 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Integrar Rich Presence, estatísticas e conquistas do Steam</x:String>
     <x:String x:Key="SteamSettingPage">Configurações do Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Mostrar informações da música atual no Rich Presence</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Quando ativado, as informações da música são geradas de acordo com o Formato do Rich Presence e exibidas no Rich Presence</x:String>
     <x:String x:Key="SteamRichPresenceFormat">Formato do Rich Presence</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">Definir o formato do Rich Presence exibido na lista de amigos</x:String>
-    <x:String x:Key="TipsSteamRichPresenceFormat">Insira uma string de formatação. Os marcadores serão substituídos automaticamente pelas informações correspondentes ao reproduzir uma faixa</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Insira uma string de formatação. Os marcadores serão substituídos automaticamente pelas informações correspondentes ao reproduzir uma música</x:String>
     <x:String x:Key="SteamRichPresencePreview">Pré-visualização do Rich Presence:</x:String>
     <x:String x:Key="SteamPlaceholders">Lista de marcadores</x:String>
     <x:String x:Key="SteamSyncStatistics">Sincronizar estatísticas com o Steam</x:String>

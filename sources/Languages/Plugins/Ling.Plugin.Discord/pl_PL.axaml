@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">Dodaj interfejs API hostingu obrazów</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">Edytuj interfejs API hostingu obrazów</x:String>
     <x:String x:Key="DiscordApiFileField">Pole pliku</x:String>
+    <x:String x:Key="DiscordApiResultPath">Ścieżka wyniku</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">Wprowadź ciąg formatujący. Podczas odtwarzania utworu symbole zastępcze zostaną automatycznie zastąpione odpowiednimi informacjami</x:String>
     <x:String x:Key="TipsDiscordApiList">Przeciągnij, aby zmienić kolejność; podczas przesyłania okładek utworów interfejsy API hostingu obrazów są wypróbowywane w kolejności z listy, aż do pomyślnego uzyskania linku do obrazu</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Wprowadź nazwę pola formularza odpowiadającego przesyłanemu plikowi</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Ścieżka pola linku do obrazu; . między poziomami, np. image.url</x:String>
 </ResourceDictionary>

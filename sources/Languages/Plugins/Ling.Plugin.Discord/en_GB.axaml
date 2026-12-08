@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">Add image hosting API</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">Edit image hosting API</x:String>
     <x:String x:Key="DiscordApiFileField">File field</x:String>
+    <x:String x:Key="DiscordApiResultPath">Result path</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">Enter a format string. Placeholders will be automatically replaced with corresponding information when a track is playing</x:String>
     <x:String x:Key="TipsDiscordApiList">Drag to reorder; when uploading track covers, image hosting APIs are tried in the listed order until an image link is successfully obtained</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Enter the form field name corresponding to the uploaded file</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Image link field path; nest with ., e.g. image.url</x:String>
 </ResourceDictionary>

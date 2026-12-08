@@ -2,9 +2,11 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Intégrer la présence riche, les statistiques et les succès Steam</x:String>
     <x:String x:Key="SteamSettingPage">Paramètres Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Afficher les informations de la chanson en cours dans la présence riche</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Lorsque cette option est activée, les informations sur la chanson sont générées selon le Format de présence riche et affichées dans la présence riche</x:String>
     <x:String x:Key="SteamRichPresenceFormat">Format de présence riche</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">Définir le format de la présence riche affichée dans la liste d'amis</x:String>
-    <x:String x:Key="TipsSteamRichPresenceFormat">Saisissez une chaîne de formatage. Les espaces réservés seront automatiquement remplacés par les informations correspondantes lors de la lecture d'un titre</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Saisissez une chaîne de formatage. Les espaces réservés seront automatiquement remplacés par les informations correspondantes lors de la lecture d'une chanson</x:String>
     <x:String x:Key="SteamRichPresencePreview">Aperçu de la présence riche :</x:String>
     <x:String x:Key="SteamPlaceholders">Liste des espaces réservés</x:String>
     <x:String x:Key="SteamSyncStatistics">Synchroniser les statistiques avec Steam</x:String>

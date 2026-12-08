@@ -2,6 +2,8 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Steam zengin durum, istatistik ve başarımları entegre et</x:String>
     <x:String x:Key="SteamSettingPage">Steam Ayarları</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Geçerli parça bilgilerini Zengin Durum'da göster</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Etkinleştirildiğinde parça bilgileri Zengin Durum Formatı'na göre oluşturulur ve Zengin Durum'da görüntülenir</x:String>
     <x:String x:Key="SteamRichPresenceFormat">Zengin Durum Formatı</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">Arkadaş listesinde gösterilen zengin durum formatını ayarla</x:String>
     <x:String x:Key="TipsSteamRichPresenceFormat">Bir biçim dizesi girin. Parça çalarken yer tutucular otomatik olarak ilgili bilgilerle değiştirilir</x:String>

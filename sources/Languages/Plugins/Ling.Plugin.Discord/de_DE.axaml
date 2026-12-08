@@ -16,6 +16,9 @@
     <x:String x:Key="DiscordImageHostingAPINew">Bildhosting-API hinzufügen</x:String>
     <x:String x:Key="DiscordImageHostingAPIEdit">Bildhosting-API bearbeiten</x:String>
     <x:String x:Key="DiscordApiFileField">Dateifeld</x:String>
+    <x:String x:Key="DiscordApiResultPath">Ergebnispfad</x:String>
     <x:String x:Key="TipsDiscordRichPresenceFormat">Geben Sie eine Formatzeichenfolge ein. Platzhalter werden bei der Titelwiedergabe automatisch durch die entsprechenden Informationen ersetzt</x:String>
     <x:String x:Key="TipsDiscordApiList">Ziehen zum Neuanordnen; beim Hochladen von Track-Covern werden Bild-Hosting-APIs in der Reihenfolge der Liste ausprobiert, bis ein Bildlink erfolgreich abgerufen wurde</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Geben Sie den Formularfeldnamen ein, dem die hochgeladene Datei zugeordnet ist</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Feldpfad des Bildlinks; Ebenen mit . trennen, z. B. image.url</x:String>
 </ResourceDictionary>

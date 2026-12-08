@@ -2,9 +2,11 @@
     <x:String x:Key="SteamPluginName">Steam</x:String>
     <x:String x:Key="SteamPluginDesc">Steam のリッチプレゼンス、統計、実績を統合</x:String>
     <x:String x:Key="SteamSettingPage">Steam 設定</x:String>
+    <x:String x:Key="SteamShowInRichPresence">リッチプレゼンスに再生中の曲情報を表示</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">有効にすると、リッチプレゼンス形式に従って曲情報を生成し、リッチプレゼンスに表示します</x:String>
     <x:String x:Key="SteamRichPresenceFormat">リッチプレゼンス形式</x:String>
     <x:String x:Key="SteamRichPresenceFormatDesc">フレンドリストに表示されるリッチプレゼンスの形式を設定</x:String>
-    <x:String x:Key="TipsSteamRichPresenceFormat">フォーマット文字列を入力してください。トラック再生時にプレースホルダーが自動的に対応する情報に置き換えられます</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">フォーマット文字列を入力してください。曲の再生時にプレースホルダーが自動的に対応する情報に置き換えられます</x:String>
     <x:String x:Key="SteamRichPresencePreview">リッチプレゼンス プレビュー：</x:String>
     <x:String x:Key="SteamPlaceholders">プレースホルダー一覧</x:String>
     <x:String x:Key="SteamSyncStatistics">統計情報を Steam に同期</x:String>
