@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Steam.Languages.nl_NL">
+    <x:String x:Key="SteamPluginName">Steam</x:String>
+    <x:String x:Key="SteamPluginDesc">Steam Rich Presence, statistieken en prestaties integreren</x:String>
+    <x:String x:Key="SteamSettingPage">Steam-instellingen</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Info over het huidige nummer tonen in Rich Presence</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Indien ingeschakeld wordt nummerinformatie gegenereerd volgens het Rich Presence-formaat en weergegeven in Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormat">Rich Presence-formaat</x:String>
+    <x:String x:Key="SteamRichPresenceFormatDesc">Stel het formaat in van de Rich Presence die wordt weergegeven in de vriendenlijst</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Voer een opmaaktekenreeks in. Plaatsaanduidingen worden automatisch vervangen door de bijbehorende informatie wanneer een nummer wordt afgespeeld</x:String>
+    <x:String x:Key="SteamRichPresencePreview">Rich Presence-voorbeeld:</x:String>
+    <x:String x:Key="SteamPlaceholders">Plaatsaanduidingen</x:String>
+    <x:String x:Key="SteamSyncStatistics">Statistieken synchroniseren met Steam</x:String>
+    <x:String x:Key="SteamSyncStatisticsDesc">Indien uitgeschakeld kunnen Steam-prestaties niet worden ontgrendeld</x:String>
+</ResourceDictionary>

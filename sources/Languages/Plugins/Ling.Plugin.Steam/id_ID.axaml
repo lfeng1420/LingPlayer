@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Steam.Languages.id_ID">
+    <x:String x:Key="SteamPluginName">Steam</x:String>
+    <x:String x:Key="SteamPluginDesc">Integrasikan Rich Presence, statistik, dan pencapaian Steam</x:String>
+    <x:String x:Key="SteamSettingPage">Pengaturan Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Tampilkan info lagu saat ini di Rich Presence</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Jika diaktifkan, info lagu dibuat sesuai format Rich Presence dan ditampilkan di Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormat">Format Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormatDesc">Atur format Rich Presence yang ditampilkan di daftar teman</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Masukkan string format. Placeholder akan otomatis diganti dengan informasi yang sesuai saat lagu diputar</x:String>
+    <x:String x:Key="SteamRichPresencePreview">Pratinjau Rich Presence:</x:String>
+    <x:String x:Key="SteamPlaceholders">Placeholder</x:String>
+    <x:String x:Key="SteamSyncStatistics">Sinkronkan statistik ke Steam</x:String>
+    <x:String x:Key="SteamSyncStatisticsDesc">Jika dinonaktifkan, pencapaian Steam tidak dapat dibuka</x:String>
+</ResourceDictionary>

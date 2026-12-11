@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Steam.Languages.th_TH">
+    <x:String x:Key="SteamPluginName">Steam</x:String>
+    <x:String x:Key="SteamPluginDesc">ผสานรวม Rich Presence สถิติ และความสำเร็จของ Steam</x:String>
+    <x:String x:Key="SteamSettingPage">การตั้งค่า Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">แสดงข้อมูลเพลงปัจจุบันใน Rich Presence</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">เมื่อเปิดใช้งาน ข้อมูลเพลงจะถูกสร้างตามรูปแบบ Rich Presence และแสดงใน Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormat">รูปแบบ Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormatDesc">กำหนดรูปแบบ Rich Presence ที่แสดงในรายชื่อเพื่อน</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">ป้อนสตริงรูปแบบ ตัวยึดตำแหน่งจะถูกแทนที่ด้วยข้อมูลที่เกี่ยวข้องโดยอัตโนมัติเมื่อเล่นเพลง</x:String>
+    <x:String x:Key="SteamRichPresencePreview">ตัวอย่าง Rich Presence:</x:String>
+    <x:String x:Key="SteamPlaceholders">ตัวยึดตำแหน่ง</x:String>
+    <x:String x:Key="SteamSyncStatistics">ซิงค์สถิติกับ Steam</x:String>
+    <x:String x:Key="SteamSyncStatisticsDesc">เมื่อปิดใช้งาน จะไม่สามารถปลดล็อกความสำเร็จของ Steam ได้</x:String>
+</ResourceDictionary>

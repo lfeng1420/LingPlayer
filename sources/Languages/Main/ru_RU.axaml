@@ -221,7 +221,7 @@
     <x:String x:Key="AlbumPerformers">Приглашённые исполнители</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
     <x:String x:Key="AlbumUseFirstTrackThumbnail">Использовать обложку первой песни как обложку альбома</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Заменить обложки всех песен альбома на обложку альбома</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">Заменить обложки всех песен альбома на обложку альбома</x:String>
     <x:String x:Key="AlbumSyncMetadata">Синхронизировать метаданные альбома со всеми песнями</x:String>
 
     <!--  Artist  -->
@@ -545,8 +545,8 @@
     <x:String x:Key="Exit">Выход</x:String>
     <x:String x:Key="Play">Воспроизвести</x:String>
     <x:String x:Key="Pause">Пауза</x:String>
-    <x:String x:Key="PreTrack">Предыдущий</x:String>
-    <x:String x:Key="NextTrack">Следующий</x:String>
+    <x:String x:Key="PreTrack">Предыдущая песня</x:String>
+    <x:String x:Key="NextTrack">Следующая песня</x:String>
 
     <!--  Lyric  -->
     <x:String x:Key="DesktopLyric">Тексты на рабочем столе</x:String>
@@ -597,7 +597,7 @@
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
     <x:String x:Key="PlayingTrackSampleRate">{0} kHz</x:String>
     <x:String x:Key="PlayingTrackBitsPerSample">{0} bit</x:String>
-    <x:String x:Key="PlayingNextTrackTitle">Далее: {0}</x:String>
+    <x:String x:Key="PlayingNextTrackTitle">Следующая песня: {0}</x:String>
     <x:String x:Key="PlayingKeepScreenOn">Не выключать экран</x:String>
     <x:String x:Key="PlayingImmersiveMode">Иммерсивный режим</x:String>
     <x:String x:Key="PlayingStatisticTime">Последнее воспроизведение</x:String>
@@ -629,6 +629,12 @@
     <x:String x:Key="es-ES">Испанский</x:String>
     <x:String x:Key="pl-PL">Польский</x:String>
     <x:String x:Key="tr-TR">Турецкий</x:String>
+    <x:String x:Key="it-IT">Итальянский</x:String>
+    <x:String x:Key="uk-UA">Украинский</x:String>
+    <x:String x:Key="vi-VN">Вьетнамский</x:String>
+    <x:String x:Key="id-ID">Индонезийский</x:String>
+    <x:String x:Key="th-TH">Тайский</x:String>
+    <x:String x:Key="nl-NL">Голландский</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">Не удалось сохранить обложку, возможно, формат изображения не поддерживается</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">Сначала введите имя API</x:String>
     <x:String x:Key="ToastLyricApiAddFail">Не удалось добавить API текста песен</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">Имя переменной скопировано</x:String>
-    <x:String x:Key="ToastCloudSyncFail">Ошибка синхронизации данных в {0}, код ошибки: {0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">Ошибка синхронизации данных в {0}, код ошибки: {1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">Данные синхронизированы в {0}</x:String>
     <x:String x:Key="ToastCloudRestoreFail">Ошибка восстановления данных, код ошибки: {0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">Данные восстановлены локально</x:String>
@@ -724,8 +730,8 @@
     <x:String x:Key="TipsSeparatorInput">Введите разделитель</x:String>
     <x:String x:Key="TipsSeparator">Разделители для парсинга нескольких исполнителей и жанров.&#xA;Выбор разделителя для настройки способа отображения исполнителей или жанров.</x:String>
     <x:String x:Key="TipsWallpaper">Использование пользовательских обоев может привести к снижению видимости текста, если контраст между текстом и фоном будет недостаточным.&#xA;Настройте непрозрачность или переключайтесь между светлыми и темными темами, чтобы улучшить видимость текста.</x:String>
-    <x:String x:Key="TipsCueTrackEdit">Этот трек взят из файла CUE, метаданные не могут быть изменены. Пожалуйста, отредактируйте файл CUE напрямую.</x:String>
-    <x:String x:Key="TipsCueAlbumEdit">Этот альбом содержит треки из файлов CUE, метаданные не могут быть изменены. Пожалуйста, отредактируйте файл CUE напрямую.</x:String>
+    <x:String x:Key="TipsCueTrackEdit">Эта песня взята из файла CUE, метаданные не могут быть изменены. Пожалуйста, отредактируйте файл CUE напрямую.</x:String>
+    <x:String x:Key="TipsCueAlbumEdit">Этот альбом содержит песни из файлов CUE, метаданные не могут быть изменены. Пожалуйста, отредактируйте файл CUE напрямую.</x:String>
     <x:String x:Key="TipsEffectNameInput">Введите новое имя</x:String>
     <x:String x:Key="TipsLyricSourceDragSort">Перетащите, чтобы изменить порядок поиска</x:String>
     <x:String x:Key="TipsLyricApiDragSort">Перетащите, чтобы изменить порядок вызова</x:String>

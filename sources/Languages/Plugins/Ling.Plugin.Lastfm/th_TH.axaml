@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.th_TH">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">บันทึกประวัติการฟังไปยัง Last.fm</x:String>
+    <x:String x:Key="LastfmSettingPage">การตั้งค่า Last.fm</x:String>
+    <x:String x:Key="LastfmWaitingAuth">กำลังรอการอนุญาต</x:String>
+    <x:String x:Key="LastfmAuthFinished">อนุญาตเสร็จสิ้น</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">บันทึกแล้ว {0} เพลง</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: เข้าสู่ระบบไม่สำเร็จ</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: เข้าสู่ระบบสำเร็จ</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: ออกจากระบบแล้ว</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: ยังไม่ได้เข้าสู่ระบบ</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">เนื่องจากข้อจำกัดของ API Last.fm เพลงที่มีศิลปินหลายคนจะถูกบันทึกโดยใช้เฉพาะศิลปินคนแรก</x:String>
+</ResourceDictionary>

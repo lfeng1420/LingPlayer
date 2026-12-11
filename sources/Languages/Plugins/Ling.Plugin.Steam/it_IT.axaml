@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Steam.Languages.it_IT">
+    <x:String x:Key="SteamPluginName">Steam</x:String>
+    <x:String x:Key="SteamPluginDesc">Integra Rich Presence, statistiche e successi di Steam</x:String>
+    <x:String x:Key="SteamSettingPage">Impostazioni di Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Mostra le informazioni della canzone corrente in Rich Presence</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Se abilitato, le informazioni della canzone vengono generate secondo il formato Rich Presence e mostrate in Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormat">Formato Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormatDesc">Imposta il formato di Rich Presence mostrato nell'elenco degli amici</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Inserisci una stringa di formato. I segnaposto verranno sostituiti automaticamente con le informazioni corrispondenti durante la riproduzione di una canzone</x:String>
+    <x:String x:Key="SteamRichPresencePreview">Anteprima Rich Presence:</x:String>
+    <x:String x:Key="SteamPlaceholders">Segnaposto</x:String>
+    <x:String x:Key="SteamSyncStatistics">Sincronizza le statistiche con Steam</x:String>
+    <x:String x:Key="SteamSyncStatisticsDesc">Se disabilitato, non sarà possibile sbloccare i traguardi di Steam</x:String>
+</ResourceDictionary>

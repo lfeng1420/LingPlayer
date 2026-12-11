@@ -20,9 +20,9 @@
     <x:String x:Key="Name">Nome</x:String>
     <x:String x:Key="Artist">Artista</x:String>
     <x:String x:Key="Album">Álbum</x:String>
-    <x:String x:Key="Track">Música</x:String>
+    <x:String x:Key="Track">Faixa</x:String>
     <x:String x:Key="DiscNo">Nº do disco</x:String>
-    <x:String x:Key="TrackNo">Nº da música</x:String>
+    <x:String x:Key="TrackNo">Nº da faixa</x:String>
     <x:String x:Key="Size">Tamanho</x:String>
     <x:String x:Key="Duration">Duração</x:String>
     <x:String x:Key="Year">Ano</x:String>
@@ -221,7 +221,7 @@
     <x:String x:Key="AlbumPerformers">Artistas colaboradores</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
     <x:String x:Key="AlbumUseFirstTrackThumbnail">Usar capa da primeira música como capa do álbum</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Substituir capa de todas as músicas pela capa do álbum</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">Substituir capa de todas as músicas pela capa do álbum</x:String>
     <x:String x:Key="AlbumSyncMetadata">Sincronizar metadados do álbum com todas as músicas</x:String>
 
     <!--  Artist  -->
@@ -434,9 +434,9 @@
     <x:String x:Key="PlaybackTrackClickActionReplaceQueue">Substituir fila</x:String>
     <x:String x:Key="PlaybackShuffleExtension">Reprodução aleatória avançada</x:String>
     <x:String x:Key="PlaybackShuffleByAlbum">Aleatório por álbum</x:String>
-    <x:String x:Key="PlaybackShuffleByAlbumDesc">Agrupar por álbum e misturar os grupos. Ordenado por disco e música dentro do grupo</x:String>
+    <x:String x:Key="PlaybackShuffleByAlbumDesc">Agrupar por álbum e misturar os grupos. Ordenado por disco e faixa dentro do grupo</x:String>
     <x:String x:Key="PlaybackShuffleByArtist">Aleatório por artista</x:String>
-    <x:String x:Key="PlaybackShuffleByArtistDesc">Agrupar por artista e misturar os grupos. Ordenado por álbum, disco e música</x:String>
+    <x:String x:Key="PlaybackShuffleByArtistDesc">Agrupar por artista e misturar os grupos. Ordenado por álbum, disco e faixa</x:String>
     <x:String x:Key="PlaybackShuffleByFolder">Aleatório por pasta</x:String>
     <x:String x:Key="PlaybackShuffleByFolderDesc">Agrupar por pasta e misturar os grupos</x:String>
     <x:String x:Key="PlaybackPreTrackThreshold">Limite de tempo para retornar ao início da música ao clicar em Anterior</x:String>
@@ -629,6 +629,12 @@
     <x:String x:Key="es-ES">Espanhol</x:String>
     <x:String x:Key="pl-PL">Polonês</x:String>
     <x:String x:Key="tr-TR">Turco</x:String>
+    <x:String x:Key="it-IT">Italiano</x:String>
+    <x:String x:Key="uk-UA">Ucraniano</x:String>
+    <x:String x:Key="vi-VN">Vietnamita</x:String>
+    <x:String x:Key="id-ID">Indonésio</x:String>
+    <x:String x:Key="th-TH">Tailandês</x:String>
+    <x:String x:Key="nl-NL">Holandês</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">Falha ao salvar capa, o arquivo de imagem selecionado pode não ser suportado</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">Primeiro preencha o nome da API</x:String>
     <x:String x:Key="ToastLyricApiAddFail">Falha ao adicionar API de letras</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">Nome da variável copiado</x:String>
-    <x:String x:Key="ToastCloudSyncFail">Falha ao sincronizar dados com {0}, código de erro: {0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">Falha ao sincronizar dados com {0}, código de erro: {1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">Dados sincronizados com {0}</x:String>
     <x:String x:Key="ToastCloudRestoreFail">Falha ao restaurar os dados, código de erro: {0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">Dados restaurados localmente</x:String>

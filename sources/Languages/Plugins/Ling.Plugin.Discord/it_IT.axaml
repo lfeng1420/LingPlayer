@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.it_IT">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Integra Rich Presence di Discord (richiede l'installazione del client Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">Impostazioni di Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">Formato dettagli</x:String>
+    <x:String x:Key="DiscordStateFormat">Formato stato</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Anteprima Rich Presence:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Segnaposto</x:String>
+    <x:String x:Key="DiscordStateWaiting">In attesa</x:String>
+    <x:String x:Key="DiscordStatePlaying">In riproduzione</x:String>
+    <x:String x:Key="DiscordStatePaused">In pausa</x:String>
+    <x:String x:Key="DiscordStateStopped">Fermato</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Abilita il servizio di hosting delle immagini</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Se abilitato, le copertine delle canzoni vengono caricate su un servizio di hosting delle immagini per ottenere i link da mostrare in Rich Presence; poiché è necessario attendere la risposta dei link, Rich Presence potrebbe aggiornarsi con un ritardo&#xA;Se disabilitato, le copertine delle canzoni non vengono più mostrate in Rich Presence</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API di hosting delle immagini</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Aggiungi API di hosting delle immagini</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Modifica API di hosting delle immagini</x:String>
+    <x:String x:Key="DiscordApiFileField">Campo file</x:String>
+    <x:String x:Key="DiscordApiResultPath">Percorso dei risultati</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Inserisci una stringa di formato. I segnaposto verranno sostituiti automaticamente con le informazioni corrispondenti durante la riproduzione di una canzone</x:String>
+    <x:String x:Key="TipsDiscordApiList">Trascina per riordinare; durante il caricamento delle copertine delle canzoni, le API di hosting delle immagini vengono provate nell'ordine dell'elenco finché non si ottiene un link valido</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Inserisci il nome del campo del modulo corrispondente al file caricato</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Percorso del campo del link immagine; separa i livelli con ., ad es. image.url</x:String>
+</ResourceDictionary>

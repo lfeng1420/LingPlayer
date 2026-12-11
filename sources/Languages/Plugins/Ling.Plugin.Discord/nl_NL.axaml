@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.nl_NL">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Discord Rich Presence integreren (installatie van de Discord-client vereist)</x:String>
+    <x:String x:Key="DiscordSettingPage">Discord-instellingen</x:String>
+    <x:String x:Key="DiscordDetailFormat">Detailformaat</x:String>
+    <x:String x:Key="DiscordStateFormat">Statusformaat</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Rich Presence-voorbeeld:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Plaatsaanduidingen</x:String>
+    <x:String x:Key="DiscordStateWaiting">Wachten</x:String>
+    <x:String x:Key="DiscordStatePlaying">Wordt afgespeeld</x:String>
+    <x:String x:Key="DiscordStatePaused">Gepauzeerd</x:String>
+    <x:String x:Key="DiscordStateStopped">Gestopt</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Beeldhostingservice inschakelen</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Indien ingeschakeld worden nummercovers geüpload naar een beeldhost om afbeeldingslinks te verkrijgen voor weergave in Rich Presence; omdat er moet worden gewacht op de afbeeldingslinks, kan Rich Presence met vertraging vernieuwen&#xA;Indien uitgeschakeld worden nummercovers niet meer weergegeven in Rich Presence</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">Beeldhosting-API</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Beeldhosting-API toevoegen</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Beeldhosting-API bewerken</x:String>
+    <x:String x:Key="DiscordApiFileField">Bestandsveld</x:String>
+    <x:String x:Key="DiscordApiResultPath">Resultaatpad</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Voer een opmaaktekenreeks in. Plaatsaanduidingen worden automatisch vervangen door de bijbehorende informatie wanneer een nummer wordt afgespeeld</x:String>
+    <x:String x:Key="TipsDiscordApiList">Sleep om opnieuw te ordenen; bij het uploaden van nummercovers worden beeldhosting-API's in de vermelde volgorde geprobeerd totdat een afbeeldingslink is verkregen</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Voer de naam van het formulierveld in dat overeenkomt met het geüploade bestand</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Pad naar het veld met de afbeeldingslink; niveaus scheiden met ., bijv. image.url</x:String>
+</ResourceDictionary>

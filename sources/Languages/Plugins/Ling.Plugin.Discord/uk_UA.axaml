@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.uk_UA">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Інтеграція Rich Presence у Discord (потрібно встановити клієнт Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">Налаштування Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">Формат подробиць</x:String>
+    <x:String x:Key="DiscordStateFormat">Формат стану</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Попередній перегляд Rich Presence:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Заповнювачі</x:String>
+    <x:String x:Key="DiscordStateWaiting">Очікування</x:String>
+    <x:String x:Key="DiscordStatePlaying">Відтворюється</x:String>
+    <x:String x:Key="DiscordStatePaused">Призупинено</x:String>
+    <x:String x:Key="DiscordStateStopped">Зупинено</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Увімкнути службу хостингу зображень</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Якщо ввімкнено, обкладинки композицій завантажуються на хостинг зображень, щоб отримати посилання для показу обкладинок у Rich Presence; оскільки потрібно дочекатися повернення посилань, Rich Presence може оновлюватися із затримкою&#xA;Якщо вимкнено, обкладинки композицій більше не показуються в Rich Presence</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API хостингу зображень</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Додати API хостингу зображень</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Редагувати API хостингу зображень</x:String>
+    <x:String x:Key="DiscordApiFileField">Поле файлу</x:String>
+    <x:String x:Key="DiscordApiResultPath">Шлях результату</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Введіть рядок формату. Заповнювачі автоматично замінюються відповідною інформацією під час відтворення композиції</x:String>
+    <x:String x:Key="TipsDiscordApiList">Перетягніть, щоб змінити порядок; під час завантаження обкладинок композицій API хостингу зображень пробуються в указаному порядку, доки не буде отримано посилання на зображення</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Введіть назву поля форми, що відповідає завантаженому файлу</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Шлях до поля посилання на зображення; рівні розділяються крапкою, напр. image.url</x:String>
+</ResourceDictionary>

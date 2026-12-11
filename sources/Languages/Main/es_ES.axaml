@@ -20,9 +20,9 @@
     <x:String x:Key="Name">Nombre</x:String>
     <x:String x:Key="Artist">Artista</x:String>
     <x:String x:Key="Album">Álbum</x:String>
-    <x:String x:Key="Track">Canción</x:String>
+    <x:String x:Key="Track">Pista</x:String>
     <x:String x:Key="DiscNo">N.º disco</x:String>
-    <x:String x:Key="TrackNo">N.º canción</x:String>
+    <x:String x:Key="TrackNo">N.º pista</x:String>
     <x:String x:Key="Size">Tamaño</x:String>
     <x:String x:Key="Duration">Duración</x:String>
     <x:String x:Key="Year">Año</x:String>
@@ -221,7 +221,7 @@
     <x:String x:Key="AlbumPerformers">Artistas colaboradores</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
     <x:String x:Key="AlbumUseFirstTrackThumbnail">Usar portada de la primera canción como portada del álbum</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Reemplazar portadas de todas las canciones con la portada del álbum</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">Reemplazar portadas de todas las canciones con la portada del álbum</x:String>
     <x:String x:Key="AlbumSyncMetadata">Sincronizar metadatos del álbum con todas las canciones</x:String>
 
     <!--  Artist  -->
@@ -434,9 +434,9 @@
     <x:String x:Key="PlaybackTrackClickActionReplaceQueue">Reemplazar cola</x:String>
     <x:String x:Key="PlaybackShuffleExtension">Reproducción aleatoria avanzada</x:String>
     <x:String x:Key="PlaybackShuffleByAlbum">Aleatorio por álbum</x:String>
-    <x:String x:Key="PlaybackShuffleByAlbumDesc">Agrupar por álbum y mezclar los grupos. Ordenado por disco y canción dentro del grupo</x:String>
+    <x:String x:Key="PlaybackShuffleByAlbumDesc">Agrupar por álbum y mezclar los grupos. Ordenado por disco y pista dentro del grupo</x:String>
     <x:String x:Key="PlaybackShuffleByArtist">Aleatorio por artista</x:String>
-    <x:String x:Key="PlaybackShuffleByArtistDesc">Agrupar por artista y mezclar los grupos. Ordenado por álbum, disco y canción</x:String>
+    <x:String x:Key="PlaybackShuffleByArtistDesc">Agrupar por artista y mezclar los grupos. Ordenado por álbum, disco y pista</x:String>
     <x:String x:Key="PlaybackShuffleByFolder">Aleatorio por carpeta</x:String>
     <x:String x:Key="PlaybackShuffleByFolderDesc">Agrupar por carpeta y mezclar los grupos</x:String>
     <x:String x:Key="PlaybackPreTrackThreshold">Umbral para volver al inicio de la canción al hacer clic en Anterior</x:String>
@@ -629,6 +629,12 @@
     <x:String x:Key="es-ES">Español</x:String>
     <x:String x:Key="pl-PL">Polaco</x:String>
     <x:String x:Key="tr-TR">Turco</x:String>
+    <x:String x:Key="it-IT">Italiano</x:String>
+    <x:String x:Key="uk-UA">Ucraniano</x:String>
+    <x:String x:Key="vi-VN">Vietnamita</x:String>
+    <x:String x:Key="id-ID">Indonesio</x:String>
+    <x:String x:Key="th-TH">Tailandés</x:String>
+    <x:String x:Key="nl-NL">Holandés</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">Error al guardar la portada, el archivo de imagen seleccionado puede no ser compatible</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">Primero debe escribir el nombre de la API</x:String>
     <x:String x:Key="ToastLyricApiAddFail">No se pudo agregar la API de letras</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">Nombre de variable copiado</x:String>
-    <x:String x:Key="ToastCloudSyncFail">Error al sincronizar los datos con {0}, código de error: {0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">Error al sincronizar los datos con {0}, código de error: {1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">Datos sincronizados con {0}</x:String>
     <x:String x:Key="ToastCloudRestoreFail">Error al restaurar los datos, código de error: {0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">Datos restaurados localmente</x:String>

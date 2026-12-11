@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.OneDrive.Languages.uk_UA">
+    <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
+    <x:String x:Key="OneDrivePluginDesc">Синхронізація даних програми між пристроями за допомогою OneDrive</x:String>
+    <x:String x:Key="OneDriveSettingPage">Налаштування OneDrive</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: не вдалося ввійти</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: успішний вхід</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: успішний вихід</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: вхід не виконано</x:String>
+</ResourceDictionary>

@@ -20,9 +20,9 @@
     <x:String x:Key="Name">名前</x:String>
     <x:String x:Key="Artist">アーティスト</x:String>
     <x:String x:Key="Album">アルバム</x:String>
-    <x:String x:Key="Track">曲</x:String>
+    <x:String x:Key="Track">トラック</x:String>
     <x:String x:Key="DiscNo">ディスク番号</x:String>
-    <x:String x:Key="TrackNo">曲番号</x:String>
+    <x:String x:Key="TrackNo">トラック番号</x:String>
     <x:String x:Key="Size">サイズ</x:String>
     <x:String x:Key="Duration">長さ</x:String>
     <x:String x:Key="Year">年</x:String>
@@ -221,7 +221,7 @@
     <x:String x:Key="AlbumPerformers">コラボアーティスト</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
     <x:String x:Key="AlbumUseFirstTrackThumbnail">最初の曲のカバーをアルバムカバーとして使用</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">アルバム内の全曲のカバーをアルバムカバーに置き換え</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">アルバム内の全曲のカバーをアルバムカバーに置き換え</x:String>
     <x:String x:Key="AlbumSyncMetadata">アルバムメタデータをアルバム内の全曲に同期</x:String>
 
     <!--  Artist  -->
@@ -434,9 +434,9 @@
     <x:String x:Key="PlaybackTrackClickActionReplaceQueue">キューを置き換え</x:String>
     <x:String x:Key="PlaybackShuffleExtension">シャッフル再生拡張</x:String>
     <x:String x:Key="PlaybackShuffleByAlbum">アルバムごとにシャッフル</x:String>
-    <x:String x:Key="PlaybackShuffleByAlbumDesc">再生キュー内の曲をまずアルバムごとにグループ化し、その後各グループをランダムに再生します。同一グループ内の曲はディスク番号と曲番号でソートされます</x:String>
+    <x:String x:Key="PlaybackShuffleByAlbumDesc">再生キュー内の曲をまずアルバムごとにグループ化し、その後各グループをランダムに再生します。同一グループ内の曲はディスク番号とトラック番号でソートされます</x:String>
     <x:String x:Key="PlaybackShuffleByArtist">アーティストごとにシャッフル</x:String>
-    <x:String x:Key="PlaybackShuffleByArtistDesc">再生キュー内の曲をまずアーティストごとにグループ化し、その後各グループをランダムに再生します。同一グループ内の曲はアルバム名、ディスク番号、曲番号でソートされます</x:String>
+    <x:String x:Key="PlaybackShuffleByArtistDesc">再生キュー内の曲をまずアーティストごとにグループ化し、その後各グループをランダムに再生します。同一グループ内の曲はアルバム名、ディスク番号、トラック番号でソートされます</x:String>
     <x:String x:Key="PlaybackShuffleByFolder">フォルダーごとにシャッフル</x:String>
     <x:String x:Key="PlaybackShuffleByFolderDesc">再生キュー内の曲をまずフォルダーごとにグループ化し、その後各グループをランダムに再生します</x:String>
     <x:String x:Key="PlaybackPreTrackThreshold">「前へ」を押したときに曲の先頭に戻る再生時間のしきい値</x:String>
@@ -629,6 +629,12 @@
     <x:String x:Key="es-ES">スペイン語</x:String>
     <x:String x:Key="pl-PL">ポーランド語</x:String>
     <x:String x:Key="tr-TR">トルコ語</x:String>
+    <x:String x:Key="it-IT">イタリア語</x:String>
+    <x:String x:Key="uk-UA">ウクライナ語</x:String>
+    <x:String x:Key="vi-VN">ベトナム語</x:String>
+    <x:String x:Key="id-ID">インドネシア語</x:String>
+    <x:String x:Key="th-TH">タイ語</x:String>
+    <x:String x:Key="nl-NL">オランダ語</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">カバーの保存に失敗しました。選択した画像ファイルがサポートされていない可能性があります</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">先に API 名を入力してください</x:String>
     <x:String x:Key="ToastLyricApiAddFail">歌詞 API の追加に失敗しました</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">変数名をコピーしました</x:String>
-    <x:String x:Key="ToastCloudSyncFail">{0} へのデータ同期に失敗しました。エラーコード：{0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">{0} へのデータ同期に失敗しました。エラーコード：{1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">データを {0} に同期しました</x:String>
     <x:String x:Key="ToastCloudRestoreFail">データの復元に失敗しました。エラーコード：{0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">データをローカルに復元しました</x:String>

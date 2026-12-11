@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.id_ID">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">Mencatat riwayat mendengarkan ke Last.fm</x:String>
+    <x:String x:Key="LastfmSettingPage">Pengaturan Last.fm</x:String>
+    <x:String x:Key="LastfmWaitingAuth">Menunggu otorisasi</x:String>
+    <x:String x:Key="LastfmAuthFinished">Otorisasi selesai</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">{0} lagu telah dicatat</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: Gagal masuk</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: Berhasil masuk</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: Berhasil keluar</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: Belum masuk</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">Karena keterbatasan API Last.fm, lagu dengan beberapa artis hanya akan dicatat menggunakan artis pertama</x:String>
+</ResourceDictionary>

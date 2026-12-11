@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.OneDrive.Languages.id_ID">
+    <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
+    <x:String x:Key="OneDrivePluginDesc">Sinkronkan data aplikasi antar perangkat dengan OneDrive</x:String>
+    <x:String x:Key="OneDriveSettingPage">Pengaturan OneDrive</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: Gagal masuk</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: Berhasil masuk</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: Berhasil keluar</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: Belum masuk</x:String>
+</ResourceDictionary>

@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.OneDrive.Languages.vi_VN">
+    <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
+    <x:String x:Key="OneDrivePluginDesc">Đồng bộ dữ liệu ứng dụng giữa các thiết bị với OneDrive</x:String>
+    <x:String x:Key="OneDriveSettingPage">Cài đặt OneDrive</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: Đăng nhập thất bại</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: Đăng nhập thành công</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: Đã đăng xuất</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: Chưa đăng nhập</x:String>
+</ResourceDictionary>

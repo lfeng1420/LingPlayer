@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.th_TH">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">ผสานรวม Rich Presence ของ Discord (ต้องติดตั้งไคลเอนต์ Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">การตั้งค่า Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">รูปแบบรายละเอียด</x:String>
+    <x:String x:Key="DiscordStateFormat">รูปแบบสถานะ</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">ตัวอย่าง Rich Presence:</x:String>
+    <x:String x:Key="DiscordPlaceholders">ตัวยึดตำแหน่ง</x:String>
+    <x:String x:Key="DiscordStateWaiting">กำลังรอ</x:String>
+    <x:String x:Key="DiscordStatePlaying">กำลังเล่น</x:String>
+    <x:String x:Key="DiscordStatePaused">หยุดชั่วคราว</x:String>
+    <x:String x:Key="DiscordStateStopped">หยุดแล้ว</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">เปิดใช้งานบริการโฮสต์รูปภาพ</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">เมื่อเปิดใช้งาน รูปปกเพลงจะถูกอัปโหลดไปยังโฮสต์รูปภาพเพื่อรับลิงก์สำหรับแสดงรูปปกใน Rich Presence เนื่องจากต้องรอให้ลิงก์รูปภาพตอบกลับ Rich Presence จึงอาจรีเฟรชล่าช้า&#xA;เมื่อปิดใช้งาน รูปปกเพลงจะไม่แสดงใน Rich Presence อีกต่อไป</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API โฮสต์รูปภาพ</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">เพิ่ม API โฮสต์รูปภาพ</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">แก้ไข API โฮสต์รูปภาพ</x:String>
+    <x:String x:Key="DiscordApiFileField">ฟิลด์ไฟล์</x:String>
+    <x:String x:Key="DiscordApiResultPath">เส้นทางผลลัพธ์</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">ป้อนสตริงรูปแบบ ตัวยึดตำแหน่งจะถูกแทนที่ด้วยข้อมูลที่เกี่ยวข้องโดยอัตโนมัติเมื่อเล่นเพลง</x:String>
+    <x:String x:Key="TipsDiscordApiList">ลากเพื่อจัดลำดับใหม่ เมื่ออัปโหลดรูปปกเพลง ระบบจะลองใช้ API โฮสต์รูปภาพตามลำดับในรายการจนกว่าจะได้ลิงก์รูปภาพสำเร็จ</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">ป้อนชื่อฟิลด์แบบฟอร์มที่ตรงกับไฟล์ที่อัปโหลด</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">เส้นทางฟิลด์ลิงก์รูปภาพ แยกแต่ละระดับด้วย . เช่น image.url</x:String>
+</ResourceDictionary>

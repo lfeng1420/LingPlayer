@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.vi_VN">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">Ghi nhận lịch sử nghe nhạc lên Last.fm</x:String>
+    <x:String x:Key="LastfmSettingPage">Cài đặt Last.fm</x:String>
+    <x:String x:Key="LastfmWaitingAuth">Đang chờ ủy quyền</x:String>
+    <x:String x:Key="LastfmAuthFinished">Đã ủy quyền xong</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">Đã ghi nhận {0} bài hát</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: Đăng nhập thất bại</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: Đăng nhập thành công</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: Đã đăng xuất</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: Chưa đăng nhập</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">Do giới hạn của API Last.fm, các bài hát có nhiều nghệ sĩ sẽ chỉ được ghi nhận với nghệ sĩ đầu tiên</x:String>
+</ResourceDictionary>

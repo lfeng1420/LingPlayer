@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.OneDrive.Languages.nl_NL">
+    <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
+    <x:String x:Key="OneDrivePluginDesc">Applicatiegegevens synchroniseren tussen apparaten met OneDrive</x:String>
+    <x:String x:Key="OneDriveSettingPage">OneDrive-instellingen</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: Aanmelden mislukt</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: Succesvol aangemeld</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: Succesvol afgemeld</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: Niet aangemeld</x:String>
+</ResourceDictionary>

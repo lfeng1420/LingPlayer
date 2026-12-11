@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.id_ID">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Integrasikan Rich Presence Discord (memerlukan pemasangan klien Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">Pengaturan Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">Format Rincian</x:String>
+    <x:String x:Key="DiscordStateFormat">Format Status</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Pratinjau Rich Presence:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Placeholder</x:String>
+    <x:String x:Key="DiscordStateWaiting">Menunggu</x:String>
+    <x:String x:Key="DiscordStatePlaying">Sedang diputar</x:String>
+    <x:String x:Key="DiscordStatePaused">Dijeda</x:String>
+    <x:String x:Key="DiscordStateStopped">Dihentikan</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Aktifkan layanan hosting gambar</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Jika diaktifkan, sampul lagu diunggah ke hosting gambar untuk mendapatkan tautan gambar guna menampilkan sampul di Rich Presence; karena harus menunggu tautan gambar kembali, Rich Presence dapat dimuat ulang dengan jeda&#xA;Jika dinonaktifkan, sampul lagu tidak lagi ditampilkan di Rich Presence</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API Hosting Gambar</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Tambahkan API hosting gambar</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Edit API hosting gambar</x:String>
+    <x:String x:Key="DiscordApiFileField">Bidang berkas</x:String>
+    <x:String x:Key="DiscordApiResultPath">Jalur hasil</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Masukkan string format. Placeholder akan otomatis diganti dengan informasi yang sesuai saat lagu diputar</x:String>
+    <x:String x:Key="TipsDiscordApiList">Seret untuk menyusun ulang; saat mengunggah sampul lagu, API hosting gambar dicoba sesuai urutan dalam daftar hingga tautan gambar berhasil diperoleh</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Masukkan nama bidang formulir yang sesuai dengan berkas yang diunggah</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Jalur bidang tautan gambar; pisahkan tingkat dengan ., mis. image.url</x:String>
+</ResourceDictionary>

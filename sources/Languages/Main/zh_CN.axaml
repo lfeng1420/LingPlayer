@@ -221,7 +221,7 @@
     <x:String x:Key="AlbumPerformers">合作艺术家</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
     <x:String x:Key="AlbumUseFirstTrackThumbnail">使用第一首歌曲的封面作为专辑封面</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">将专辑内的所有歌曲封面替换为专辑封面</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">将专辑内的所有歌曲封面替换为专辑封面</x:String>
     <x:String x:Key="AlbumSyncMetadata">同步专辑元数据到专辑内的所有歌曲</x:String>
 
     <!--  Artist  -->
@@ -629,6 +629,12 @@
     <x:String x:Key="es-ES">西班牙语</x:String>
     <x:String x:Key="pl-PL">波兰语</x:String>
     <x:String x:Key="tr-TR">土耳其语</x:String>
+    <x:String x:Key="it-IT">意大利语</x:String>
+    <x:String x:Key="uk-UA">乌克兰语</x:String>
+    <x:String x:Key="vi-VN">越南语</x:String>
+    <x:String x:Key="id-ID">印度尼西亚语</x:String>
+    <x:String x:Key="th-TH">泰语</x:String>
+    <x:String x:Key="nl-NL">荷兰语</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">保存封面失败，选择的图片文件可能不受支持</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">需要先填写接口名称</x:String>
     <x:String x:Key="ToastLyricApiAddFail">添加歌词接口失败</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">已复制变量名</x:String>
-    <x:String x:Key="ToastCloudSyncFail">同步数据至 {0} 失败，错误码：{0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">同步数据至 {0} 失败，错误码：{1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">已同步数据至 {0}</x:String>
     <x:String x:Key="ToastCloudRestoreFail">恢复数据失败，错误码：{0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">已恢复数据至本地</x:String>

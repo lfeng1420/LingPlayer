@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.OneDrive.Languages.it_IT">
+    <x:String x:Key="OneDrivePluginName">OneDrive</x:String>
+    <x:String x:Key="OneDrivePluginDesc">Sincronizza i dati dell'applicazione tra i dispositivi con OneDrive</x:String>
+    <x:String x:Key="OneDriveSettingPage">Impostazioni di OneDrive</x:String>
+    <x:String x:Key="ToastOneDriveLoginFail">OneDrive: accesso non riuscito</x:String>
+    <x:String x:Key="ToastOneDriveLoginSucc">OneDrive: accesso riuscito</x:String>
+    <x:String x:Key="ToastOneDriveLogout">OneDrive: disconnessione riuscita</x:String>
+    <x:String x:Key="ToastOneDriveNoAccount">OneDrive: non connesso</x:String>
+</ResourceDictionary>

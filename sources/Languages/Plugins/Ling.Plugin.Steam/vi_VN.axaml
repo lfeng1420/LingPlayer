@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Steam.Languages.vi_VN">
+    <x:String x:Key="SteamPluginName">Steam</x:String>
+    <x:String x:Key="SteamPluginDesc">Tích hợp Rich Presence, số liệu thống kê và thành tích của Steam</x:String>
+    <x:String x:Key="SteamSettingPage">Cài đặt Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Hiển thị thông tin bài hát hiện tại trong Rich Presence</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Khi được bật, thông tin bài hát sẽ được tạo theo định dạng Rich Presence và hiển thị trong Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormat">Định dạng Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormatDesc">Đặt định dạng Rich Presence hiển thị trong danh sách bạn bè</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Nhập chuỗi định dạng. Biến giữ chỗ sẽ được tự động thay thế bằng thông tin tương ứng khi phát nhạc</x:String>
+    <x:String x:Key="SteamRichPresencePreview">Xem trước Rich Presence:</x:String>
+    <x:String x:Key="SteamPlaceholders">Biến giữ chỗ</x:String>
+    <x:String x:Key="SteamSyncStatistics">Đồng bộ số liệu thống kê lên Steam</x:String>
+    <x:String x:Key="SteamSyncStatisticsDesc">Khi tắt, không thể mở khóa thành tích Steam</x:String>
+</ResourceDictionary>

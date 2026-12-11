@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Discord.Languages.vi_VN">
+    <x:String x:Key="DiscordPluginName">Discord</x:String>
+    <x:String x:Key="DiscordPluginDesc">Tích hợp Rich Presence của Discord (cần cài đặt ứng dụng Discord)</x:String>
+    <x:String x:Key="DiscordSettingPage">Cài đặt Discord</x:String>
+    <x:String x:Key="DiscordDetailFormat">Định dạng chi tiết</x:String>
+    <x:String x:Key="DiscordStateFormat">Định dạng trạng thái</x:String>
+    <x:String x:Key="DiscordRichPresencePreview">Xem trước Rich Presence:</x:String>
+    <x:String x:Key="DiscordPlaceholders">Biến giữ chỗ</x:String>
+    <x:String x:Key="DiscordStateWaiting">Đang chờ</x:String>
+    <x:String x:Key="DiscordStatePlaying">Đang phát</x:String>
+    <x:String x:Key="DiscordStatePaused">Đã tạm dừng</x:String>
+    <x:String x:Key="DiscordStateStopped">Đã dừng</x:String>
+    <x:String x:Key="DiscordEnableImageHosting">Bật dịch vụ lưu trữ hình ảnh</x:String>
+    <x:String x:Key="DiscordEnableImageHostingDesc">Khi được bật, ảnh bìa bài hát sẽ được tải lên dịch vụ lưu trữ hình ảnh để lấy liên kết hiển thị trong Rich Presence; vì phải chờ liên kết hình ảnh trả về, Rich Presence có thể làm mới với độ trễ&#xA;Khi tắt, ảnh bìa bài hát sẽ không còn hiển thị trong Rich Presence</x:String>
+    <x:String x:Key="DiscordImageHostingAPI">API lưu trữ hình ảnh</x:String>
+    <x:String x:Key="DiscordImageHostingAPINew">Thêm API lưu trữ hình ảnh</x:String>
+    <x:String x:Key="DiscordImageHostingAPIEdit">Chỉnh sửa API lưu trữ hình ảnh</x:String>
+    <x:String x:Key="DiscordApiFileField">Trường tệp</x:String>
+    <x:String x:Key="DiscordApiResultPath">Đường dẫn kết quả</x:String>
+    <x:String x:Key="TipsDiscordRichPresenceFormat">Nhập chuỗi định dạng. Biến giữ chỗ sẽ được tự động thay thế bằng thông tin tương ứng khi phát nhạc</x:String>
+    <x:String x:Key="TipsDiscordApiList">Kéo để sắp xếp lại; khi tải ảnh bìa bài hát lên, các API lưu trữ hình ảnh sẽ được thử theo thứ tự trong danh sách cho đến khi lấy được liên kết hình ảnh</x:String>
+    <x:String x:Key="TipsDiscordApiFileField">Nhập tên trường biểu mẫu tương ứng với tệp đã tải lên</x:String>
+    <x:String x:Key="TipsDiscordApiResultPath">Đường dẫn trường liên kết hình ảnh; phân cấp bằng dấu ., ví dụ: image.url</x:String>
+</ResourceDictionary>

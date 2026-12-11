@@ -29,7 +29,7 @@
     <x:String x:Key="Genre">Tür</x:String>
     <x:String x:Key="AddTime">Ekleme zamanı</x:String>
     <x:String x:Key="ModifyTime">Değiştirme zamanı</x:String>
-    <x:String x:Key="TrackNum">Parça sayısı</x:String>
+    <x:String x:Key="TrackNum">Şarkı sayısı</x:String>
     <x:String x:Key="AlbumNum">Albüm sayısı</x:String>
     <x:String x:Key="Current">Geçerli</x:String>
     <x:String x:Key="Choices">Kullanılabilir</x:String>
@@ -68,7 +68,7 @@
     <x:String x:Key="Heavy">Ağır</x:String>
     <x:String x:Key="LineSpacing">Satır aralığı</x:String>
     <x:String x:Key="Edit">Düzenle</x:String>
-    <x:String x:Key="TrackId">Parça ID</x:String>
+    <x:String x:Key="TrackId">Şarkı ID</x:String>
     <x:String x:Key="Path">Yol</x:String>
     <x:String x:Key="MimeType">Biçim</x:String>
     <x:String x:Key="FileSize">Dosya boyutu</x:String>
@@ -170,7 +170,7 @@
     <x:String x:Key="FolderPage">Klasörler</x:String>
     <x:String x:Key="PlaylistPage">Çalma listeleri</x:String>
     <x:String x:Key="PlaylistDetailPage">Çalma listesi</x:String>
-    <x:String x:Key="TrackPage">Parçalar</x:String>
+    <x:String x:Key="TrackPage">Şarkılar</x:String>
     <x:String x:Key="TrackFavoritePage">Favoriler</x:String>
     <x:String x:Key="TrackRecentPage">Son çalınanlar</x:String>
     <x:String x:Key="GenrePage">Türler</x:String>
@@ -187,7 +187,7 @@
     <x:String x:Key="AdvancedSettingPage">Gelişmiş</x:String>
     <x:String x:Key="AboutSettingPage">Hakkında</x:String>
     <x:String x:Key="AboutSettingLicensePage">Açık Kaynak Lisansları</x:String>
-    <x:String x:Key="StatTrackPage">Parça Sıralaması</x:String>
+    <x:String x:Key="StatTrackPage">Şarkı Sıralaması</x:String>
     <x:String x:Key="StatAlbumPage">Albüm Sıralaması</x:String>
     <x:String x:Key="StatArtistPage">Sanatçı Sıralaması</x:String>
     <x:String x:Key="ImageCornerSettingPage">Resim köşe yuvarlaklığı</x:String>
@@ -195,8 +195,8 @@
     <x:String x:Key="CloudSettingPage">Senkronizasyon ve Geri Yükleme</x:String>
 
     <!--  Track  -->
-    <x:String x:Key="TrackInfo">Parça bilgisi</x:String>
-    <x:String x:Key="TrackNumDesc">{0} parça</x:String>
+    <x:String x:Key="TrackInfo">Şarkı bilgisi</x:String>
+    <x:String x:Key="TrackNumDesc">{0} şarkı</x:String>
     <x:String x:Key="TrackRevealInExplorer">Gezginde göster</x:String>
     <x:String x:Key="TrackPlaySelection">Seçimi oynat</x:String>
     <x:String x:Key="TrackAddToPlaylist">Çalma listesine ekle</x:String>
@@ -220,27 +220,27 @@
     <x:String x:Key="AlbumArtists">Albüm sanatçıları</x:String>
     <x:String x:Key="AlbumPerformers">Konuk sanatçılar</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
-    <x:String x:Key="AlbumUseFirstTrackThumbnail">İlk parçanın kapağını albüm kapağı olarak kullan</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Tüm parçaların kapağını albüm kapağıyla değiştir</x:String>
-    <x:String x:Key="AlbumSyncMetadata">Albüm meta verilerini tüm parçalarla senkronize et</x:String>
+    <x:String x:Key="AlbumUseFirstTrackThumbnail">İlk şarkının kapağını albüm kapağı olarak kullan</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">Tüm şarkıların kapağını albüm kapağıyla değiştir</x:String>
+    <x:String x:Key="AlbumSyncMetadata">Albüm meta verilerini tüm şarkılarla senkronize et</x:String>
 
     <!--  Artist  -->
     <x:String x:Key="ArtistUnknown">Bilinmeyen sanatçı</x:String>
     <x:String x:Key="ArtistEditTitle">Sanatçıyı düzenle</x:String>
     <x:String x:Key="ArtistIntro">Sanatçı hakkında</x:String>
     <x:String x:Key="ArtistIntroEmpty">Açıklama yok.</x:String>
-    <x:String x:Key="ArtistPlayAlbums">Bu sanatçının albümlerindeki tüm parçaları çal</x:String>
-    <x:String x:Key="ArtistAddAlbumsToQueue">Bu sanatçının albümlerindeki tüm parçaları kuyruğa ekle</x:String>
-    <x:String x:Key="ArtistAddAlbumsToPlaylist">Bu sanatçının albümlerindeki tüm parçaları listeye ekle</x:String>
-    <x:String x:Key="ArtistPlayTracks">Bu sanatçının tüm parçalarını çal</x:String>
-    <x:String x:Key="ArtistAddTracksToQueue">Bu sanatçının tüm parçalarını kuyruğa ekle</x:String>
-    <x:String x:Key="ArtistAddTracksToPlaylist">Bu sanatçının tüm parçalarını listeye ekle</x:String>
-    <x:String x:Key="ArtistPlaySelectedAlbums">Seçili sanatçıların albümlerindeki tüm parçaları çal</x:String>
-    <x:String x:Key="ArtistAddSelectedAlbumsToQueue">Seçili sanatçıların albümlerindeki tüm parçaları kuyruğa ekle</x:String>
-    <x:String x:Key="ArtistAddSelectedAlbumsToPlaylist">Seçili sanatçıların albümlerindeki tüm parçaları listeye ekle</x:String>
-    <x:String x:Key="ArtistPlaySelectedTracks">Seçili sanatçıların tüm parçalarını çal</x:String>
-    <x:String x:Key="ArtistAddSelectedTracksToQueue">Seçili sanatçıların tüm parçalarını kuyruğa ekle</x:String>
-    <x:String x:Key="ArtistAddSelectedTracksToPlaylist">Seçili sanatçıların tüm parçalarını listeye ekle</x:String>
+    <x:String x:Key="ArtistPlayAlbums">Bu sanatçının albümlerindeki tüm şarkıları çal</x:String>
+    <x:String x:Key="ArtistAddAlbumsToQueue">Bu sanatçının albümlerindeki tüm şarkıları kuyruğa ekle</x:String>
+    <x:String x:Key="ArtistAddAlbumsToPlaylist">Bu sanatçının albümlerindeki tüm şarkıları listeye ekle</x:String>
+    <x:String x:Key="ArtistPlayTracks">Bu sanatçının tüm şarkılarını çal</x:String>
+    <x:String x:Key="ArtistAddTracksToQueue">Bu sanatçının tüm şarkılarını kuyruğa ekle</x:String>
+    <x:String x:Key="ArtistAddTracksToPlaylist">Bu sanatçının tüm şarkılarını listeye ekle</x:String>
+    <x:String x:Key="ArtistPlaySelectedAlbums">Seçili sanatçıların albümlerindeki tüm şarkıları çal</x:String>
+    <x:String x:Key="ArtistAddSelectedAlbumsToQueue">Seçili sanatçıların albümlerindeki tüm şarkıları kuyruğa ekle</x:String>
+    <x:String x:Key="ArtistAddSelectedAlbumsToPlaylist">Seçili sanatçıların albümlerindeki tüm şarkıları listeye ekle</x:String>
+    <x:String x:Key="ArtistPlaySelectedTracks">Seçili sanatçıların tüm şarkılarını çal</x:String>
+    <x:String x:Key="ArtistAddSelectedTracksToQueue">Seçili sanatçıların tüm şarkılarını kuyruğa ekle</x:String>
+    <x:String x:Key="ArtistAddSelectedTracksToPlaylist">Seçili sanatçıların tüm şarkılarını listeye ekle</x:String>
 
     <!--  Genre  -->
     <x:String x:Key="GenreUnknown">Bilinmeyen tür</x:String>
@@ -253,23 +253,23 @@
     <x:String x:Key="PlaylistExport">Çalma listesini dışa aktar</x:String>
     <x:String x:Key="PlaylistsExportPath">Dışa aktarma yolu: {0}</x:String>
     <x:String x:Key="PlaylistExportSummary">Dışa aktarma özeti</x:String>
-    <x:String x:Key="PlaylistExportFile">Parça listesini dışa aktar</x:String>
-    <x:String x:Key="PlaylistExportTrackFiles">Parça dosyalarını dışa aktar</x:String>
-    <x:String x:Key="PlaylistExportTrackFilesStageGathering">Çalma listesindeki parçalar toplanıyor</x:String>
-    <x:String x:Key="PlaylistExportTrackFilesStageCopying">Parça dosyaları kopyalanıyor</x:String>
-    <x:String x:Key="PlaylistExportTrackFilesStageDone">Parça dosyaları dışa aktarımı tamamlandı</x:String>
+    <x:String x:Key="PlaylistExportFile">Şarkı listesini dışa aktar</x:String>
+    <x:String x:Key="PlaylistExportTrackFiles">Şarkı dosyalarını dışa aktar</x:String>
+    <x:String x:Key="PlaylistExportTrackFilesStageGathering">Çalma listesindeki şarkılar toplanıyor</x:String>
+    <x:String x:Key="PlaylistExportTrackFilesStageCopying">Şarkı dosyaları kopyalanıyor</x:String>
+    <x:String x:Key="PlaylistExportTrackFilesStageDone">Şarkı dosyaları dışa aktarımı tamamlandı</x:String>
     <x:String x:Key="PlaylistAutoGenThumbnail">Kapak otomatik oluştur</x:String>
-    <x:String x:Key="PlaylistAutoGenThumbnailDesc">Etkinleştirildiğinde, çalma listesi kapağı ilk dört parçanın kapağından oluşturulur ve bu parçalar değiştiğinde otomatik olarak güncellenir</x:String>
+    <x:String x:Key="PlaylistAutoGenThumbnailDesc">Etkinleştirildiğinde, çalma listesi kapağı ilk dört şarkının kapağından oluşturulur ve bu şarkılar değiştiğinde otomatik olarak güncellenir</x:String>
 
     <!--  Folder  -->
     <x:String x:Key="FolderNumDesc">{0}</x:String>
-    <x:String x:Key="FolderInCurrentTracks">Geçerli klasördeki parçalar</x:String>
+    <x:String x:Key="FolderInCurrentTracks">Geçerli klasördeki şarkılar</x:String>
     <x:String x:Key="FolderAddToExcludeList">Hariç tutma listesine ekle</x:String>
 
     <!--  Statistics  -->
     <x:String x:Key="StatPlayTime">Oynatma süresi</x:String>
-    <x:String x:Key="StatPlayTrackNum">Çalınan parçalar</x:String>
-    <x:String x:Key="StatSkipTrackNum">Atlanan parçalar</x:String>
+    <x:String x:Key="StatPlayTrackNum">Çalınan şarkılar</x:String>
+    <x:String x:Key="StatSkipTrackNum">Atlanan şarkılar</x:String>
     <x:String x:Key="StatTimePeriod">Dönem istatistikleri</x:String>
     <x:String x:Key="StatLibrary">Kitaplık istatistikleri</x:String>
     <x:String x:Key="StatNoData">Veri yok</x:String>
@@ -302,7 +302,7 @@
     <x:String x:Key="CloudSettingDesc">Otomatik senkronizasyon, maksimum dosya sayısı, otomatik geri yükleme</x:String>
     <x:String x:Key="AdvancedSettingDesc">Çöp toplama</x:String>
     <x:String x:Key="AboutSettingDesc">Sürüm, hata bildirimi, günlük önbelleği</x:String>
-    <x:String x:Key="LibraryExcludeBelowDurationTracks">Ayarlanan sürenin altındaki parçaları hariç tut</x:String>
+    <x:String x:Key="LibraryExcludeBelowDurationTracks">Ayarlanan sürenin altındaki şarkıları hariç tut</x:String>
     <x:String x:Key="LibraryScanNow">Şimdi tara</x:String>
     <x:String x:Key="LibraryFullScan">Tam tarama</x:String>
     <x:String x:Key="LibraryFullScanDesc">Etkinleştirildiğinde tarama dosya değişikliği kontrolünü atlar ve tüm müzik dosyalarını zorla yeniden okur&#xA;Meta verilerin değiştiği ancak dosya değişikliklerinin algılanmadığı durumlar için uygundur</x:String>
@@ -310,13 +310,13 @@
     <x:String x:Key="LibraryExcludedFolders">Hariç tutulan klasörler</x:String>
     <x:String x:Key="LibraryScanOptions">Tarama seçenekleri</x:String>
     <x:String x:Key="LibrarySeparators">Ayraçlar</x:String>
-    <x:String x:Key="LibrarySeparatorsDesc">Parça bilgilerindeki birden çok sanatçı ve türü ayrıştırmak için kullanılır</x:String>
+    <x:String x:Key="LibrarySeparatorsDesc">Şarkı bilgilerindeki birden çok sanatçı ve türü ayrıştırmak için kullanılır</x:String>
     <x:String x:Key="LibraryUseArtistsAsAlbumArtists">Albüm sanatçısı olmadığında sanatçıyı kullan</x:String>
-    <x:String x:Key="LibraryUseArtistsAsAlbumArtistsDesc">Etkinleştirildiğinde, parçanın albüm sanatçısı eksikse sanatçısı otomatik olarak albüm sanatçısı olarak kullanılır</x:String>
+    <x:String x:Key="LibraryUseArtistsAsAlbumArtistsDesc">Etkinleştirildiğinde, şarkının albüm sanatçısı eksikse sanatçısı otomatik olarak albüm sanatçısı olarak kullanılır</x:String>
     <x:String x:Key="LibraryPickArtistAsAlbumArtistNum">Seçilecek albüm sanatçısı sayısı</x:String>
-    <x:String x:Key="LibraryPickArtistAsAlbumArtistNumDesc">Albüm sanatçısı eksik olduğunda, sanatçılar albümdeki parçalarda görünme sıklıklarına göre çoktan aza sıralanır ve belirtilen sayı albümün sanatçıları olarak seçilir&#xA;0 olarak ayarlandığında tüm sanatçılar seçilir</x:String>
-    <x:String x:Key="LibraryAlbumTracksRequireSameYear">Parçalar farklı yıllara sahipse birden fazla albüm oluştur</x:String>
-    <x:String x:Key="LibraryAlbumTracksRequireSameYearDesc">Etkinleştirildiğinde, bir albümdeki parçaların yılları farklıysa yıla göre aynı adlı birden fazla albüme ayrılır</x:String>
+    <x:String x:Key="LibraryPickArtistAsAlbumArtistNumDesc">Albüm sanatçısı eksik olduğunda, sanatçılar albümdeki şarkılarda görünme sıklıklarına göre çoktan aza sıralanır ve belirtilen sayı albümün sanatçıları olarak seçilir&#xA;0 olarak ayarlandığında tüm sanatçılar seçilir</x:String>
+    <x:String x:Key="LibraryAlbumTracksRequireSameYear">Şarkılar farklı yıllara sahipse birden fazla albüm oluştur</x:String>
+    <x:String x:Key="LibraryAlbumTracksRequireSameYearDesc">Etkinleştirildiğinde, bir albümdeki şarkıların yılları farklıysa yıla göre aynı adlı birden fazla albüme ayrılır</x:String>
     <x:String x:Key="LibraryScanThreads">Tarama iş parçacığı sayısı</x:String>
     <x:String x:Key="LibraryScanThreadsDesc">Müzik dosyaları taranırken kullanılacak iş parçacığı sayısı&#xA;Yüksek değerler taramayı hızlandırır ancak daha fazla CPU kullanır</x:String>
     <x:String x:Key="Theme">Tema</x:String>
@@ -348,13 +348,13 @@
     <x:String x:Key="TitleBarButtonsDesc">Tema, Tam ekran, Mini pencere</x:String>
     <x:String x:Key="TrayMenu">Kapatırken tepsiye küçült</x:String>
     <x:String x:Key="TrayMenuDesc">Devre dışı bırakılırsa, ana pencere kapatıldığında uygulama kapanır</x:String>
-    <x:String x:Key="TaskbarTitle">Görev çubuğunda geçerli parçayı göster</x:String>
+    <x:String x:Key="TaskbarTitle">Görev çubuğunda geçerli şarkıyı göster</x:String>
     <x:String x:Key="TaskbarTitleDesc">Varsayılan biçim: Başlık - Sanatçı(lar)</x:String>
     <x:String x:Key="ImageCornerStrength">Resim köşe yuvarlaklığı</x:String>
     <x:String x:Key="ImageCornerStrengthDesc">Kapak ve sanatçı resimlerinin köşe yuvarlaklığını özelleştirin</x:String>
     <x:String x:Key="ImageCornerStrengthTips">Daha düşük = daha keskin, daha yüksek = daha yuvarlak</x:String>
     <x:String x:Key="ImageCornerStrengthSmall">Küçük resim köşe yuvarlaklığı</x:String>
-    <x:String x:Key="ImageCornerStrengthSmallDesc">Parçalar, albümler (liste görünümü), oynatma kontrolleri</x:String>
+    <x:String x:Key="ImageCornerStrengthSmallDesc">Şarkılar, albümler (liste görünümü), oynatma kontrolleri</x:String>
     <x:String x:Key="ImageCornerStrengthMedium">Orta resim köşe yuvarlaklığı</x:String>
     <x:String x:Key="ImageCornerStrengthMediumDesc">Albümler (ızgara görünümü), albüm/sanatçı düzenleme</x:String>
     <x:String x:Key="ImageCornerStrengthLarge">Büyük resim köşe yuvarlaklığı</x:String>
@@ -370,7 +370,7 @@
     <x:String x:Key="MainNavOpenPaneLength">Gezinme menüsü genişliği</x:String>
     <x:String x:Key="MainNavOpenPaneLengthDesc">Gezinme menüsü açıkken panel genişliğini ayarlar</x:String>
     <x:String x:Key="PlayingPage">Oynatma sayfası</x:String>
-    <x:String x:Key="TrackCover">Parça kapağı</x:String>
+    <x:String x:Key="TrackCover">Şarkı kapağı</x:String>
     <x:String x:Key="GradientFlow">Dinamik gradyan</x:String>
     <x:String x:Key="MainWallpaper">Ana pencere duvar kağıdı</x:String>
     <x:String x:Key="WallpaperOpacity">Duvar kağıdı opaklığı</x:String>
@@ -394,7 +394,7 @@
     <x:String x:Key="EffectFadingOutTime">Yumuşak çıkış süresi</x:String>
     <x:String x:Key="EffectFadingPlayPause">Oynat / Duraklat</x:String>
     <x:String x:Key="EffectFadingSeek">Sarma</x:String>
-    <x:String x:Key="EffectFadingManualTrackChange">Manuel parça değişimi</x:String>
+    <x:String x:Key="EffectFadingManualTrackChange">Manuel şarkı değişimi</x:String>
     <x:String x:Key="EffectFadingCrossfade">Crossfade</x:String>
     <x:String x:Key="EffectReplayGain">Replay Gain</x:String>
     <x:String x:Key="EffectReplayGainDesc">Etkinleştirildiğinde, ses dosyalarına gömülü Replay Gain etiketlerine göre oynatma sesini otomatik ayarlar&#xA;Ses dosyalarında Replay Gain etiketleri gereklidir</x:String>
@@ -428,19 +428,19 @@
     <x:String x:Key="AndroidMediaButtonEventDesc">Medya düğmeleriyle oynatmayı kontrol et (örn. kulaklık düğmeleri)</x:String>
     <x:String x:Key="AndroidAudioFocus">Ses odağını devral</x:String>
     <x:String x:Key="AndroidAudioFocusDesc">Diğer uygulamalarla aynı anda çalmaz. Sistem kısıtlamaları nedeniyle çalışmayabilir</x:String>
-    <x:String x:Key="PlaybackTrackClickAction">Parça tıklama eylemi</x:String>
-    <x:String x:Key="PlaybackTrackClickActionDesc">Listedeki parçalara tıklarken çalmanın yanında yapılacak ek eylem</x:String>
+    <x:String x:Key="PlaybackTrackClickAction">Şarkı tıklama eylemi</x:String>
+    <x:String x:Key="PlaybackTrackClickActionDesc">Listedeki şarkılara tıklarken çalmanın yanında yapılacak ek eylem</x:String>
     <x:String x:Key="PlaybackTrackClickActionAddToNext">Sonrakine ekle</x:String>
     <x:String x:Key="PlaybackTrackClickActionReplaceQueue">Kuyruğu değiştir</x:String>
     <x:String x:Key="PlaybackShuffleExtension">Gelişmiş karışık oynatma</x:String>
     <x:String x:Key="PlaybackShuffleByAlbum">Albüme göre karıştır</x:String>
-    <x:String x:Key="PlaybackShuffleByAlbumDesc">Albüme göre grupla ve grupları karıştır. Grup içinde disk ve parça numarasına göre sıralanır</x:String>
+    <x:String x:Key="PlaybackShuffleByAlbumDesc">Şarkıları albüme göre grupla ve grupları karıştır. Grup içinde disk ve parça numarasına göre sıralanır</x:String>
     <x:String x:Key="PlaybackShuffleByArtist">Sanatçıya göre karıştır</x:String>
-    <x:String x:Key="PlaybackShuffleByArtistDesc">Sanatçıya göre grupla ve grupları karıştır. Grup içinde albüm, disk ve parçaya göre sıralanır</x:String>
+    <x:String x:Key="PlaybackShuffleByArtistDesc">Şarkıları sanatçıya göre grupla ve grupları karıştır. Grup içinde albüm, disk ve parçaya göre sıralanır</x:String>
     <x:String x:Key="PlaybackShuffleByFolder">Klasöre göre karıştır</x:String>
     <x:String x:Key="PlaybackShuffleByFolderDesc">Klasöre göre grupla ve grupları karıştır</x:String>
-    <x:String x:Key="PlaybackPreTrackThreshold">Önceki düğmesine tıklandığında parçanın başına dönmek için oynatma süresi eşiği</x:String>
-    <x:String x:Key="PlaybackPreTrackThresholdDesc">Oynatma, ayarlanan süreyi aştığında "Önceki" düğmesine tıklamak parçanın başlangıç konumuna (yani 00:00) döner&#xA;Aksi takdirde veya ayarlanan süre 0 olduğunda, önceki parçaya geçilir</x:String>
+    <x:String x:Key="PlaybackPreTrackThreshold">Önceki düğmesine tıklandığında şarkının başına dönmek için oynatma süresi eşiği</x:String>
+    <x:String x:Key="PlaybackPreTrackThresholdDesc">Oynatma, ayarlanan süreyi aştığında "Önceki" düğmesine tıklamak şarkının başlangıç konumuna (yani 00:00) döner&#xA;Aksi takdirde veya ayarlanan süre 0 olduğunda, önceki şarkıya geçilir</x:String>
     <x:String x:Key="CloudSync">Senkronize et</x:String>
     <x:String x:Key="CloudSyncNow">Şimdi senkronize et</x:String>
     <x:String x:Key="CloudSyncAutoInterval">Otomatik senkronizasyon aralığı</x:String>
@@ -456,7 +456,7 @@
     <x:String x:Key="CloudFiles">Dosya listesi</x:String>
     <x:String x:Key="CloudFilesDesc">Bulut dosyalarını görüntüleyin veya buluttan dosya indirip yerel olarak geri yükleyin</x:String>
     <x:String x:Key="CloudFileNum">{0} dosya</x:String>
-    <x:String x:Key="CloudFileDesc">Albüm: {0} / Sanatçı: {1} / Çalma listesi: {2} / Favoriler: {3} / Oynatma kuyruğu: {4} / Son oynatılanlar: {5} / Toplam oynatma süresi: {6} / Oynatılan parça sayısı: {7} / Ayarlar: {8} / EQ ayarı: {9} / Yankı ayarı: {10}</x:String>
+    <x:String x:Key="CloudFileDesc">Albüm: {0} / Sanatçı: {1} / Çalma listesi: {2} / Favoriler: {3} / Oynatma kuyruğu: {4} / Son oynatılanlar: {5} / Toplam oynatma süresi: {6} / Oynatılan şarkı sayısı: {7} / Ayarlar: {8} / EQ ayarı: {9} / Yankı ayarı: {10}</x:String>
     <x:String x:Key="CloudFileNameCheckAvailable">Kullanılabilirliği kontrol et</x:String>
     <x:String x:Key="AdvancedTriggerGCAfterSwitchPage">Sayfa değiştirdikten sonra GC'yi tetikle&#xA;0 olarak ayarlandığında bulutta saklanan dosya sayısı sınırlanmaz</x:String>
     <x:String x:Key="AdvancedTriggerGCAfterSwitchPageDesc">Etkinleştirildiğinde, bellek boşaltmak için sayfa değişiminden sonra çöp toplamayı tetikler&#xA;GC iş parçacıklarını duraklattığından, oynatmada takılma olması durumunda bu seçenek devre dışı bırakılmalıdır</x:String>
@@ -501,8 +501,8 @@
     <x:String x:Key="MiniWindowOverlayOpacityDesc">Metin okunabilirliğini artırmak için</x:String>
     <x:String x:Key="MiniWindowShowInTaskbar">Görev çubuğunda göster</x:String>
     <x:String x:Key="SleepTimer">Uyku zamanlayıcısı</x:String>
-    <x:String x:Key="SleepTimerExtendToTrackEnd">Zamanlayıcıyı geçerli parça bitene kadar uzat</x:String>
-    <x:String x:Key="SleepTimerExtendToTrackEndDesc">Uzatma etkinleştiğinde geri sayımın önünde "+" işareti görünür, örn.: +01:50&#xA;Zamanlayıcı zaten uzatılmışsa, parça değiştirmek onu otomatik olarak o parça bitene kadar yeniden uzatır</x:String>
+    <x:String x:Key="SleepTimerExtendToTrackEnd">Zamanlayıcıyı geçerli şarkı bitene kadar uzat</x:String>
+    <x:String x:Key="SleepTimerExtendToTrackEndDesc">Uzatma etkinleştiğinde geri sayımın önünde "+" işareti görünür, örn.: +01:50&#xA;Zamanlayıcı zaten uzatılmışsa, şarkı değiştirmek onu otomatik olarak o şarkı bitene kadar yeniden uzatır</x:String>
     <x:String x:Key="SleepTimerStart">Zamanlayıcıyı başlat</x:String>
     <x:String x:Key="SleepTimerStop">Zamanlayıcıyı durdur</x:String>
 
@@ -513,23 +513,23 @@
     <x:String x:Key="OpenFileDialogTitle">Bir dosya seçin</x:String>
     <x:String x:Key="OpenSaveFileDialogTitle">Kayıt konumunu seçin</x:String>
     <x:String x:Key="FolderExcludeConfirmTitle">Hariç tutma listesine ekle</x:String>
-    <x:String x:Key="FolderExcludeConfirmContent">Bu klasör hariç tutma listesine eklensin mi? Bu klasördeki veya alt klasörlerindeki parçalar kitaplıktan kaldırılacak. Dosyalar silinmez.&#xA;{0}</x:String>
+    <x:String x:Key="FolderExcludeConfirmContent">Bu klasör hariç tutma listesine eklensin mi? Bu klasördeki veya alt klasörlerindeki şarkılar kitaplıktan kaldırılacak. Dosyalar silinmez.&#xA;{0}</x:String>
     <x:String x:Key="PlaylistDeleteTitle">Çalma listesini sil</x:String>
     <x:String x:Key="PlaylistDeleteContent">Bu çalma listesi kalıcı olarak silinsin mi? Bu işlem geri alınamaz.&#xA;{0}</x:String>
-    <x:String x:Key="PlaylistTrackRemoveTitle">Parçayı kaldır</x:String>
-    <x:String x:Key="PlaylistTrackRemoveContent">{1} parçası {0} listesinden kaldırılsın mı?</x:String>
-    <x:String x:Key="PlaylistTracksRemoveTitle">Birden çok parçayı kaldır</x:String>
-    <x:String x:Key="PlaylistTracksRemoveContent">Seçili parçalar {0} listesinden kaldırılsın mı?</x:String>
-    <x:String x:Key="TrackRemoveTitle">Parçayı kaldır</x:String>
-    <x:String x:Key="TrackRemoveContent">{0} parçası kitaplıktan kaldırılsın mı? Dosya silinmez.</x:String>
-    <x:String x:Key="TracksRemoveTitle">Birden çok parçayı kaldır</x:String>
-    <x:String x:Key="TracksRemoveContent">Seçili parçalar kitaplıktan kaldırılsın mı? Dosyalar silinmez.</x:String>
+    <x:String x:Key="PlaylistTrackRemoveTitle">Şarkıyı kaldır</x:String>
+    <x:String x:Key="PlaylistTrackRemoveContent">{1} şarkısı {0} listesinden kaldırılsın mı?</x:String>
+    <x:String x:Key="PlaylistTracksRemoveTitle">Birden çok şarkıyı kaldır</x:String>
+    <x:String x:Key="PlaylistTracksRemoveContent">Seçili şarkılar {0} listesinden kaldırılsın mı?</x:String>
+    <x:String x:Key="TrackRemoveTitle">Şarkıyı kaldır</x:String>
+    <x:String x:Key="TrackRemoveContent">{0} şarkısı kitaplıktan kaldırılsın mı? Dosya silinmez.</x:String>
+    <x:String x:Key="TracksRemoveTitle">Birden çok şarkıyı kaldır</x:String>
+    <x:String x:Key="TracksRemoveContent">Seçili şarkılar kitaplıktan kaldırılsın mı? Dosyalar silinmez.</x:String>
     <x:String x:Key="AlbumRemoveTitle">Albümü sil</x:String>
     <x:String x:Key="AlbumRemoveContent">{0} albümü kalıcı olarak silinsin mi? Tüm düzenlemeler kaybolur.</x:String>
     <x:String x:Key="ArtistRemoveTitle">Sanatçıyı sil</x:String>
     <x:String x:Key="ArtistRemoveContent">{0} sanatçısı kalıcı olarak silinsin mi? Tüm düzenlemeler kaybolur.</x:String>
-    <x:String x:Key="TrackScanTitle">Parçaları tara</x:String>
-    <x:String x:Key="TrackEditTitle">Parça meta verilerini düzenle</x:String>
+    <x:String x:Key="TrackScanTitle">Şarkıları tara</x:String>
+    <x:String x:Key="TrackEditTitle">Şarkı meta verilerini düzenle</x:String>
     <x:String x:Key="AlbumEditTitle">Albüm meta verilerini düzenle</x:String>
     <x:String x:Key="NoticeTitle">📢 Önemli değişiklikler</x:String>
     <x:String x:Key="TaskDialogTitle">Görevler</x:String>
@@ -545,8 +545,8 @@
     <x:String x:Key="Exit">Çıkış</x:String>
     <x:String x:Key="Play">Oynat</x:String>
     <x:String x:Key="Pause">Duraklat</x:String>
-    <x:String x:Key="PreTrack">Önceki parça</x:String>
-    <x:String x:Key="NextTrack">Sonraki parça</x:String>
+    <x:String x:Key="PreTrack">Önceki şarkı</x:String>
+    <x:String x:Key="NextTrack">Sonraki şarkı</x:String>
 
     <!--  Lyric  -->
     <x:String x:Key="DesktopLyric">Masaüstü sözleri</x:String>
@@ -566,7 +566,7 @@
     <x:String x:Key="LyricApiRequestList">İstek listesi</x:String>
     <x:String x:Key="LyricApiTest">API testi</x:String>
     <x:String x:Key="LyricApiTestInputParams">Giriş parametreleri</x:String>
-    <x:String x:Key="LyricApiTestUsePlayingTrackParams">Çalan parçayı kullan</x:String>
+    <x:String x:Key="LyricApiTestUsePlayingTrackParams">Çalan şarkıyı kullan</x:String>
     <x:String x:Key="LyricApiTestRun">Testi çalıştır</x:String>
     <x:String x:Key="LyricApiTestResult">Test sonucu</x:String>
     <x:String x:Key="LyricApiTestSucc">Test başarılı</x:String>
@@ -597,7 +597,7 @@
     <x:String x:Key="PlayingTrackBitRate">{0} Kbps</x:String>
     <x:String x:Key="PlayingTrackSampleRate">{0} kHz</x:String>
     <x:String x:Key="PlayingTrackBitsPerSample">{0} bit</x:String>
-    <x:String x:Key="PlayingNextTrackTitle">Sonraki parça: {0}</x:String>
+    <x:String x:Key="PlayingNextTrackTitle">Sonraki şarkı: {0}</x:String>
     <x:String x:Key="PlayingKeepScreenOn">Ekranı açık tut</x:String>
     <x:String x:Key="PlayingImmersiveMode">İmmersif mod</x:String>
     <x:String x:Key="PlayingStatisticTime">Son oynatma</x:String>
@@ -629,23 +629,29 @@
     <x:String x:Key="es-ES">İspanyolca</x:String>
     <x:String x:Key="pl-PL">Lehçe</x:String>
     <x:String x:Key="tr-TR">Türkçe</x:String>
+    <x:String x:Key="it-IT">İtalyanca</x:String>
+    <x:String x:Key="uk-UA">Ukraynaca</x:String>
+    <x:String x:Key="vi-VN">Vietnamca</x:String>
+    <x:String x:Key="id-ID">Endonezce</x:String>
+    <x:String x:Key="th-TH">Tayca</x:String>
+    <x:String x:Key="nl-NL">Hollandaca</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">Kapak kaydedilemedi, seçilen resim dosyası desteklenmiyor olabilir</x:String>
-    <x:String x:Key="ToastTrackFileNotFound">Parça dosyası bulunamadı: {0}</x:String>
+    <x:String x:Key="ToastTrackFileNotFound">Şarkı dosyası bulunamadı: {0}</x:String>
     <x:String x:Key="ToastTrackLoadFailed">Yükleme başarısız: {0}, dosya biçimi desteklenmiyor olabilir</x:String>
-    <x:String x:Key="ToastTrackPlaying">Parça zaten çalınıyor</x:String>
+    <x:String x:Key="ToastTrackPlaying">Şarkı zaten çalınıyor</x:String>
     <x:String x:Key="ToastAlbumSaveSucc">Albüm bilgileri kaydedildi</x:String>
     <x:String x:Key="ToastArtistSaveSucc">Sanatçı bilgileri kaydedildi</x:String>
     <x:String x:Key="ToastPlaylistEditSucc">Çalma listesi güncellendi</x:String>
     <x:String x:Key="ToastPlaylistNewSucc">Yeni çalma listesi {0} oluşturuldu</x:String>
     <x:String x:Key="ToastPlaylistDelete">Çalma listesi silindi</x:String>
-    <x:String x:Key="ToastPlaylistImportSucc">{1} listesi {0} dosyasından içe aktarıldı, {2} parça eklendi</x:String>
+    <x:String x:Key="ToastPlaylistImportSucc">{1} listesi {0} dosyasından içe aktarıldı, {2} şarkı eklendi</x:String>
     <x:String x:Key="ToastPlaylistImportFail">{1} listesi {0} dosyasından içe aktarılamadı</x:String>
     <x:String x:Key="ToastPlaylistExportSucc">{0} listesi {1} dosyasına dışa aktarıldı</x:String>
     <x:String x:Key="ToastPlaylistExportFail">{0} listesi {1} dosyasına dışa aktarılamadı</x:String>
-    <x:String x:Key="ToastPlaylistExportTrackFilesSucc">Parça dosyaları dışa aktarma görevi eklendi. Görev ilerlemesini görmek için sağ üst köşedeki görev düğmesine tıklayın</x:String>
-    <x:String x:Key="ToastPlaylistExportTrackFilesFail">Çalma listesindeki parça dosyaları dışa aktarılırken hata oluştu. Lütfen günlük dosyasını kontrol edin</x:String>
+    <x:String x:Key="ToastPlaylistExportTrackFilesSucc">Şarkı dosyaları dışa aktarma görevi eklendi. Görev ilerlemesini görmek için sağ üst köşedeki görev düğmesine tıklayın</x:String>
+    <x:String x:Key="ToastPlaylistExportTrackFilesFail">Çalma listesindeki şarkı dosyaları dışa aktarılırken hata oluştu. Lütfen günlük dosyasını kontrol edin</x:String>
     <x:String x:Key="ToastPlaylistInvalid">Geçersiz çalma listesi</x:String>
     <x:String x:Key="ToastPlaylistEmpty">Çalma listesi boş</x:String>
     <x:String x:Key="ToastPlaylistNameExists">Bu ada sahip bir çalma listesi zaten var</x:String>
@@ -653,14 +659,14 @@
     <x:String x:Key="ToastFolderExists">{0} klasörü {1} içinde zaten var</x:String>
     <x:String x:Key="ToastFolderAddFail">{0} klasörü eklenirken hata oluştu</x:String>
     <x:String x:Key="ToastTrackAddToQueueNext">{0} sonrakine eklendi</x:String>
-    <x:String x:Key="ToastTracksAddToQueue">{0} parça kuyruğa eklendi</x:String>
-    <x:String x:Key="ToastTrackAddToQueueFail">Parça kuyruğa eklenemedi</x:String>
-    <x:String x:Key="ToastTracksReplaceToQueue">Kuyruk değiştirildi, {0} parça</x:String>
+    <x:String x:Key="ToastTracksAddToQueue">{0} şarkı kuyruğa eklendi</x:String>
+    <x:String x:Key="ToastTrackAddToQueueFail">Şarkı kuyruğa eklenemedi</x:String>
+    <x:String x:Key="ToastTracksReplaceToQueue">Kuyruk değiştirildi, {0} şarkı</x:String>
     <x:String x:Key="ToastTrackAddToPlaylist">{0}, {1} listesine eklendi</x:String>
-    <x:String x:Key="ToastTracksAddToPlaylist">{0} parça {1} listesine eklendi</x:String>
-    <x:String x:Key="ToastTracksAddToPlaylists">{0} parça {1} çalma listesine eklendi</x:String>
-    <x:String x:Key="ToastTrackAddToPlaylistFail">Parça listeye eklenemedi</x:String>
-    <x:String x:Key="ToastTrackRemove">{0} parça kaldırıldı</x:String>
+    <x:String x:Key="ToastTracksAddToPlaylist">{0} şarkı {1} listesine eklendi</x:String>
+    <x:String x:Key="ToastTracksAddToPlaylists">{0} şarkı {1} çalma listesine eklendi</x:String>
+    <x:String x:Key="ToastTrackAddToPlaylistFail">Şarkı listeye eklenemedi</x:String>
+    <x:String x:Key="ToastTrackRemove">{0} şarkı kaldırıldı</x:String>
     <x:String x:Key="ToastPluginEnableFail">{0} eklentisi etkinleştirilemedi, günlük dosyasını kontrol edin</x:String>
     <x:String x:Key="ToastPluginEnableSucc">{0} eklentisi etkinleştirildi</x:String>
     <x:String x:Key="ToastPluginDisable">{0} eklentisi devre dışı bırakıldı</x:String>
@@ -671,9 +677,9 @@
     <x:String x:Key="ToastArtistExists">{0} sanatçısı zaten var</x:String>
     <x:String x:Key="ToastAlbumArtistExists">{0} albüm sanatçısı zaten var</x:String>
     <x:String x:Key="ToastGenreExists">{0} türü zaten var</x:String>
-    <x:String x:Key="ToastTrackMetadataUpdateFail">Parça meta verileri güncellenemedi, günlük dosyasını kontrol edin</x:String>
-    <x:String x:Key="ToastTrackMetadataUpdateSucc">Parça meta verileri güncellendi</x:String>
-    <x:String x:Key="ToastAlbumTrackMetadataUpdateFail">Albümdeki parça meta verileri güncellenemedi, günlük dosyasını kontrol edin</x:String>
+    <x:String x:Key="ToastTrackMetadataUpdateFail">Şarkı meta verileri güncellenemedi, günlük dosyasını kontrol edin</x:String>
+    <x:String x:Key="ToastTrackMetadataUpdateSucc">Şarkı meta verileri güncellendi</x:String>
+    <x:String x:Key="ToastAlbumTrackMetadataUpdateFail">Albümdeki şarkı meta verileri güncellenemedi, günlük dosyasını kontrol edin</x:String>
     <x:String x:Key="ToastAlbumMetadataUpdateFail">Albüm meta verileri güncellenemedi, günlük dosyasını kontrol edin</x:String>
     <x:String x:Key="ToastAlbumMetadataUpdateSucc">Albüm meta verileri güncellendi</x:String>
     <x:String x:Key="ToastEffectRenameExists">Ad zaten mevcut</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">Önce API adını girin</x:String>
     <x:String x:Key="ToastLyricApiAddFail">Şarkı sözü API'si eklenemedi</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">Değişken adı kopyalandı</x:String>
-    <x:String x:Key="ToastCloudSyncFail">{0} ile veri senkronize edilemedi, hata kodu: {0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">{0} ile veri senkronize edilemedi, hata kodu: {1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">Veriler {0} ile senkronize edildi</x:String>
     <x:String x:Key="ToastCloudRestoreFail">Veriler geri yüklenemedi, hata kodu: {0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">Veriler yerel olarak geri yüklendi</x:String>
@@ -692,26 +698,26 @@
     <x:String x:Key="ToastCloudSyncCanceled">Eşitleme iptal edildi</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">Geri yükleme iptal edildi</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">Silme iptal edildi</x:String>
-    <x:String x:Key="ToastStatisticNoMatchedTrack">{0} parçası yerel olarak mevcut değil, kaldırılmış olabilir</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">{0} şarkısı yerel olarak mevcut değil, kaldırılmış olabilir</x:String>
     <x:String x:Key="ToastStatisticNoMatchedAlbum">{0} albümü yerel olarak mevcut değil, kaldırılmış olabilir</x:String>
     <x:String x:Key="ToastStatisticNoMatchedArtist">{0} sanatçısı yerel olarak mevcut değil</x:String>
 
     <!--  Tips  -->
     <x:String x:Key="TipsInitServices">Başlatılıyor...</x:String>
     <x:String x:Key="TipsEnablePlugins">Eklentiler etkinleştiriliyor</x:String>
-    <x:String x:Key="TipsScanStage">Parçalar taranıyor {0}</x:String>
-    <x:String x:Key="TipsParseStage">Parçalar ayrıştırılıyor {0}/{1}</x:String>
+    <x:String x:Key="TipsScanStage">Şarkılar taranıyor {0}</x:String>
+    <x:String x:Key="TipsParseStage">Şarkılar ayrıştırılıyor {0}/{1}</x:String>
     <x:String x:Key="TipsAlbumStage">{0} albüm grubu ayrıştırılıyor: Albüm {1} / Sanatçı {2}</x:String>
-    <x:String x:Key="TipsDoneStage">{0} parça, {1} albüm, {2} sanatçı güncellendi</x:String>
+    <x:String x:Key="TipsDoneStage">{0} şarkı, {1} albüm, {2} sanatçı güncellendi</x:String>
     <x:String x:Key="TipsFailStage">Tarama başarısız, günlük dosyasını kontrol edin</x:String>
-    <x:String x:Key="TipsTrackEmpty0">Parça yok. Taramak için dosya veya klasörleri buraya sürükleyin</x:String>
+    <x:String x:Key="TipsTrackEmpty0">Şarkı yok. Taramak için dosya veya klasörleri buraya sürükleyin</x:String>
     <x:String x:Key="TipsTrackEmpty1">Veya şuraya gidin</x:String>
     <x:String x:Key="TipsTrackEmpty2">klasör eklemek için</x:String>
-    <x:String x:Key="TipsAndroidTrackEmpty1">Parça yok. Şuraya gidin</x:String>
+    <x:String x:Key="TipsAndroidTrackEmpty1">Şarkı yok. Şuraya gidin</x:String>
     <x:String x:Key="TipsAndroidTrackEmpty2">klasör eklemek için</x:String>
-    <x:String x:Key="TipsPlaylistTrackEmpty">Parça yok. Eklemek için dosya veya klasörleri buraya sürükleyin</x:String>
+    <x:String x:Key="TipsPlaylistTrackEmpty">Şarkı yok. Eklemek için dosya veya klasörleri buraya sürükleyin</x:String>
     <x:String x:Key="TipsDragFolderOrFiles">Taramak için bırakın</x:String>
-    <x:String x:Key="TipsAddTracksResult">{0} parça eklendi</x:String>
+    <x:String x:Key="TipsAddTracksResult">{0} şarkı eklendi</x:String>
     <x:String x:Key="TipsAlbumIntroInput">Albüm açıklamasını girin</x:String>
     <x:String x:Key="TipsArtistInput">Sanatçı adını girin</x:String>
     <x:String x:Key="TipsAlbumArtistInput">Albüm sanatçısını girin</x:String>
@@ -719,13 +725,13 @@
     <x:String x:Key="TipsArtistIntroInput">Sanatçı açıklamasını girin</x:String>
     <x:String x:Key="TipsPlaylistNameInput">Çalma listesi adını girin</x:String>
     <x:String x:Key="TipsGenreInput">Türü girin</x:String>
-    <x:String x:Key="TipsSearch">Parça, albüm, sanatçı, çalma listesi ara</x:String>
+    <x:String x:Key="TipsSearch">Şarkı, albüm, sanatçı, çalma listesi ara</x:String>
     <x:String x:Key="TipsNavMenuItem">Menü öğelerini yeniden sıralamak için sürükleyin</x:String>
     <x:String x:Key="TipsSeparatorInput">Ayracı girin</x:String>
     <x:String x:Key="TipsSeparator">Ayraçlar birden çok sanatçı/türü ayrıştırmak için kullanılır.&#xA;Görüntülemeyi özelleştirmek için seçin.</x:String>
     <x:String x:Key="TipsWallpaper">Özel duvar kağıdı okunabilirliği azaltabilir.&#xA;Opaklığı ayarlayın veya tema değiştirin.</x:String>
-    <x:String x:Key="TipsCueTrackEdit">Bu parça CUE dosyasından geliyor, meta veriler değiştirilemez. CUE dosyasını doğrudan düzenleyin.</x:String>
-    <x:String x:Key="TipsCueAlbumEdit">Bu albüm CUE dosyalarından parçalar içeriyor, meta veriler değiştirilemez. CUE dosyasını doğrudan düzenleyin.</x:String>
+    <x:String x:Key="TipsCueTrackEdit">Bu şarkı CUE dosyasından geliyor, meta veriler değiştirilemez. CUE dosyasını doğrudan düzenleyin.</x:String>
+    <x:String x:Key="TipsCueAlbumEdit">Bu albüm CUE dosyalarından şarkılar içeriyor, meta veriler değiştirilemez. CUE dosyasını doğrudan düzenleyin.</x:String>
     <x:String x:Key="TipsEffectNameInput">Yeni ad girin</x:String>
     <x:String x:Key="TipsLyricSourceDragSort">Arama sırasını ayarlamak için sürükleyin</x:String>
     <x:String x:Key="TipsLyricApiDragSort">Çağrı sırasını ayarlamak için sürükleyin</x:String>
@@ -750,7 +756,7 @@
     <x:String x:Key="TipsCloudRoutineApplying">Veriler uygulanıyor</x:String>
 
     <!--  Notice  -->
-    <x:String x:Key="NoticePart1">0.10.0.0 sürümü, parçaların sonunun erken kesilmesi sorununu (genellikle 1 saniyeden az) düzeltir. Önbellek süre hassasiyeti saniyeden milisaniyeye yükseltildi.</x:String>
+    <x:String x:Key="NoticePart1">0.10.0.0 sürümü, şarkıların sonunun erken kesilmesi sorununu (genellikle 1 saniyeden az) düzeltir. Önbellek süre hassasiyeti saniyeden milisaniyeye yükseltildi.</x:String>
     <x:String x:Key="NoticePart2Prefix">Düzeltmenin etkili olması için, tüm parçaların süre kayıtlarını güncellemek üzere bir "</x:String>
     <x:String x:Key="NoticePart2Bold">Tam tarama</x:String>
     <x:String x:Key="NoticePart2Suffix">" gereklidir.</x:String>

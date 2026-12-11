@@ -221,7 +221,7 @@
     <x:String x:Key="AlbumPerformers">Collaborating artists</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
     <x:String x:Key="AlbumUseFirstTrackThumbnail">Use the cover of the first track as the album cover</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Replace the cover of all tracks in the album with the album cover</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">Replace the cover of all tracks in the album with the album cover</x:String>
     <x:String x:Key="AlbumSyncMetadata">Sync album metadata to all tracks in the album</x:String>
 
     <!--  Artist  -->
@@ -458,7 +458,7 @@
     <x:String x:Key="CloudFileNum">{0} file(s)</x:String>
     <x:String x:Key="CloudFileDesc">Album {0} / Artist {1} / Playlist {2} / Favorites {3} / Play queue {4} / Recent plays {5} / Total play time {6} / Total tracks played {7} / Settings {8} / EQ config {9} / Reverb config {10}</x:String>
     <x:String x:Key="CloudFileNameCheckAvailable">Check availability</x:String>
-    <x:String x:Key="AdvancedTriggerGCAfterSwitchPage">Trigger GC after switching pages&#xA;When set to 0, no limit is placed on the number of files kept in the cloud</x:String>
+    <x:String x:Key="AdvancedTriggerGCAfterSwitchPage">Trigger GC after switching pages</x:String>
     <x:String x:Key="AdvancedTriggerGCAfterSwitchPageDesc">When enabled, triggers garbage collection after switching pages to free memory&#xA;Since GC pauses threads, disable this option if playback stuttering occurs</x:String>
     <x:String x:Key="AdvancedForceGC">Force garbage collection</x:String>
     <x:String x:Key="AdvancedForceGCDesc">This operation may significantly impact application performance, recommended only when memory usage is high</x:String>
@@ -629,6 +629,12 @@
     <x:String x:Key="es-ES">Spanish</x:String>
     <x:String x:Key="pl-PL">Polish</x:String>
     <x:String x:Key="tr-TR">Turkish</x:String>
+    <x:String x:Key="it-IT">Italian</x:String>
+    <x:String x:Key="uk-UA">Ukrainian</x:String>
+    <x:String x:Key="vi-VN">Vietnamese</x:String>
+    <x:String x:Key="id-ID">Indonesian</x:String>
+    <x:String x:Key="th-TH">Thai</x:String>
+    <x:String x:Key="nl-NL">Dutch</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">Failed to save cover, the selected image file may not be supported</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">Please fill in the API name first</x:String>
     <x:String x:Key="ToastLyricApiAddFail">Failed to add lyric API</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">Variable name copied</x:String>
-    <x:String x:Key="ToastCloudSyncFail">Failed to sync data to {0}, error code: {0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">Failed to sync data to {0}, error code: {1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">Data synced to {0}</x:String>
     <x:String x:Key="ToastCloudRestoreFail">Failed to restore data, error code: {0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">Data restored to local</x:String>

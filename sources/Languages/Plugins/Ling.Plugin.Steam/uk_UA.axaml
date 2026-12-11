@@ -1,0 +1,14 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Steam.Languages.uk_UA">
+    <x:String x:Key="SteamPluginName">Steam</x:String>
+    <x:String x:Key="SteamPluginDesc">Інтеграція Rich Presence, статистики та досягнень Steam</x:String>
+    <x:String x:Key="SteamSettingPage">Налаштування Steam</x:String>
+    <x:String x:Key="SteamShowInRichPresence">Показувати інформацію про поточну композицію у Rich Presence</x:String>
+    <x:String x:Key="SteamShowInRichPresenceDesc">Якщо ввімкнено, інформація про композицію генерується відповідно до формату Rich Presence і показується в Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormat">Формат Rich Presence</x:String>
+    <x:String x:Key="SteamRichPresenceFormatDesc">Налаштувати формат Rich Presence, що показується в списку друзів</x:String>
+    <x:String x:Key="TipsSteamRichPresenceFormat">Введіть рядок формату. Заповнювачі автоматично замінюються відповідною інформацією під час відтворення композиції</x:String>
+    <x:String x:Key="SteamRichPresencePreview">Попередній перегляд Rich Presence:</x:String>
+    <x:String x:Key="SteamPlaceholders">Заповнювачі</x:String>
+    <x:String x:Key="SteamSyncStatistics">Синхронізувати статистику зі Steam</x:String>
+    <x:String x:Key="SteamSyncStatisticsDesc">Якщо вимкнено, досягнення Steam неможливо розблокувати</x:String>
+</ResourceDictionary>

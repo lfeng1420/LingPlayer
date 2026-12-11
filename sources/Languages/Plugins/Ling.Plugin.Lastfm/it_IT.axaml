@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Ling.Plugin.Lastfm.Languages.it_IT">
+    <x:String x:Key="LastfmPluginName">Last.fm</x:String>
+    <x:String x:Key="LastfmPluginDesc">Registra la cronologia di ascolto su Last.fm</x:String>
+    <x:String x:Key="LastfmSettingPage">Impostazioni di Last.fm</x:String>
+    <x:String x:Key="LastfmWaitingAuth">In attesa di autorizzazione</x:String>
+    <x:String x:Key="LastfmAuthFinished">Autorizzazione completata</x:String>
+    <x:String x:Key="LastfmScrobbleTrackNum">{0} canzoni registrate</x:String>
+    <x:String x:Key="ToastLastfmLoginFail">Last.fm: accesso non riuscito</x:String>
+    <x:String x:Key="ToastLastfmLoginSucc">Last.fm: accesso riuscito</x:String>
+    <x:String x:Key="ToastLastfmLogout">Last.fm: disconnessione riuscita</x:String>
+    <x:String x:Key="ToastLastfmNoAccount">Last.fm: non connesso</x:String>
+    <x:String x:Key="TipsLastfmMultiArtists">A causa dei limiti dell'API di Last.fm, le canzoni con più artisti verranno registrate utilizzando solo il primo artista</x:String>
+</ResourceDictionary>

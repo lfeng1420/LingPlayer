@@ -221,7 +221,7 @@
     <x:String x:Key="AlbumPerformers">Artistes en collaboration</x:String>
     <x:String x:Key="AlbumDiscNumber">CD {0}</x:String>
     <x:String x:Key="AlbumUseFirstTrackThumbnail">Utiliser la pochette de la première chanson comme pochette d'album</x:String>
-    <x:String x:Key="AlbumReplaceAllTarcksThumbnail">Remplacer les pochettes de toutes les chansons par la pochette d'album</x:String>
+    <x:String x:Key="AlbumReplaceAllTracksThumbnail">Remplacer les pochettes de toutes les chansons par la pochette d'album</x:String>
     <x:String x:Key="AlbumSyncMetadata">Synchroniser les métadonnées de l'album avec toutes les chansons</x:String>
 
     <!--  Artist  -->
@@ -348,7 +348,7 @@
     <x:String x:Key="TitleBarButtonsDesc">Thème, Plein écran, Mini-fenêtre</x:String>
     <x:String x:Key="TrayMenu">Réduire dans la zone de notification à la fermeture</x:String>
     <x:String x:Key="TrayMenuDesc">Si désactivé, l'application se ferme complètement</x:String>
-    <x:String x:Key="TaskbarTitle">Afficher le titre en cours dans la barre des tâches</x:String>
+    <x:String x:Key="TaskbarTitle">Afficher la chanson en cours dans la barre des tâches</x:String>
     <x:String x:Key="TaskbarTitleDesc">Format par défaut : Titre - Artiste(s)</x:String>
     <x:String x:Key="ImageCornerStrength">Arrondi des coins des images</x:String>
     <x:String x:Key="ImageCornerStrengthDesc">Personnaliser l'arrondi des pochettes</x:String>
@@ -434,9 +434,9 @@
     <x:String x:Key="PlaybackTrackClickActionReplaceQueue">Remplacer la file d'attente</x:String>
     <x:String x:Key="PlaybackShuffleExtension">Lecture aléatoire avancée</x:String>
     <x:String x:Key="PlaybackShuffleByAlbum">Aléatoire par album</x:String>
-    <x:String x:Key="PlaybackShuffleByAlbumDesc">Grouper par album, puis mélanger les groupes. Trié par disque et piste à l'intérieur</x:String>
+    <x:String x:Key="PlaybackShuffleByAlbumDesc">Grouper les chansons par album, puis mélanger les groupes. Trié par disque et piste à l'intérieur</x:String>
     <x:String x:Key="PlaybackShuffleByArtist">Aléatoire par artiste</x:String>
-    <x:String x:Key="PlaybackShuffleByArtistDesc">Grouper par artiste, puis mélanger les groupes. Trié par album, disque et piste à l'intérieur</x:String>
+    <x:String x:Key="PlaybackShuffleByArtistDesc">Grouper les chansons par artiste, puis mélanger les groupes. Trié par album, disque et piste à l'intérieur</x:String>
     <x:String x:Key="PlaybackShuffleByFolder">Aléatoire par dossier</x:String>
     <x:String x:Key="PlaybackShuffleByFolderDesc">Grouper par dossier, puis mélanger les groupes</x:String>
     <x:String x:Key="PlaybackPreTrackThreshold">Seuil de retour au début de la chanson lors d'un clic sur Précédent</x:String>
@@ -456,7 +456,7 @@
     <x:String x:Key="CloudFiles">Liste des fichiers</x:String>
     <x:String x:Key="CloudFilesDesc">Consultez les fichiers cloud, ou téléchargez des fichiers depuis le cloud et restaurez-les localement</x:String>
     <x:String x:Key="CloudFileNum">{0} fichier(s)</x:String>
-    <x:String x:Key="CloudFileDesc">Albums : {0} / Artistes : {1} / Playlists : {2} / Favoris : {3} / File d'attente : {4} / Lectures récentes : {5} / Temps de lecture total : {6} / Titres lus : {7} / Paramètres : {8} / Configuration de l'égaliseur : {9} / Configuration de la réverbération : {10}</x:String>
+    <x:String x:Key="CloudFileDesc">Albums : {0} / Artistes : {1} / Playlists : {2} / Favoris : {3} / File d'attente : {4} / Lectures récentes : {5} / Temps de lecture total : {6} / Chansons lues : {7} / Paramètres : {8} / Configuration de l'égaliseur : {9} / Configuration de la réverbération : {10}</x:String>
     <x:String x:Key="CloudFileNameCheckAvailable">Vérifier la disponibilité</x:String>
     <x:String x:Key="AdvancedTriggerGCAfterSwitchPage">Déclencher le GC après changement de page&#xA;Si la valeur est 0, le nombre de fichiers conservés dans le cloud n'est plus limité</x:String>
     <x:String x:Key="AdvancedTriggerGCAfterSwitchPageDesc">Lorsqu'activé, déclenche le ramasse-miettes après le changement de page pour libérer de la mémoire&#xA;Étant donné que le GC suspend les threads, désactiver cette option en cas de saccades de lecture</x:String>
@@ -629,6 +629,12 @@
     <x:String x:Key="es-ES">Espagnol</x:String>
     <x:String x:Key="pl-PL">Polonais</x:String>
     <x:String x:Key="tr-TR">Turc</x:String>
+    <x:String x:Key="it-IT">Italien</x:String>
+    <x:String x:Key="uk-UA">Ukrainien</x:String>
+    <x:String x:Key="vi-VN">Vietnamien</x:String>
+    <x:String x:Key="id-ID">Indonésien</x:String>
+    <x:String x:Key="th-TH">Thaï</x:String>
+    <x:String x:Key="nl-NL">Néerlandais</x:String>
 
     <!--  Toast  -->
     <x:String x:Key="ToastSaveThumbnailFail">Échec de l'enregistrement de la pochette, le fichier image sélectionné n'est peut-être pas pris en charge</x:String>
@@ -682,7 +688,7 @@
     <x:String x:Key="ToastLyricApiFillNameFirst">Veuillez d'abord saisir le nom de l'API</x:String>
     <x:String x:Key="ToastLyricApiAddFail">Échec de l'ajout de l'API de paroles</x:String>
     <x:String x:Key="ToastLyricApiCopyVarNameSucc">Nom de variable copié</x:String>
-    <x:String x:Key="ToastCloudSyncFail">Échec de la synchronisation des données vers {0}, code d'erreur : {0}</x:String>
+    <x:String x:Key="ToastCloudSyncFail">Échec de la synchronisation des données vers {0}, code d'erreur : {1}</x:String>
     <x:String x:Key="ToastCloudSyncSucc">Données synchronisées vers {0}</x:String>
     <x:String x:Key="ToastCloudRestoreFail">Échec de la restauration des données, code d'erreur : {0}</x:String>
     <x:String x:Key="ToastCloudRestoreSucc">Données restaurées localement</x:String>
@@ -692,7 +698,7 @@
     <x:String x:Key="ToastCloudSyncCanceled">Synchronisation annulée</x:String>
     <x:String x:Key="ToastCloudRestoreCanceled">Restauration annulée</x:String>
     <x:String x:Key="ToastCloudDeleteCanceled">Suppression annulée</x:String>
-    <x:String x:Key="ToastStatisticNoMatchedTrack">Le titre {0} n'existe pas localement, il a peut-être été supprimé</x:String>
+    <x:String x:Key="ToastStatisticNoMatchedTrack">La chanson {0} n'existe pas localement, il a peut-être été supprimée</x:String>
     <x:String x:Key="ToastStatisticNoMatchedAlbum">L'album {0} n'existe pas localement, il a peut-être été supprimé</x:String>
     <x:String x:Key="ToastStatisticNoMatchedArtist">L'artiste {0} n'existe pas localement</x:String>
 
@@ -724,8 +730,8 @@
     <x:String x:Key="TipsSeparatorInput">Saisir un séparateur</x:String>
     <x:String x:Key="TipsSeparator">Les séparateurs analysent plusieurs artistes/genres.&#xA;Sélectionnez-en un pour personnaliser l'affichage.</x:String>
     <x:String x:Key="TipsWallpaper">Un fond personnalisé peut réduire la lisibilité.&#xA;Ajustez l'opacité ou changez de thème.</x:String>
-    <x:String x:Key="TipsCueTrackEdit">Piste issue d'un fichier CUE, métadonnées non modifiables. Modifiez le fichier CUE directement.</x:String>
-    <x:String x:Key="TipsCueAlbumEdit">Album contenant des pistes CUE, métadonnées non modifiables. Modifiez le fichier CUE directement.</x:String>
+    <x:String x:Key="TipsCueTrackEdit">Chanson issue d'un fichier CUE, métadonnées non modifiables. Modifiez le fichier CUE directement.</x:String>
+    <x:String x:Key="TipsCueAlbumEdit">Album contenant des chansons CUE, métadonnées non modifiables. Modifiez le fichier CUE directement.</x:String>
     <x:String x:Key="TipsEffectNameInput">Entrez un nouveau nom</x:String>
     <x:String x:Key="TipsLyricSourceDragSort">Faites glisser pour modifier l'ordre de recherche</x:String>
     <x:String x:Key="TipsLyricApiDragSort">Faites glisser pour modifier l'ordre d'appel</x:String>
